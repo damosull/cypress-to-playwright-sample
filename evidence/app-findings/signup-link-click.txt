@@ -1,0 +1,7 @@
+A real mouse click on the Sign Up link of a freshly loaded /signin, 5 tries per engine.
+chromium 159.0.8154.6: focused before the click: #username
+chromium: the click opened /signup 0 of 5 times
+firefox 159.0: focused before the click: #username
+firefox: the click opened /signup 0 of 5 times
+webkit 27.2: focused before the click: #username
+webkit: the click opened /signup 0 of 5 times

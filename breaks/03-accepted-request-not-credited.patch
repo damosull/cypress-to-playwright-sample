@@ -1,0 +1,12 @@
+diff --git a/backend/database.ts b/backend/database.ts
+index e5af2ac..dd5a2b9 100644
+--- a/backend/database.ts
++++ b/backend/database.ts
+@@ -584,7 +584,6 @@ export const updateTransactionById = (transactionId: string, edits: Partial<Tran
+   // if payment, debit sender's balance for payment amount
+   if (isRequestTransaction(transaction)) {
+     debitPayAppBalance(receiver, transaction);
+-    creditPayAppBalance(sender, transaction);
+     edits.status = TransactionStatus.complete;
+ 
+     createPaymentNotification(

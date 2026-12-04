@@ -1,0 +1,12 @@
+diff --git a/src/containers/UserOnboardingContainer.tsx b/src/containers/UserOnboardingContainer.tsx
+index d6b1a28..2076d26 100644
+--- a/src/containers/UserOnboardingContainer.tsx
++++ b/src/containers/UserOnboardingContainer.tsx
+@@ -66,7 +66,6 @@ const UserOnboardingContainer: React.FC<Props> = ({ authService, bankAccountsSer
+ 
+   const createBankAccountWithNextStep = (payload: any) => {
+     sendBankAccounts({ type: "CREATE", ...payload });
+-    nextStep();
+   };
+ 
+   return (

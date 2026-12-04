@@ -1,0 +1,12 @@
+diff --git a/backend/database.ts b/backend/database.ts
+index e5af2ac..d01dbb5 100644
+--- a/backend/database.ts
++++ b/backend/database.ts
+@@ -626,7 +626,6 @@ export const createLikes = (userId: string, transactionId: string) => {
+ 
+   /* istanbul ignore next */
+   if (userId !== senderId || userId !== receiverId) {
+-    createLikeNotification(senderId, transactionId, like.id);
+     createLikeNotification(receiverId, transactionId, like.id);
+   } else if (userId === senderId) {
+     createLikeNotification(senderId, transactionId, like.id);

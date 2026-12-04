@@ -1,0 +1,263 @@
+{
+  "groups": {
+    "ui": {
+      "specs": 7,
+      "perSpec": {
+        "cypress/tests/ui/auth.spec.ts": {
+          "itBlocks": 8,
+          "lines": 187
+        },
+        "cypress/tests/ui/bankaccounts.spec.ts": {
+          "itBlocks": 4,
+          "lines": 180
+        },
+        "cypress/tests/ui/new-transaction.spec.ts": {
+          "itBlocks": 6,
+          "lines": 297
+        },
+        "cypress/tests/ui/notifications.spec.ts": {
+          "itBlocks": 7,
+          "lines": 266
+        },
+        "cypress/tests/ui/transaction-feeds.spec.ts": {
+          "itBlocks": 11,
+          "lines": 447
+        },
+        "cypress/tests/ui/transaction-view.spec.ts": {
+          "itBlocks": 6,
+          "lines": 118
+        },
+        "cypress/tests/ui/user-settings.spec.ts": {
+          "itBlocks": 3,
+          "lines": 94
+        }
+      },
+      "itBlocks": 45,
+      "dynamicIt": 5,
+      "task": 7,
+      "database": 20,
+      "intercept": 32,
+      "aliasWait": 63,
+      "request": 0,
+      "fixture": 1,
+      "clock": 0,
+      "loginByXstate": 12,
+      "switchUserByXstate": 11,
+      "createTransaction": 4,
+      "setTransactionAmountRange": 2,
+      "pickDateRange": 2,
+      "isMobile": 15,
+      "force": 19,
+      "visualSnapshot": 93
+    },
+    "api": {
+      "specs": 9,
+      "perSpec": {
+        "cypress/tests/api/api-bankaccounts.spec.ts": {
+          "itBlocks": 7,
+          "lines": 150
+        },
+        "cypress/tests/api/api-banktransfers.spec.ts": {
+          "itBlocks": 1,
+          "lines": 37
+        },
+        "cypress/tests/api/api-comments.spec.ts": {
+          "itBlocks": 2,
+          "lines": 56
+        },
+        "cypress/tests/api/api-contacts.spec.ts": {
+          "itBlocks": 4,
+          "lines": 78
+        },
+        "cypress/tests/api/api-likes.spec.ts": {
+          "itBlocks": 2,
+          "lines": 54
+        },
+        "cypress/tests/api/api-notifications.spec.ts": {
+          "itBlocks": 4,
+          "lines": 108
+        },
+        "cypress/tests/api/api-testdata.spec.ts": {
+          "itBlocks": 1,
+          "lines": 53
+        },
+        "cypress/tests/api/api-transactions.spec.ts": {
+          "itBlocks": 10,
+          "lines": 170
+        },
+        "cypress/tests/api/api-users.spec.ts": {
+          "itBlocks": 13,
+          "lines": 206
+        }
+      },
+      "itBlocks": 44,
+      "dynamicIt": 1,
+      "task": 9,
+      "database": 20,
+      "intercept": 0,
+      "aliasWait": 0,
+      "request": 52,
+      "fixture": 0,
+      "clock": 0,
+      "loginByXstate": 0,
+      "switchUserByXstate": 0,
+      "createTransaction": 0,
+      "setTransactionAmountRange": 0,
+      "pickDateRange": 0,
+      "isMobile": 0,
+      "force": 0,
+      "visualSnapshot": 0
+    },
+    "auth-providers": {
+      "specs": 4,
+      "perSpec": {
+        "cypress/tests/ui-auth-providers/auth0.spec.ts": {
+          "itBlocks": 2,
+          "lines": 52
+        },
+        "cypress/tests/ui-auth-providers/cognito.spec.ts": {
+          "itBlocks": 4,
+          "lines": 95
+        },
+        "cypress/tests/ui-auth-providers/google.spec.ts": {
+          "itBlocks": 2,
+          "lines": 49
+        },
+        "cypress/tests/ui-auth-providers/okta.spec.ts": {
+          "itBlocks": 4,
+          "lines": 76
+        }
+      },
+      "itBlocks": 12,
+      "dynamicIt": 0,
+      "task": 6,
+      "database": 0,
+      "intercept": 4,
+      "aliasWait": 3,
+      "request": 0,
+      "fixture": 0,
+      "clock": 0,
+      "loginByXstate": 0,
+      "switchUserByXstate": 0,
+      "createTransaction": 0,
+      "setTransactionAmountRange": 0,
+      "pickDateRange": 0,
+      "isMobile": 4,
+      "force": 0,
+      "visualSnapshot": 0
+    },
+    "demo": {
+      "specs": 1,
+      "perSpec": {
+        "cypress/tests/demo/cypress-studio.spec.ts": {
+          "itBlocks": 2,
+          "lines": 18
+        }
+      },
+      "itBlocks": 2,
+      "dynamicIt": 0,
+      "task": 1,
+      "database": 1,
+      "intercept": 0,
+      "aliasWait": 0,
+      "request": 0,
+      "fixture": 0,
+      "clock": 0,
+      "loginByXstate": 0,
+      "switchUserByXstate": 0,
+      "createTransaction": 0,
+      "setTransactionAmountRange": 0,
+      "pickDateRange": 0,
+      "isMobile": 0,
+      "force": 0,
+      "visualSnapshot": 0
+    },
+    "component": {
+      "specs": 5,
+      "perSpec": {
+        "src/components/AlertBar.cy.tsx": {
+          "itBlocks": 1,
+          "lines": 29
+        },
+        "src/components/SignInForm.cy.tsx": {
+          "itBlocks": 1,
+          "lines": 49
+        },
+        "src/components/TransactionDateRangeFilter.cy.tsx": {
+          "itBlocks": 3,
+          "lines": 59
+        },
+        "src/components/TransactionTitle.cy.tsx": {
+          "itBlocks": 1,
+          "lines": 11
+        },
+        "src/containers/TransactionsContainer.cy.tsx": {
+          "itBlocks": 4,
+          "lines": 50
+        }
+      },
+      "itBlocks": 10,
+      "dynamicIt": 1,
+      "task": 0,
+      "database": 0,
+      "intercept": 4,
+      "aliasWait": 1,
+      "request": 0,
+      "fixture": 4,
+      "clock": 0,
+      "loginByXstate": 0,
+      "switchUserByXstate": 0,
+      "createTransaction": 0,
+      "setTransactionAmountRange": 0,
+      "pickDateRange": 1,
+      "isMobile": 0,
+      "force": 0,
+      "visualSnapshot": 0
+    }
+  },
+  "commands": {
+    "cypress/support/commands.ts": 15,
+    "cypress/support/auth-provider-commands/auth0.ts": 1,
+    "cypress/support/auth-provider-commands/cognito.ts": 2,
+    "cypress/support/auth-provider-commands/okta.ts": 2,
+    "cypress/support/component.ts": 1
+  },
+  "pipelines": {
+    "importCommit": "49cc839",
+    "github-actions main.yml": {
+      "testJobs": [
+        "ui-chrome-tests",
+        "ui-chrome-mobile-tests",
+        "ui-firefox-tests",
+        "ui-firefox-mobile-tests"
+      ],
+      "containersPerJob": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "recordsToCypressCloud": true
+    },
+    "circleci config.yml": {
+      "present": true,
+      "parallelism": 5,
+      "recordsToCypressCloud": true,
+      "percy": true
+    },
+    "otherWorkflows": [
+      "add_issue_to_triage_board.yml",
+      "merge-develop-into-flake-demo.yml",
+      "triage_new_comment_workflow.yml"
+    ]
+  },
+  "cyTaskNames": [
+    "db:seed",
+    "filter:database",
+    "find:database",
+    "getAuth0Credentials",
+    "getOktaCredentials",
+    "getCognitoCredentials",
+    "getGoogleCredentials"
+  ]
+}

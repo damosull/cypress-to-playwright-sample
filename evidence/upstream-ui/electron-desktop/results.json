@@ -1,0 +1,482 @@
+{
+  "suite": "cypress",
+  "browser": "electron",
+  "browserVersion": "146.0.7680.216",
+  "viewport": "desktop",
+  "viewportSize": "1280x1000",
+  "cypressVersion": "16.1.1",
+  "startedAt": "2026-12-04T15:46:49.989Z",
+  "endedAt": "2026-12-04T15:48:10.174Z",
+  "wallMs": 66069,
+  "expected": 0,
+  "passed": 58,
+  "failed": 0,
+  "other": 0,
+  "tests": [
+    {
+      "spec": "auth.spec.ts",
+      "title": "User Sign-up and Login > should redirect unauthenticated user to signin page",
+      "state": "passed",
+      "durationMs": 499,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "auth.spec.ts",
+      "title": "User Sign-up and Login > should redirect to the home page after login",
+      "state": "passed",
+      "durationMs": 793,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "auth.spec.ts",
+      "title": "User Sign-up and Login > should remember a user for 30 days after login",
+      "state": "passed",
+      "durationMs": 714,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "auth.spec.ts",
+      "title": "User Sign-up and Login > should allow a visitor to sign-up, login, and logout",
+      "state": "passed",
+      "durationMs": 2341,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "auth.spec.ts",
+      "title": "User Sign-up and Login > should display login errors",
+      "state": "passed",
+      "durationMs": 434,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "auth.spec.ts",
+      "title": "User Sign-up and Login > should display signup errors",
+      "state": "passed",
+      "durationMs": 1113,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "auth.spec.ts",
+      "title": "User Sign-up and Login > should error for an invalid user",
+      "state": "passed",
+      "durationMs": 504,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "auth.spec.ts",
+      "title": "User Sign-up and Login > should error for an invalid password for existing user",
+      "state": "passed",
+      "durationMs": 501,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "bankaccounts.spec.ts",
+      "title": "Bank Accounts > creates a new bank account",
+      "state": "passed",
+      "durationMs": 1368,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "bankaccounts.spec.ts",
+      "title": "Bank Accounts > should display bank account form errors",
+      "state": "passed",
+      "durationMs": 2022,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "bankaccounts.spec.ts",
+      "title": "Bank Accounts > soft deletes a bank account",
+      "state": "passed",
+      "durationMs": 473,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "bankaccounts.spec.ts",
+      "title": "Bank Accounts > renders an empty bank account list state with onboarding modal",
+      "state": "passed",
+      "durationMs": 411,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > navigates to the new transaction form, selects a user and submits a transaction payment",
+      "state": "passed",
+      "durationMs": 4315,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > navigates to the new transaction form, selects a user and submits a transaction request",
+      "state": "passed",
+      "durationMs": 938,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > displays new transaction errors",
+      "state": "passed",
+      "durationMs": 827,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > submits a transaction payment and verifies the deposit for the receiver",
+      "state": "passed",
+      "durationMs": 738,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > submits a transaction request and accepts the request for the receiver",
+      "state": "passed",
+      "durationMs": 1227,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > searches for a user by attribute > firstName",
+      "state": "passed",
+      "durationMs": 922,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > searches for a user by attribute > lastName",
+      "state": "passed",
+      "durationMs": 952,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > searches for a user by attribute > username",
+      "state": "passed",
+      "durationMs": 961,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > searches for a user by attribute > email",
+      "state": "passed",
+      "durationMs": 949,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction.spec.ts",
+      "title": "New Transaction > searches for a user by attribute > phoneNumber",
+      "state": "passed",
+      "durationMs": 955,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications.spec.ts",
+      "title": "Notifications > renders an empty notifications state",
+      "state": "passed",
+      "durationMs": 675,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications.spec.ts",
+      "title": "Notifications > notifications from user interactions > User A likes a transaction of User B; User B gets notification that User A liked transaction ",
+      "state": "passed",
+      "durationMs": 1065,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications.spec.ts",
+      "title": "Notifications > notifications from user interactions > User C likes a transaction between User A and User B; User A and User B get notifications that User C liked transaction",
+      "state": "passed",
+      "durationMs": 1287,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications.spec.ts",
+      "title": "Notifications > notifications from user interactions > User A comments on a transaction of User B; User B gets notification that User A commented on their transaction",
+      "state": "passed",
+      "durationMs": 937,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications.spec.ts",
+      "title": "Notifications > notifications from user interactions > User C comments on a transaction between User A and User B; User A and B get notifications that User C commented on their transaction",
+      "state": "passed",
+      "durationMs": 1323,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications.spec.ts",
+      "title": "Notifications > notifications from user interactions > User A sends a payment to User B",
+      "state": "passed",
+      "durationMs": 792,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications.spec.ts",
+      "title": "Notifications > notifications from user interactions > User A sends a payment request to User C",
+      "state": "passed",
+      "durationMs": 819,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > app layout and responsiveness > toggles the navigation drawer",
+      "state": "passed",
+      "durationMs": 681,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > renders and paginates all transaction feeds > renders transactions item variations in feed",
+      "state": "passed",
+      "durationMs": 493,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > renders and paginates all transaction feeds > paginates public transaction feed",
+      "state": "passed",
+      "durationMs": 483,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > renders and paginates all transaction feeds > paginates contacts transaction feed",
+      "state": "passed",
+      "durationMs": 491,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > renders and paginates all transaction feeds > paginates personal transaction feed",
+      "state": "passed",
+      "durationMs": 481,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by date range > filters public transaction feed by date range",
+      "state": "passed",
+      "durationMs": 3973,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by date range > does not show public transactions for out of range date limits",
+      "state": "passed",
+      "durationMs": 2134,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by date range > filters contacts transaction feed by date range",
+      "state": "passed",
+      "durationMs": 3991,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by date range > does not show contacts transactions for out of range date limits",
+      "state": "passed",
+      "durationMs": 2135,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by date range > filters personal transaction feed by date range",
+      "state": "passed",
+      "durationMs": 3981,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by date range > does not show personal transactions for out of range date limits",
+      "state": "passed",
+      "durationMs": 2115,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > filters public transaction feed by amount range",
+      "state": "passed",
+      "durationMs": 1250,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > does not show public transactions for out of range amount limits",
+      "state": "passed",
+      "durationMs": 725,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > filters contacts transaction feed by amount range",
+      "state": "passed",
+      "durationMs": 1247,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > does not show contacts transactions for out of range amount limits",
+      "state": "passed",
+      "durationMs": 728,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > filters personal transaction feed by amount range",
+      "state": "passed",
+      "durationMs": 1217,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > does not show personal transactions for out of range amount limits",
+      "state": "passed",
+      "durationMs": 713,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > Feed Item Visibility > mine feed only shows personal transactions",
+      "state": "passed",
+      "durationMs": 401,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > Feed Item Visibility > first five items belong to contacts in public feed",
+      "state": "passed",
+      "durationMs": 297,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds.spec.ts",
+      "title": "Transaction Feed > Feed Item Visibility > friends feed only shows contact transactions",
+      "state": "passed",
+      "durationMs": 379,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-view.spec.ts",
+      "title": "Transaction View > transactions navigation tabs are hidden on a transaction view page",
+      "state": "passed",
+      "durationMs": 743,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-view.spec.ts",
+      "title": "Transaction View > likes a transaction",
+      "state": "passed",
+      "durationMs": 538,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-view.spec.ts",
+      "title": "Transaction View > comments on a transaction",
+      "state": "passed",
+      "durationMs": 726,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-view.spec.ts",
+      "title": "Transaction View > accepts a transaction request",
+      "state": "passed",
+      "durationMs": 563,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-view.spec.ts",
+      "title": "Transaction View > rejects a transaction request",
+      "state": "passed",
+      "durationMs": 589,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-view.spec.ts",
+      "title": "Transaction View > does not display accept/reject buttons on completed request",
+      "state": "passed",
+      "durationMs": 527,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "user-settings.spec.ts",
+      "title": "User Settings > renders the user settings form",
+      "state": "passed",
+      "durationMs": 682,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "user-settings.spec.ts",
+      "title": "User Settings > should display user setting form errors",
+      "state": "passed",
+      "durationMs": 1463,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "user-settings.spec.ts",
+      "title": "User Settings > updates first name, last name, email and phone number",
+      "state": "passed",
+      "durationMs": 1256,
+      "error": null,
+      "failedAt": null
+    }
+  ],
+  "ok": true
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="6.917" tests="8" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-04T15:46:54" tests="0" file="cypress/tests/ui/auth.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="User Sign-up and Login" timestamp="2026-12-04T15:46:54" tests="8" time="6.917" failures="0">
+    <testcase name="User Sign-up and Login should redirect unauthenticated user to signin page" time="0.493" classname="should redirect unauthenticated user to signin page">
+    </testcase>
+    <testcase name="User Sign-up and Login should redirect to the home page after login" time="0.768" classname="should redirect to the home page after login">
+    </testcase>
+    <testcase name="User Sign-up and Login should remember a user for 30 days after login" time="0.700" classname="should remember a user for 30 days after login">
+    </testcase>
+    <testcase name="User Sign-up and Login should allow a visitor to sign-up, login, and logout" time="2.325" classname="should allow a visitor to sign-up, login, and logout">
+    </testcase>
+    <testcase name="User Sign-up and Login should display login errors" time="0.418" classname="should display login errors">
+    </testcase>
+    <testcase name="User Sign-up and Login should display signup errors" time="1.095" classname="should display signup errors">
+    </testcase>
+    <testcase name="User Sign-up and Login should error for an invalid user" time="0.486" classname="should error for an invalid user">
+    </testcase>
+    <testcase name="User Sign-up and Login should error for an invalid password for existing user" time="0.475" classname="should error for an invalid password for existing user">
+    </testcase>
+  </testsuite>
+</testsuites>

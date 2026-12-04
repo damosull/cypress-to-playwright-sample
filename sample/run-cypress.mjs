@@ -22,7 +22,7 @@ const browser = args.browser ?? "electron";
 const viewport = args.viewport ?? "desktop";
 const out = args.out;
 const spec = args.spec ?? "cypress/tests/sample/*.spec.ts";
-const expected = Number(args.expected ?? 5);
+const expected = Number(args.expected ?? 5); // 0: any number of tests, all of which must pass
 if (!out) {
   console.error("run-cypress.mjs: --out is required");
   process.exit(2);
@@ -91,10 +91,13 @@ const summary = {
   other: tests.filter((t) => !["passed", "failed"].includes(t.state)).length,
   tests,
 };
-summary.ok = summary.passed === expected && tests.length === expected;
+summary.ok =
+  expected === 0
+    ? tests.length > 0 && summary.passed === tests.length
+    : summary.passed === expected && tests.length === expected;
 fs.writeFileSync(path.join(out, "results.json"), JSON.stringify(summary, null, 2) + "\n");
 console.log(
-  `cypress ${browser} ${viewport}: ${summary.passed}/${expected} passed` +
+  `cypress ${browser} ${viewport}: ${summary.passed}/${expected || tests.length} passed` +
     (summary.ok
       ? ""
       : `, failed: ${tests

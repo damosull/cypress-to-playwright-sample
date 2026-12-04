@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="12.818" tests="10" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-04T15:47:08" tests="0" file="cypress/tests/ui/new-transaction.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="New Transaction" timestamp="2026-12-04T15:47:08" tests="5" time="0.000" failures="0">
+    <testcase name="New Transaction navigates to the new transaction form, selects a user and submits a transaction payment" time="4.295" classname="navigates to the new transaction form, selects a user and submits a transaction payment">
+    </testcase>
+    <testcase name="New Transaction navigates to the new transaction form, selects a user and submits a transaction request" time="0.923" classname="navigates to the new transaction form, selects a user and submits a transaction request">
+    </testcase>
+    <testcase name="New Transaction displays new transaction errors" time="0.810" classname="displays new transaction errors">
+    </testcase>
+    <testcase name="New Transaction submits a transaction payment and verifies the deposit for the receiver" time="0.723" classname="submits a transaction payment and verifies the deposit for the receiver">
+    </testcase>
+    <testcase name="New Transaction submits a transaction request and accepts the request for the receiver" time="1.212" classname="submits a transaction request and accepts the request for the receiver">
+    </testcase>
+  </testsuite>
+  <testsuite name="searches for a user by attribute" timestamp="2026-12-04T15:47:16" tests="5" time="4.755" failures="0">
+    <testcase name="New Transaction searches for a user by attribute firstName" time="0.903" classname="firstName">
+    </testcase>
+    <testcase name="New Transaction searches for a user by attribute lastName" time="0.930" classname="lastName">
+    </testcase>
+    <testcase name="New Transaction searches for a user by attribute username" time="0.936" classname="username">
+    </testcase>
+    <testcase name="New Transaction searches for a user by attribute email" time="0.927" classname="email">
+    </testcase>
+    <testcase name="New Transaction searches for a user by attribute phoneNumber" time="0.919" classname="phoneNumber">
+    </testcase>
+  </testsuite>
+</testsuites>

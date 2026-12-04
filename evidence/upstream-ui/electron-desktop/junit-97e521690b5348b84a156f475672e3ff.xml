@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="3.407" tests="3" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-04T15:48:06" tests="0" file="cypress/tests/ui/user-settings.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="User Settings" timestamp="2026-12-04T15:48:06" tests="3" time="3.406" failures="0">
+    <testcase name="User Settings renders the user settings form" time="0.675" classname="renders the user settings form">
+    </testcase>
+    <testcase name="User Settings should display user setting form errors" time="1.449" classname="should display user setting form errors">
+    </testcase>
+    <testcase name="User Settings updates first name, last name, email and phone number" time="1.229" classname="updates first name, last name, email and phone number">
+    </testcase>
+  </testsuite>
+</testsuites>

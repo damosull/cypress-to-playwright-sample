@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="6.920" tests="7" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-04T15:47:22" tests="0" file="cypress/tests/ui/notifications.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Notifications" timestamp="2026-12-04T15:47:22" tests="1" time="0.000" failures="0">
+    <testcase name="Notifications renders an empty notifications state" time="0.668" classname="renders an empty notifications state">
+    </testcase>
+  </testsuite>
+  <testsuite name="notifications from user interactions" timestamp="2026-12-04T15:47:22" tests="6" time="6.244" failures="0">
+    <testcase name="Notifications notifications from user interactions User A likes a transaction of User B; User B gets notification that User A liked transaction " time="1.056" classname="User A likes a transaction of User B; User B gets notification that User A liked transaction ">
+    </testcase>
+    <testcase name="Notifications notifications from user interactions User C likes a transaction between User A and User B; User A and User B get notifications that User C liked transaction" time="1.268" classname="User C likes a transaction between User A and User B; User A and User B get notifications that User C liked transaction">
+    </testcase>
+    <testcase name="Notifications notifications from user interactions User A comments on a transaction of User B; User B gets notification that User A commented on their transaction" time="0.918" classname="User A comments on a transaction of User B; User B gets notification that User A commented on their transaction">
+    </testcase>
+    <testcase name="Notifications notifications from user interactions User C comments on a transaction between User A and User B; User A and B get notifications that User C commented on their transaction" time="1.303" classname="User C comments on a transaction between User A and User B; User A and B get notifications that User C commented on their transaction">
+    </testcase>
+    <testcase name="Notifications notifications from user interactions User A sends a payment to User B" time="0.770" classname="User A sends a payment to User B">
+    </testcase>
+    <testcase name="Notifications notifications from user interactions User A sends a payment request to User C" time="0.784" classname="User A sends a payment request to User C">
+    </testcase>
+  </testsuite>
+</testsuites>

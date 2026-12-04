@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="3.701" tests="6" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-04T15:48:01" tests="0" file="cypress/tests/ui/transaction-view.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Transaction View" timestamp="2026-12-04T15:48:01" tests="6" time="3.700" failures="0">
+    <testcase name="Transaction View transactions navigation tabs are hidden on a transaction view page" time="0.736" classname="transactions navigation tabs are hidden on a transaction view page">
+    </testcase>
+    <testcase name="Transaction View likes a transaction" time="0.527" classname="likes a transaction">
+    </testcase>
+    <testcase name="Transaction View comments on a transaction" time="0.708" classname="comments on a transaction">
+    </testcase>
+    <testcase name="Transaction View accepts a transaction request" time="0.556" classname="accepts a transaction request">
+    </testcase>
+    <testcase name="Transaction View rejects a transaction request" time="0.582" classname="rejects a transaction request">
+    </testcase>
+    <testcase name="Transaction View does not display accept/reject buttons on completed request" time="0.519" classname="does not display accept/reject buttons on completed request">
+    </testcase>
+  </testsuite>
+</testsuites>

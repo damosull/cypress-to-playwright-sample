@@ -52,3 +52,6 @@ amplifytools.xcconfig
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# This sample: local server logs and scratch output
+.sample/

@@ -1,12 +1,12 @@
 # Five Cypress tests moved to Playwright
 
-Not affiliated with or endorsed by Cypress.io.
-
 Five end-to-end tests from [Cypress's Real World App](https://github.com/cypress-io/cypress-realworld-app),
 the demonstration app Cypress publishes with its own test suite, moved to Playwright & TypeScript.
 Both suites sit side by side in this repository and run against the same app with retries off.
 Each test was proven to guard something: a patch breaks the feature in the app, and both suites
-must fail on the assertion that checks that feature.
+must fail on the assertion that checks that feature. Not affiliated with or endorsed by Cypress.io.
+
+By Damien O'Sullivan (Damo Does Things, Cork), who moves teams' Cypress suites to Playwright. [What a move of your suite involves](https://www.damodoesthings.com/playwright-test-automation#move) · [Moving your own suite starts with a QA health check](https://www.damodoesthings.com/qa-health-check)
 
 <img src="sample/graphic/results.png" width="100%" alt="Results table. For each of the five tests: Cypress passed 40 of 40 runs and Playwright 80 of 80 on a Mac, and both suites caught its break on the guarding line (Cypress lines 67, 65, 88, 71 and 106; Playwright lines 66, 45, 78, 59 and 94).">
 
@@ -190,9 +190,7 @@ real product's suite has more history, more flakes and more people. Five tests, 
 
 I've built Cypress suites from nothing at two companies, and moved a test suite to Playwright myself. I've built test automation from nothing at three companies, one grown to over 50,000 acceptance tests a day, and helped grow a Playwright suite from about 830 to 2,476 tests.
 
-[Damien O'Sullivan, Damo Does Things, Cork](https://www.damodoesthings.com/playwright-test-automation)
-
-[Moving your own suite starts with a QA health check](https://www.damodoesthings.com/qa-health-check)
+Damien O'Sullivan, Damo Does Things, Cork. [What a move of your suite involves](https://www.damodoesthings.com/playwright-test-automation#move) · [Moving your own suite starts with a QA health check](https://www.damodoesthings.com/qa-health-check)
 
 ## Credit
 

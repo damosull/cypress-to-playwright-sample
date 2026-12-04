@@ -1,0 +1,13 @@
+{
+  "commit": "7b2a339fe0cd68d90a68d1148c82bd6ef6ce9de6",
+  "dirtyFiles": "",
+  "recordedAt": "2026-12-04T15:15:54.356Z",
+  "machine": "Apple M2 Pro, 32 GB",
+  "os": "macOS 15.7.9",
+  "node": "v22.23.2",
+  "yarn": "1.22.22",
+  "cypress": "16.1.1",
+  "cypressElectron": "41.7.0",
+  "playwright": null,
+  "playwrightBrowserExecutables": null
+}

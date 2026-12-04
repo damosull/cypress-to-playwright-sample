@@ -7,7 +7,7 @@
   "02-bank-accounts-empty-state-missing": {
     "spec": "bankaccounts-empty-state.spec.ts",
     "cypressLine": 65,
-    "playwrightLine": 43
+    "playwrightLine": 45
   },
   "03-accepted-request-not-credited": {
     "spec": "new-transaction-request-accept.spec.ts",

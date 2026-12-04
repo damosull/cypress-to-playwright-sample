@@ -22,7 +22,7 @@ test.describe("Notifications", () => {
     }) => {
       const homeNotifications = waitForApi(page, "GET", "/notifications");
       await app.loginByXstate(userA.username);
-      await homeNotifications;
+      expect((await homeNotifications).ok(), "GET /notifications").toBe(true);
 
       const transaction = await testData.find<Transaction>("transactions", { senderId: userB.id });
       const notifications = waitForApi(page, "GET", "/notifications");
@@ -49,7 +49,7 @@ test.describe("Notifications", () => {
       // /notifications page's own request.
       const userBHomeNotifications = waitForApi(page, "GET", "/notifications");
       await app.switchUserByXstate(userB.username);
-      await userBHomeNotifications;
+      expect((await userBHomeNotifications).ok(), "GET /notifications").toBe(true);
 
       const userBNotifications = waitForApi(page, "GET", "/notifications");
       await page.goto("/notifications");

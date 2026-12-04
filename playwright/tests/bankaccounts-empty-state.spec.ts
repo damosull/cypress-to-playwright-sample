@@ -5,6 +5,8 @@ import { test, expect } from "../support/fixtures";
 import { API_URL, isOperation, waitForApi, waitForGraphQL } from "../support/api";
 import type { User } from "../../src/models";
 
+type BankAccountList = { data?: { listBankAccount?: unknown[] } };
+
 test.describe("Bank Accounts", () => {
   test.beforeEach(async ({ page, app, testData }) => {
     const user = await testData.find<User>("users");
@@ -20,7 +22,7 @@ test.describe("Bank Accounts", () => {
     await page.route(`${API_URL}/graphql`, async (route) => {
       if (!isOperation(route.request().postDataJSON(), "ListBankAccount")) return route.fallback();
       const response = await route.fetch();
-      const body = (await response.json()) as { data?: { listBankAccount?: unknown[] } };
+      const body = (await response.json().catch(() => ({}))) as BankAccountList;
       if (!response.ok() || !Array.isArray(body.data?.listBankAccount)) {
         accountsHidden = -1; // a broken answer is passed on untouched and fails the check below
         return route.fulfill({ response });

@@ -35,12 +35,14 @@ test.describe("User Sign-up and Login", () => {
     await page.getByTestId("signup-submit").click();
     expect((await signup).status(), "POST /users").toBe(201);
 
-    // Login User, through the form
+    // Login User, through the form. The home page's feed loads behind the onboarding dialog.
+    const homeFeed = waitForApi(page, "GET", "/transactions/public");
     await signInThroughForm(page, userInfo.username, userInfo.password);
 
     // Onboarding
     const dialog = page.getByTestId("user-onboarding-dialog");
     await expect(dialog).toBeVisible();
+    expect((await homeFeed).ok(), "GET /transactions/public").toBe(true);
     await expect(page.getByTestId("list-skeleton")).toHaveCount(0);
     await expect(page.getByTestId("nav-top-notifications-count")).toBeAttached();
     await page.getByTestId("user-onboarding-next").click();
@@ -66,6 +68,7 @@ test.describe("User Sign-up and Login", () => {
       "You're all set!"
     );
     await page.getByTestId("user-onboarding-next").click();
+    await expect(dialog).toBeHidden();
 
     await expect(page.getByTestId("transaction-list")).toBeVisible();
 

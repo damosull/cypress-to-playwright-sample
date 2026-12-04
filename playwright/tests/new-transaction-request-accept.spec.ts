@@ -42,23 +42,29 @@ test.describe("New Transaction", () => {
     await app.switchUserByXstate(contact.username);
 
     const personalTransactions = waitForApi(page, "GET", "/transactions");
-    await bySelLike(page, "personal-tab").click();
+    const personalTab = bySelLike(page, "personal-tab");
+    await personalTab.click();
     await personalTransactions;
+    await expect(personalTab).toHaveClass(/Mui-selected/);
 
     const request = bySelLike(page, "transaction-item").first();
     await expect(request).toContainText(transactionPayload.description);
     await request.click();
     await expect(page.getByTestId("transaction-detail-header")).toBeAttached();
+    const action = bySelLike(page, "transaction-action");
+    await expect(action).toHaveText("requested");
 
     const updateTransaction = waitForApi(page, "PATCH", /^\/transactions\/[^/]+$/);
     await bySelLike(page, "accept-request").click();
     expect((await updateTransaction).status(), "PATCH /transactions/:id").toBe(204);
+    // The page now shows the request as accepted: "charged" in its title, no accept button.
+    await expect(action).toHaveText("charged");
+    await expect(bySelLike(page, "accept-request")).toHaveCount(0);
     await expect(bySelLike(page, "transaction-detail-header")).toBeVisible();
     await expect(bySelLike(page, "transaction-amount")).toBeVisible();
     await expect(bySelLike(page, "sender-avatar")).toBeVisible();
     await expect(bySelLike(page, "receiver-avatar")).toBeVisible();
     await expect(bySelLike(page, "transaction-description")).toBeVisible();
-    await expect(bySelLike(page, "accept-request")).toHaveCount(0);
 
     // The requester has been paid.
     await app.switchUserByXstate(user.username);

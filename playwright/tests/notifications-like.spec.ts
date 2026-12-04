@@ -38,12 +38,18 @@ test.describe("Notifications", () => {
       const likeCount = bySelLike(page, "transaction-like-count");
       const likeButton = bySelLike(page, "like-button");
       await expect(likeCount).toHaveText("0");
+      const like = waitForApi(page, "POST", `/likes/${transaction.id}`);
       await likeButton.click();
+      expect((await like).ok(), "POST /likes/:transactionId").toBe(true);
       // a successful "like" should disable the button and increment the number of likes
       await expect(likeButton).toBeDisabled();
       await expect(likeCount).toHaveText("1");
 
+      // User B's home page loads its notifications first; the wait after it sees only the
+      // /notifications page's own request.
+      const userBHomeNotifications = waitForApi(page, "GET", "/notifications");
       await app.switchUserByXstate(userB.username);
+      await userBHomeNotifications;
 
       const userBNotifications = waitForApi(page, "GET", "/notifications");
       await page.goto("/notifications");
@@ -51,6 +57,8 @@ test.describe("Notifications", () => {
 
       const items = bySelLike(page, "notification-list-item");
       await expect(items).toHaveCount(9);
+      expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      expect(userA.firstName, "user A has a first name to look for").not.toBe("");
       await expect(items.first()).toContainText(userA.firstName);
       await expect(items.first()).toContainText("liked");
 

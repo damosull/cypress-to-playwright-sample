@@ -1,4 +1,4 @@
-// One upstream test, copied for this sample: cypress/tests/ui/notifications.spec.ts, lines 1-26 & 28-81,
+// One upstream test, copied for this sample: cypress/tests/ui/notifications.spec.ts, lines 1-81,
 // at upstream commit 0729f68. Copied verbatim: the describe block, its hooks and this
 // one test; the file's other tests are left out.
 import { isMobile } from "../../support/utils";

@@ -303,12 +303,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1775,
+                      "duration": 1907,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:51:40.303Z",
+                      "startTime": "2026-12-04T21:27:53.244Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -326,12 +326,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2505,
+                      "duration": 2527,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:51:54.553Z",
+                      "startTime": "2026-12-04T21:28:07.957Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -349,12 +349,12 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2247,
+                      "duration": 2387,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:52:12.237Z",
+                      "startTime": "2026-12-04T21:28:25.872Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -372,12 +372,12 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2077,
+                      "duration": 2024,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:52:28.159Z",
+                      "startTime": "2026-12-04T21:28:42.050Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -423,7 +423,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5873,
+                      "duration": 5893,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('bankaccount-list')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByTestId('bankaccount-list') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('bankaccount-list')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('bankaccount-list')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByTestId('bankaccount-list') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('bankaccount-list')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/bankaccounts-empty-state.spec.ts:45:56",
@@ -447,7 +447,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:51:42.338Z",
+                      "startTime": "2026-12-04T21:27:55.430Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -486,7 +486,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 6168,
+                      "duration": 6101,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('bankaccount-list')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByTestId('bankaccount-list') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('bankaccount-list')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('bankaccount-list')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByTestId('bankaccount-list') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('bankaccount-list')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/bankaccounts-empty-state.spec.ts:45:56",
@@ -510,7 +510,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:51:57.723Z",
+                      "startTime": "2026-12-04T21:28:11.320Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -549,7 +549,7 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 6036,
+                      "duration": 6037,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('bankaccount-list')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByTestId('bankaccount-list') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('bankaccount-list')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('bankaccount-list')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByTestId('bankaccount-list') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('bankaccount-list')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/bankaccounts-empty-state.spec.ts:45:56",
@@ -573,7 +573,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:52:14.745Z",
+                      "startTime": "2026-12-04T21:28:28.508Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -612,7 +612,7 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 5825,
+                      "duration": 5859,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('bankaccount-list')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByTestId('bankaccount-list') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('bankaccount-list')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('bankaccount-list')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByTestId('bankaccount-list') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('bankaccount-list')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/bankaccounts-empty-state.spec.ts:45:56",
@@ -636,7 +636,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:52:30.491Z",
+                      "startTime": "2026-12-04T21:28:44.340Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -703,12 +703,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1741,
+                      "duration": 1921,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:51:48.537Z",
+                      "startTime": "2026-12-04T21:28:01.660Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -726,12 +726,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2621,
+                      "duration": 2700,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:52:04.404Z",
+                      "startTime": "2026-12-04T21:28:17.953Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -749,12 +749,12 @@
                       "workerIndex": 5,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2169,
+                      "duration": 2229,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:52:21.141Z",
+                      "startTime": "2026-12-04T21:28:34.898Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -772,12 +772,12 @@
                       "workerIndex": 7,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2403,
+                      "duration": 2358,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:52:36.641Z",
+                      "startTime": "2026-12-04T21:28:50.554Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -830,12 +830,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1696,
+                          "duration": 1700,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:51:50.429Z",
+                          "startTime": "2026-12-04T21:28:03.744Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -853,12 +853,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1848,
+                          "duration": 1825,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:52:07.616Z",
+                          "startTime": "2026-12-04T21:28:21.249Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -876,12 +876,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1762,
+                          "duration": 1857,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:52:23.541Z",
+                          "startTime": "2026-12-04T21:28:37.334Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -899,12 +899,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1721,
+                          "duration": 1686,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:52:39.202Z",
+                          "startTime": "2026-12-04T21:28:53.057Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -959,12 +959,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2120,
+                          "duration": 2192,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:51:52.135Z",
+                          "startTime": "2026-12-04T21:28:05.453Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -982,12 +982,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2290,
+                          "duration": 2302,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:52:09.473Z",
+                          "startTime": "2026-12-04T21:28:23.084Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1005,12 +1005,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2530,
+                          "duration": 2526,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:52:25.312Z",
+                          "startTime": "2026-12-04T21:28:39.200Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1028,12 +1028,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2092,
+                          "duration": 2121,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:52:40.932Z",
+                          "startTime": "2026-12-04T21:28:54.751Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1055,8 +1055,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-04T16:51:39.981Z",
-    "duration": 63090.618,
+    "startTime": "2026-12-04T21:27:52.926Z",
+    "duration": 63992.979,
     "expected": 16,
     "skipped": 0,
     "unexpected": 4,

@@ -303,7 +303,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 6492,
+                      "duration": 6638,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68",
@@ -327,7 +327,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:16.339Z",
+                      "startTime": "2026-12-04T21:25:47.117Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -366,7 +366,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7386,
+                      "duration": 7305,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68",
@@ -390,7 +390,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:30.177Z",
+                      "startTime": "2026-12-04T21:26:01.320Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -429,7 +429,7 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7049,
+                      "duration": 7220,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68",
@@ -453,7 +453,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:47.518Z",
+                      "startTime": "2026-12-04T21:26:18.931Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -492,7 +492,7 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 6436,
+                      "duration": 6419,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68",
@@ -516,7 +516,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:49:03.520Z",
+                      "startTime": "2026-12-04T21:26:35.166Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -583,12 +583,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 854,
+                      "duration": 969,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:23.415Z",
+                      "startTime": "2026-12-04T21:25:54.364Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -606,12 +606,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1615,
+                      "duration": 1683,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:38.834Z",
+                      "startTime": "2026-12-04T21:26:09.977Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -629,12 +629,12 @@
                       "workerIndex": 5,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1255,
+                      "duration": 1202,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:55.213Z",
+                      "startTime": "2026-12-04T21:26:26.770Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -652,12 +652,12 @@
                       "workerIndex": 7,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 868,
+                      "duration": 830,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:49:10.524Z",
+                      "startTime": "2026-12-04T21:26:42.152Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -703,12 +703,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1683,
+                      "duration": 1737,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:24.424Z",
+                      "startTime": "2026-12-04T21:25:55.466Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -726,12 +726,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1904,
+                      "duration": 1918,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:41.018Z",
+                      "startTime": "2026-12-04T21:26:12.284Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -749,12 +749,12 @@
                       "workerIndex": 5,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2094,
+                      "duration": 2098,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:48:56.701Z",
+                      "startTime": "2026-12-04T21:26:28.180Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -772,12 +772,12 @@
                       "workerIndex": 7,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2324,
+                      "duration": 2443,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:49:11.536Z",
+                      "startTime": "2026-12-04T21:26:43.115Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -830,12 +830,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1597,
+                          "duration": 1641,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:48:26.116Z",
+                          "startTime": "2026-12-04T21:25:57.212Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -853,12 +853,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1829,
+                          "duration": 1803,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:48:42.935Z",
+                          "startTime": "2026-12-04T21:26:14.212Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -876,12 +876,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1853,
+                          "duration": 1849,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:48:58.805Z",
+                          "startTime": "2026-12-04T21:26:30.287Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -899,12 +899,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1626,
+                          "duration": 1753,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:49:13.869Z",
+                          "startTime": "2026-12-04T21:26:45.569Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -959,12 +959,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2138,
+                          "duration": 2158,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:48:27.722Z",
+                          "startTime": "2026-12-04T21:25:58.862Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -982,12 +982,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2283,
+                          "duration": 2430,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:48:44.775Z",
+                          "startTime": "2026-12-04T21:26:16.024Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1005,12 +1005,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2523,
+                          "duration": 2673,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:49:00.669Z",
+                          "startTime": "2026-12-04T21:26:32.146Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1028,12 +1028,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2082,
+                          "duration": 2074,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:49:15.503Z",
+                          "startTime": "2026-12-04T21:26:47.331Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1055,8 +1055,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-04T16:48:16.033Z",
-    "duration": 61594.341,
+    "startTime": "2026-12-04T21:25:46.806Z",
+    "duration": 62654.992,
     "expected": 16,
     "skipped": 0,
     "unexpected": 4,

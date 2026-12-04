@@ -31,7 +31,7 @@ Commit `c5da653`, Apple M2 Pro, 32 GB, macOS 15.7.9, Node v22.23.2.
 ## Stability: Playwright
 
 20 runs, 20 with every test passing; 400 of 400 test runs passed.
-Commit `cb8c34f`, Apple M2 Pro, 32 GB, macOS 15.7.9, Node v22.23.2.
+Commit `64a3057`, Apple M2 Pro, 32 GB, macOS 15.7.9, Node v22.23.2.
 
 | Test | chromium | firefox | webkit | mobile-chromium |
 | --- | --- | --- | --- | --- |

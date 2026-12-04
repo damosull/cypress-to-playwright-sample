@@ -35,7 +35,7 @@ Source: [evidence/SUMMARY.md](evidence/SUMMARY.md), generated from the results u
   and mobile (375 x 667) size: 20 of 20 runs with every test passing, 200 of 200 test runs
   ([evidence/baseline/](evidence/baseline/)). First run before the move; re-run after it with the
   mobile size fixed, tests and app unchanged ([NOTE.md](evidence/baseline/NOTE.md)).
-- **Breaks:** each of the five patches failed exactly one test in each suite, the one it targets, on its guarding line, in both Cypress configurations and all four Playwright projects. With the patch reverted, both suites passed in full ([evidence/breaks/](evidence/breaks/)).
+- **Breaks:** each of the five patches failed exactly one test in each suite, the one it targets, on its guarding line, in both Cypress configurations and all four Playwright projects. With the patch reverted, both suites passed in full ([evidence/breaks/](evidence/breaks/); the Playwright half was re-run after two Playwright tests changed, [NOTE.md](evidence/breaks/NOTE.md)).
 - **Run time,** median per test: Cypress on Electron at desktop size 0.8 s to 2.8 s, Playwright on Chromium at desktop size 0.8 s to 2.1 s. Five tests are too few to claim a speed difference.
   [TIMES.md](TIMES.md) has the numbers and how long the work took.
 - **CI:** the workflow ([.github/workflows/tests.yml](.github/workflows/tests.yml)) runs Cypress on

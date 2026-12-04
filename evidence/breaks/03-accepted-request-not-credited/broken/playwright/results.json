@@ -303,12 +303,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1753,
+                      "duration": 1985,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:06.122Z",
+                      "startTime": "2026-12-04T21:30:01.458Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -326,12 +326,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2602,
+                      "duration": 2473,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:20.533Z",
+                      "startTime": "2026-12-04T21:30:16.107Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -349,12 +349,12 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2386,
+                      "duration": 2347,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:38.475Z",
+                      "startTime": "2026-12-04T21:30:33.722Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -372,12 +372,12 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2002,
+                      "duration": 2031,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:54.937Z",
+                      "startTime": "2026-12-04T21:30:50.080Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -423,12 +423,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 810,
+                      "duration": 846,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:08.131Z",
+                      "startTime": "2026-12-04T21:30:03.716Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -446,12 +446,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 940,
+                      "duration": 929,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:23.865Z",
+                      "startTime": "2026-12-04T21:30:19.297Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -469,12 +469,12 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1048,
+                      "duration": 1093,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:41.106Z",
+                      "startTime": "2026-12-04T21:30:36.309Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -492,12 +492,12 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 754,
+                      "duration": 809,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:57.178Z",
+                      "startTime": "2026-12-04T21:30:52.339Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -543,7 +543,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 6934,
+                      "duration": 6850,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51",
@@ -567,7 +567,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:08.949Z",
+                      "startTime": "2026-12-04T21:30:04.570Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -606,7 +606,7 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7036,
+                      "duration": 7066,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51",
@@ -630,7 +630,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:24.817Z",
+                      "startTime": "2026-12-04T21:30:20.236Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -669,7 +669,7 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7258,
+                      "duration": 7184,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51",
@@ -693,7 +693,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:42.165Z",
+                      "startTime": "2026-12-04T21:30:37.413Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -732,7 +732,7 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7525,
+                      "duration": 7440,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n",
                         "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51",
@@ -756,7 +756,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T16:55:57.941Z",
+                      "startTime": "2026-12-04T21:30:53.158Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -830,12 +830,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1681,
+                          "duration": 1709,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:55:16.269Z",
+                          "startTime": "2026-12-04T21:30:11.794Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -853,12 +853,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2593,
+                          "duration": 2482,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:55:32.433Z",
+                          "startTime": "2026-12-04T21:30:27.862Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -876,12 +876,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2001,
+                          "duration": 1963,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:55:49.827Z",
+                          "startTime": "2026-12-04T21:30:45.000Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -899,12 +899,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1714,
+                          "duration": 1717,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:56:05.830Z",
+                          "startTime": "2026-12-04T21:31:00.981Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -959,12 +959,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2144,
+                          "duration": 2176,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:55:18.080Z",
+                          "startTime": "2026-12-04T21:30:13.631Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -982,12 +982,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2298,
+                          "duration": 2314,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:55:35.701Z",
+                          "startTime": "2026-12-04T21:30:30.935Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1005,12 +1005,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2559,
+                          "duration": 2598,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:55:52.055Z",
+                          "startTime": "2026-12-04T21:30:47.168Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1028,12 +1028,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2137,
+                          "duration": 2064,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T16:56:07.678Z",
+                          "startTime": "2026-12-04T21:31:02.824Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1055,8 +1055,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-04T16:55:05.769Z",
-    "duration": 64091.846000000005,
+    "startTime": "2026-12-04T21:30:01.158Z",
+    "duration": 63773.685,
     "expected": 16,
     "skipped": 0,
     "unexpected": 4,

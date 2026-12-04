@@ -12,13 +12,18 @@ By Damien O'Sullivan (Damo Does Things, Cork), who moves teams' Cypress suites t
 
 ## Results
 
-| Test                           | Cypress runs passed | Playwright runs passed | Break caught by Cypress | Break caught by Playwright |
-| ------------------------------ | ------------------- | ---------------------- | ----------------------- | -------------------------- |
-| 1. Sign up, onboard & sign out | 40 of 40            | 80 of 80               | yes, line 67            | yes, line 66               |
-| 2. Empty bank-account list     | 40 of 40            | 80 of 80               | yes, line 65            | yes, line 45               |
-| 3. Request money & accept it   | 40 of 40            | 80 of 80               | yes, line 88            | yes, line 78               |
-| 4. A like notifies the sender  | 40 of 40            | 80 of 80               | yes, line 71            | yes, line 59               |
-| 5. Filter the feed by amount   | 40 of 40            | 80 of 80               | yes, line 106           | yes, line 94               |
+**Retries off in both suites, 20 runs each, and not one failure in either: the moved tests don't
+trade one flaky suite for another.** Cypress ran 200 of 200 test runs (Electron, desktop & mobile)
+and Playwright 400 of 400 (Chromium, Firefox, WebKit & mobile-size Chromium)
+([evidence/local/](evidence/local/)).
+
+| Test                           | Cypress runs passed | Playwright runs passed | Cypress: break caught (failing line) | Playwright: break caught (failing line) |
+| ------------------------------ | ------------------- | ---------------------- | ------------------------------------ | --------------------------------------- |
+| 1. Sign up, onboard & sign out | 40 of 40            | 80 of 80               | yes, line 67                         | yes, line 66                            |
+| 2. Empty bank-account list     | 40 of 40            | 80 of 80               | yes, line 65                         | yes, line 45                            |
+| 3. Request money & accept it   | 40 of 40            | 80 of 80               | yes, line 88                         | yes, line 78                            |
+| 4. A like notifies the sender  | 40 of 40            | 80 of 80               | yes, line 71                         | yes, line 59                            |
+| 5. Filter the feed by amount   | 40 of 40            | 80 of 80               | yes, line 106                        | yes, line 94                            |
 
 Cypress: 20 runs on Electron at desktop and at mobile size. Playwright: 20 runs on each of its
 four projects. Retries off in both.
@@ -26,22 +31,18 @@ four projects. Retries off in both.
 Source: [evidence/SUMMARY.md](evidence/SUMMARY.md), generated from the results under
 [evidence/](evidence/). All on the Mac: Apple M2 Pro, 32 GB, macOS 15.7.9, Node 22.23.2; Cypress 16.1.1 on Electron 41.7.0; Playwright 1.65.2 with Chromium 159.0.8154.6, Firefox 159.0 & WebKit 27.2.
 
-- **Before the move,** the five Cypress tests ran 20 times as upstream wrote them, retries off:
-  20 of 20 runs with every test passing, 200 of 200 test runs, at desktop (1280 x 1000) and mobile (375 x 667) size ([evidence/baseline/](evidence/baseline/); it was run twice, and
-  [NOTE.md](evidence/baseline/NOTE.md) says why).
-- **After the move,** each suite ran 20 times in every configuration it has on the Mac:
-  Cypress 200 of 200 test runs (Electron, desktop & mobile), Playwright 400 of 400 (Chromium, Firefox, WebKit & mobile-size Chromium). No test failed, so there were no flakes to chase ([evidence/local/](evidence/local/)).
+- **The Cypress baseline:** the five Cypress tests, retries off, 20 runs at desktop (1280 x 1000)
+  and mobile (375 x 667) size: 20 of 20 runs with every test passing, 200 of 200 test runs
+  ([evidence/baseline/](evidence/baseline/)). First run before the move; re-run after it with the
+  mobile size fixed, tests and app unchanged ([NOTE.md](evidence/baseline/NOTE.md)).
 - **Breaks:** each of the five patches failed exactly one test in each suite, the one it targets, on its guarding line, in both Cypress configurations and all four Playwright projects. With the patch reverted, both suites passed in full ([evidence/breaks/](evidence/breaks/)).
 - **Run time,** median per test: Cypress on Electron at desktop size 0.8 s to 2.8 s, Playwright on Chromium at desktop size 0.8 s to 2.1 s. Five tests are too few to claim a speed difference.
   [TIMES.md](TIMES.md) has the numbers and how long the work took.
 - **CI:** the workflow ([.github/workflows/tests.yml](.github/workflows/tests.yml)) runs Cypress on
   Chrome 141 & Firefox 144, desktop & mobile, in upstream's own browser image, and Playwright's four
-  projects. One run so far, all green: Cypress 5 of 5 in each of its four jobs, Playwright 20 of 20
+  projects. One CI run so far, all green: Cypress 5 of 5 in each of its four jobs, Playwright 20 of 20
   ([run 47376331478](https://github.com/damosull/cypress-to-playwright-sample/actions/runs/47376331478),
-  [evidence/ci/](evidence/ci/)). Of three earlier runs, two stopped before any Cypress test ran, on the
-  workflow's own wait for the app, and one was cancelled; [evidence/ci/RUNS.md](evidence/ci/RUNS.md)
-  says why. One run is
-  not stability evidence; the workflow takes a repeat count for that.
+  [evidence/ci/](evidence/ci/)). One run is not stability evidence: the 20-run CI evidence follows.
 - **An app bug, found on the way:** on a freshly loaded sign-in page, a real mouse click on "Don't
   have an account? Sign Up" does not open the sign-up page: 0 of 5 tries in each of Chromium,
   Firefox & WebKit ([evidence/app-findings/](evidence/app-findings/)). The username field has

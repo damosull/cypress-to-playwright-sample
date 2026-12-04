@@ -122,12 +122,12 @@ line beside it, with what a line-by-line conversion would carry across.
 | Test                       | Cypress steps & assertions | moved  | moved and made stricter | covered at a cheaper layer | dropped and flagged | of which Percy |
 | -------------------------- | -------------------------- | ------ | ----------------------- | -------------------------- | ------------------- | -------------- |
 | Shared set-up              | 12                         | 9      | 0                       | 0                          | 3                   | 1              |
-| 1. Sign-up, login & logout | 32                         | 19     | 6                       | 0                          | 7                   | 7              |
+| 1. Sign-up, login & logout | 32                         | 20     | 5                       | 0                          | 7                   | 7              |
 | 2. Empty bank-account list | 15                         | 11     | 2                       | 0                          | 2                   | 1              |
 | 3. Request & accept        | 28                         | 19     | 4                       | 0                          | 5                   | 4              |
 | 4. Like & notify           | 27                         | 14     | 8                       | 0                          | 5                   | 4              |
 | 5. Amount-range filter     | 23                         | 10     | 6                       | 0                          | 7                   | 2              |
-| **All**                    | **137**                    | **82** | **26**                  | **0**                      | **29**              | **19**         |
+| **All**                    | **137**                    | **83** | **25**                  | **0**                      | **29**              | **19**         |
 
 Counted from LEDGER.md by [sample/count-ledger.mjs](sample/count-ledger.mjs) into
 [evidence/ledger-counts.json](evidence/ledger-counts.json).

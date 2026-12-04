@@ -2,8 +2,8 @@
   "Test 1": {
     "rows": 32,
     "percy": 7,
-    "moved": 19,
-    "moved and made stricter": 6,
+    "moved": 20,
+    "moved and made stricter": 5,
     "covered at a cheaper layer": 0,
     "dropped and flagged": 7
   },
@@ -50,8 +50,8 @@
   "All": {
     "rows": 137,
     "percy": 19,
-    "moved": 82,
-    "moved and made stricter": 26,
+    "moved": 83,
+    "moved and made stricter": 25,
     "covered at a cheaper layer": 0,
     "dropped and flagged": 29
   }

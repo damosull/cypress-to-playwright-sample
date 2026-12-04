@@ -7,8 +7,8 @@ where they pointed to something real. Where a finding depended on app code the r
 allowed to open, the app source was checked first and is cited.
 
 After the fixes, all five tests pass in all four projects, and each break still fails on its
-guarding assertion (Chromium desktop and mobile re-checked; the full break runs are in
-`evidence/breaks/`). LEDGER.md's marks and totals were updated to match, and its line numbers after the second pass (below) found four rows missed.
+guarding assertion (Chromium desktop and mobile re-checked then; the full break runs, in every
+configuration of both suites, are in `evidence/breaks/`). LEDGER.md's marks, totals and line numbers were updated to match; the second pass (below) found four line numbers that had been missed, since fixed.
 
 ## Test 1, auth-signup-onboarding
 
@@ -28,7 +28,7 @@ guarding assertion (Chromium desktop and mobile re-checked; the full break runs 
 | 1   | Dropped post-login notifications wait lets the later wait match the home page's request | Fixed: `beforeEach` waits for the home page's notifications (lines 14, 16). Ledger 2.6 now "moved".                                                                                                                                                                                                                       |
 | 2   | Dialog-first order rests on unverified app behaviour                                    | Checked and cited: the dialog and the list read the same bank-accounts service (`src/containers/App.tsx:41`) and the dialog opens only on its empty result (`src/containers/UserOnboardingContainer.tsx:55-62`). Test comment and ledger 2.11 cite both; break 02 fails on line 45 in every project (`evidence/breaks/`). |
 | 3   | `accountsHidden` claim holds                                                            | No change.                                                                                                                                                                                                                                                                                                                |
-| 4   | A broken GraphQL answer would end in a time-out                                         | Fixed: the route handler passes a broken answer on untouched and records it, so the named check at line 37 fails instead (lines 26-29).                                                                                                                                                                                   |
+| 4   | A broken GraphQL answer would end in a time-out                                         | Fixed: the route handler passes a broken answer on untouched and records it, so the named check at line 39 fails instead (lines 26-29).                                                                                                                                                                                   |
 | 5   | Two separate awaits can leave an unhandled rejection                                    | Fixed: `Promise.all` (line 38).                                                                                                                                                                                                                                                                                           |
 | 6   | Ledger accuracy                                                                         | No change needed then; line numbers updated after the fixes.                                                                                                                                                                                                                                                              |
 

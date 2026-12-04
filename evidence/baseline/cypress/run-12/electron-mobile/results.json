@@ -5,9 +5,9 @@
   "viewport": "mobile",
   "viewportSize": "375x667",
   "cypressVersion": "16.1.1",
-  "startedAt": "2026-12-04T15:26:02.752Z",
-  "endedAt": "2026-12-04T15:26:19.304Z",
-  "wallMs": 8241,
+  "startedAt": "2026-12-04T16:30:30.947Z",
+  "endedAt": "2026-12-04T16:30:48.445Z",
+  "wallMs": 9153,
   "expected": 5,
   "passed": 5,
   "failed": 0,
@@ -17,7 +17,7 @@
       "spec": "auth-signup-onboarding.spec.ts",
       "title": "User Sign-up and Login > should allow a visitor to sign-up, login, and logout",
       "state": "passed",
-      "durationMs": 2844,
+      "durationMs": 3051,
       "error": null,
       "failedAt": null
     },
@@ -25,7 +25,7 @@
       "spec": "bankaccounts-empty-state.spec.ts",
       "title": "Bank Accounts > renders an empty bank account list state with onboarding modal",
       "state": "passed",
-      "durationMs": 770,
+      "durationMs": 783,
       "error": null,
       "failedAt": null
     },
@@ -33,7 +33,7 @@
       "spec": "new-transaction-request-accept.spec.ts",
       "title": "New Transaction > submits a transaction request and accepts the request for the receiver",
       "state": "passed",
-      "durationMs": 1632,
+      "durationMs": 2281,
       "error": null,
       "failedAt": null
     },
@@ -41,7 +41,7 @@
       "spec": "notifications-like.spec.ts",
       "title": "Notifications > notifications from user interactions > User A likes a transaction of User B; User B gets notification that User A liked transaction ",
       "state": "passed",
-      "durationMs": 1394,
+      "durationMs": 1582,
       "error": null,
       "failedAt": null
     },
@@ -49,10 +49,11 @@
       "spec": "transaction-feeds-amount-range.spec.ts",
       "title": "Transaction Feed > filters transaction feeds by amount range > filters public transaction feed by amount range",
       "state": "passed",
-      "durationMs": 1576,
+      "durationMs": 1429,
       "error": null,
       "failedAt": null
     }
   ],
+  "viewportAsExpected": true,
   "ok": true
 }

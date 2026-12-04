@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="2.823" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-04T16:41:53" tests="0" file="cypress/tests/sample/auth-signup-onboarding.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="User Sign-up and Login" timestamp="2026-12-04T16:41:53" tests="1" time="2.821" failures="0">
+    <testcase name="User Sign-up and Login should allow a visitor to sign-up, login, and logout" time="2.790" classname="should allow a visitor to sign-up, login, and logout">
+    </testcase>
+  </testsuite>
+</testsuites>

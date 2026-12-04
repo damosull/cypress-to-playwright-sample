@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="1.374" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-04T16:29:51" tests="0" file="cypress/tests/sample/notifications-like.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Notifications" timestamp="2026-12-04T16:29:51" tests="0" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="notifications from user interactions" timestamp="2026-12-04T16:29:51" tests="1" time="1.372" failures="0">
+    <testcase name="Notifications notifications from user interactions User A likes a transaction of User B; User B gets notification that User A liked transaction " time="1.336" classname="User A likes a transaction of User B; User B gets notification that User A liked transaction ">
+    </testcase>
+  </testsuite>
+</testsuites>

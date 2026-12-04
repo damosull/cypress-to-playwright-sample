@@ -36,8 +36,8 @@ patches, the move, first runs & fixes, the ledger, the reviews & their fixes), a
 minutes a test; 61 minutes of shared set-up. The machine time for 20-run evidence runs
 unattended and is not counted.
 
-These five were picked as the hardest in the UI suite (METHOD.md), so using their pace for every
-other test errs long. A working day below is six hours of focused work.
+These five were chosen to cover the UI suite's hard patterns (METHOD.md), so using their pace for
+every other test errs long. A working day below is six hours of focused work.
 
 ## Days
 
@@ -55,12 +55,17 @@ fixture with its own seeding & lookups, and sign-in through four providers' test
 
 Not in the days, because nothing here measured them:
 
-- **Component tests (10).** Playwright's component testing is still marked experimental. Keeping
-  them in Cypress component testing, or moving them to Vitest with Testing Library, is a decision
-  for the team, not a line-by-line move.
+- **Component tests (10).** Playwright's component testing is stable in 1.65.2, the version pinned
+  here: it is part of `@playwright/test`, and the old experimental packages are gone
+  ([playwright.dev/docs/test-components](https://playwright.dev/docs/test-components)). So these
+  can move to Playwright with the rest, and the team no longer needs Cypress for them. They are
+  still not in the days: no component test was moved here, so there is no measured pace for them,
+  and Playwright's model (stories mounted from a gallery) differs from `cy.mount` enough that the
+  end-to-end pace does not carry across.
 - **Auth-provider accounts.** The 12 tests need test tenants at Auth0, Okta, Cognito and Google.
 - **The team's own review** of each moved test, and their CI changes (below).
-- **Visual checks.** 93 Percy snapshots check nothing without a Percy account. A team that uses
-  them would add `toHaveScreenshot` baselines, which is its own piece of work.
+- **Visual checks.** The 93 Percy snapshots need Cypress's own Percy token; a team on Percy keeps
+  them with @percy/playwright, or moves to Playwright's toHaveScreenshot, which is its own piece of
+  work.
 
 How the move would end in CI, one test at a time, is in README.md, "How a real move ends".

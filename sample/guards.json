@@ -1,7 +1,27 @@
 {
-  "01-signup-onboarding-does-not-finish": { "spec": "auth-signup-onboarding.spec.ts", "cypressLine": 67, "playwrightLine": null },
-  "02-bank-accounts-empty-state-missing": { "spec": "bankaccounts-empty-state.spec.ts", "cypressLine": 65, "playwrightLine": null },
-  "03-accepted-request-not-credited": { "spec": "new-transaction-request-accept.spec.ts", "cypressLine": 88, "playwrightLine": null },
-  "04-like-does-not-notify-sender": { "spec": "notifications-like.spec.ts", "cypressLine": 71, "playwrightLine": null },
-  "05-amount-filter-ignores-minimum": { "spec": "transaction-feeds-amount-range.spec.ts", "cypressLine": 106, "playwrightLine": null }
+  "01-signup-onboarding-does-not-finish": {
+    "spec": "auth-signup-onboarding.spec.ts",
+    "cypressLine": 67,
+    "playwrightLine": 64
+  },
+  "02-bank-accounts-empty-state-missing": {
+    "spec": "bankaccounts-empty-state.spec.ts",
+    "cypressLine": 65,
+    "playwrightLine": 36
+  },
+  "03-accepted-request-not-credited": {
+    "spec": "new-transaction-request-accept.spec.ts",
+    "cypressLine": 88,
+    "playwrightLine": 72
+  },
+  "04-like-does-not-notify-sender": {
+    "spec": "notifications-like.spec.ts",
+    "cypressLine": 71,
+    "playwrightLine": 53
+  },
+  "05-amount-filter-ignores-minimum": {
+    "spec": "transaction-feeds-amount-range.spec.ts",
+    "cypressLine": 106,
+    "playwrightLine": 71
+  }
 }

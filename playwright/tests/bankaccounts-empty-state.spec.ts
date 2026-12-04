@@ -13,14 +13,12 @@ test.describe("Bank Accounts", () => {
 
   test("renders an empty bank account list state with onboarding modal", async ({ page }) => {
     // The bank-account list query goes to the real server; its answer comes back emptied.
+    let accountsHidden = 0;
     await page.route(`${API_URL}/graphql`, async (route) => {
       if (!isOperation(route.request().postDataJSON(), "ListBankAccount")) return route.fallback();
       const response = await route.fetch();
       const body = (await response.json()) as { data: { listBankAccount: unknown[] } };
-      expect(
-        body.data.listBankAccount.length,
-        "the seeded user has bank accounts to hide"
-      ).toBeGreaterThan(0);
+      accountsHidden = body.data.listBankAccount.length;
       body.data.listBankAccount = [];
       await route.fulfill({ response, json: body });
     });
@@ -30,6 +28,7 @@ test.describe("Bank Accounts", () => {
     await page.goto("/bankaccounts");
     await notifications;
     await listBankAccount;
+    expect(accountsHidden, "bank accounts in the real answer").toBeGreaterThan(0);
 
     // The dialog opens only once the bank-account query has come back empty, so it comes first:
     // after it, the list and the empty state below have rendered from the emptied answer.

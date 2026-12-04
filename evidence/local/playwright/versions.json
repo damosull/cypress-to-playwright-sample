@@ -1,0 +1,17 @@
+{
+  "commit": "cb8c34fb40eaaf5d8143734805b177ee14de954b",
+  "dirtyFiles": "M .github/workflows/tests.yml\n M README.md",
+  "recordedAt": "2026-12-04T16:08:05.149Z",
+  "machine": "Apple M2 Pro, 32 GB",
+  "os": "macOS 15.7.9",
+  "node": "v22.23.2",
+  "yarn": "1.22.22",
+  "cypress": "16.1.1",
+  "cypressElectron": "41.7.0",
+  "playwright": "1.65.2",
+  "playwrightBrowserExecutables": {
+    "chromium": "/Users/damien/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "firefox": "/Users/damien/Library/Caches/ms-playwright/firefox-1572/firefox/Nightly.app/Contents/MacOS/firefox",
+    "webkit": "/Users/damien/Library/Caches/ms-playwright/webkit-2388/pw_run.sh"
+  }
+}

@@ -45,7 +45,7 @@ test.describe("New Transaction", () => {
     const personalTab = bySelLike(page, "personal-tab");
     await personalTab.click();
     await personalTransactions;
-    await expect(personalTab).toHaveClass(/Mui-selected/);
+    await expect(personalTab).toHaveAttribute("aria-selected", "true");
 
     const request = bySelLike(page, "transaction-item").first();
     await expect(request).toContainText(transactionPayload.description);

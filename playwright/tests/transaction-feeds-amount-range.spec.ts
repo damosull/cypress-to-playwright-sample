@@ -66,7 +66,7 @@ test.describe("Transaction Feed", () => {
 
       const tab = bySelLike(page, feed.tab);
       await tab.click();
-      await expect(tab).toHaveClass(/Mui-selected/);
+      await expect(tab).toHaveAttribute("aria-selected", "true");
 
       // Set the range to $200 - $800 with the real slider: min up 2 x $100, max down 2 x $100.
       await page.getByTestId("transaction-list-filter-amount-range-button").click();

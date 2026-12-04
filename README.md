@@ -53,7 +53,7 @@ Source: [evidence/SUMMARY.md](evidence/SUMMARY.md), generated from the results u
 
 A Cypress suite can move to Playwright one test at a time without losing a check on the way, and
 each moved test can be shown to catch what the old one caught. This repository shows the method
-on five of the hardest tests in one public suite: every Cypress step and assertion is accounted
+on five tests chosen to cover the suite's hard patterns, in one public suite: every Cypress step and assertion is accounted
 for in a ledger, every test runs 20 times in both suites, and every test is broken on purpose to
 prove it fails where it should.
 
@@ -189,7 +189,11 @@ real product's suite has more history, more flakes and more people. Five tests, 
 
 ## Who did it
 
-I've built Cypress suites from nothing at two companies, and moved a test suite to Playwright myself. I've built test automation from nothing at three companies, one grown to over 50,000 acceptance tests a day, and helped grow a Playwright suite from about 830 to 2,476 tests.
+I've built Cypress suites from nothing at two companies, and moved a test suite to Playwright myself.
+
+I've built test automation from nothing at three companies, for teams that had none. One started as a pilot on a single team and grew to over 50,000 acceptance tests a day, extended by testers on three teams and still in use after I left.
+
+I helped grow a Playwright suite from about 830 to 2,476 tests, coordinated seven release cycles across development, UAT & production, and wrote the framework map the AI agent sessions worked from, so they reused what was there instead of writing it again.
 
 Damien O'Sullivan, Damo Does Things, Cork. [What a move of your suite involves](https://www.damodoesthings.com/playwright-test-automation#move) · [Moving your own suite starts with a QA health check](https://www.damodoesthings.com/qa-health-check)
 

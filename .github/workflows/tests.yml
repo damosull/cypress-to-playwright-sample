@@ -68,16 +68,17 @@ jobs:
         env:
           BREAK: ${{ inputs.break }}
         run: git apply "breaks/$BREAK.patch"
+      - run: yarn install --frozen-lockfile
+      # The app is started and waited for as in the Playwright job. cypress-io/github-action's own
+      # wait failed at once in this container ("Socket closed before the connection was
+      # established", runs 47371208186 and 47375362939) instead of retrying while the app started.
+      - name: Build and start the app
+        run: |
+          yarn build:ci
+          nohup yarn start:ci > server.log 2>&1 &
+          npx wait-on --timeout 120000 http://localhost:3000 http://localhost:3001/testData/users
       - name: Five Cypress tests
-        uses: cypress-io/github-action@f790eee7a50d9505912f50c2095510be7de06aa7 # v6
-        with:
-          build: yarn build:ci
-          start: yarn start:ci
-          # 127.0.0.1, not localhost: in the container, localhost can resolve to IPv6 first, and the
-          # action gives up on that error at once instead of retrying.
-          wait-on: "http://127.0.0.1:3000, http://127.0.0.1:3001/testData/users"
-          wait-on-timeout: 120
-          command: node sample/run-cypress.mjs --browser ${{ matrix.browser }} --viewport ${{ matrix.viewport }} --out results/cypress-${{ matrix.browser }}-${{ matrix.viewport }}
+        run: node sample/run-cypress.mjs --browser ${{ matrix.browser }} --viewport ${{ matrix.viewport }} --out results/cypress-${{ matrix.browser }}-${{ matrix.viewport }}
       - name: Versions
         if: always()
         env:
@@ -94,6 +95,7 @@ jobs:
           path: |
             results/
             cypress/screenshots/
+            server.log
           if-no-files-found: warn
 
   playwright:

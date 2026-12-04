@@ -1,0 +1,34 @@
+
+Running 30 tests using 1 worker
+
+[1/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[2/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[3/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[4/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[5/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[6/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[7/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[8/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[9/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[10/30] [chromium] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[11/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[12/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[13/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[14/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[15/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[16/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[17/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[18/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[19/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[20/30] [firefox] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[21/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[22/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[23/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[24/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[25/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[26/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[27/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[28/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[29/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+[30/30] [webkit] › playwright/app-bugs/signup-link-mouse-click.spec.ts:14:1 › app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page
+  30 passed (3.3m)

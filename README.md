@@ -47,7 +47,12 @@ Source: [evidence/SUMMARY.md](evidence/SUMMARY.md), generated from the results u
   have an account? Sign Up" does not open the sign-up page: 0 of 5 tries in each of Chromium,
   Firefox & WebKit ([evidence/app-findings/](evidence/app-findings/)). The username field has
   focus; pressing the mouse on the link blurs it, a "Username is required" message appears, the
-  link moves down and the mouse is released beside it. Cypress's click does not show this.
+  link moves down and the mouse is released beside it. Cypress's click does not show this. A live
+  check, [playwright/app-bugs/signup-link-mouse-click.spec.ts](playwright/app-bugs/signup-link-mouse-click.spec.ts),
+  clicks the link with the mouse and expects sign-up to open; it is marked `test.fail()`, so it
+  turns red the day the bug is fixed. It failed as expected 30 of 30 times, 10 in each engine
+  ([evidence/app-findings/live-check/](evidence/app-findings/live-check/)). It runs from its own
+  config and is not one of the five tests or in their counts.
 
 ## The claim
 
@@ -168,6 +173,7 @@ npx playwright install chromium firefox webkit
 sample/stack.sh start                                    # build & serve the app on :3000 and :3001
 npx cypress run --spec "cypress/tests/sample/*.spec.ts"  # the five Cypress tests
 npx playwright test -c playwright                        # the five Playwright tests, four projects
+npx playwright test -c playwright/app-bugs.config.ts     # the sign-up link bug's live check
 sample/repeat.sh playwright 20 evidence/local/playwright # the 20-run evidence (also: cypress)
 sample/run-breaks.sh evidence/breaks                     # each break, both suites, then reverted
 node sample/summarize.mjs                                # evidence/SUMMARY.md & summary.json

@@ -133,6 +133,13 @@ jobs:
           PLAYWRIGHT_JSON_OUTPUT_FILE: results/playwright/results.json
           PLAYWRIGHT_JUNIT_OUTPUT_FILE: results/playwright/junit.xml
         run: npx playwright test -c playwright --reporter=list,json,junit
+      # Not one of the five: a live check on an app bug, marked test.fail(), that goes red the
+      # day the bug is fixed (playwright/app-bugs/).
+      - name: The sign-up link bug's live check
+        if: success() || failure()
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_FILE: results/playwright-app-bugs/results.json
+        run: npx playwright test -c playwright/app-bugs.config.ts --reporter=list,json
       - name: Versions
         if: always()
         env:

@@ -1,0 +1,2441 @@
+{
+  "config": {
+    "argv": [
+      "/Users/damien/.nvm/versions/node/v22.23.2/bin/node",
+      "/Users/damien/Projects/cypress-to-playwright-sample/node_modules/.bin/playwright",
+      "test",
+      "-c",
+      "playwright/app-bugs.config.ts",
+      "--repeat-each",
+      "10",
+      "--reporter=line,json"
+    ],
+    "configFile": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs.config.ts",
+    "rootDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results",
+        "repeatEach": 10,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results",
+        "repeatEach": 10,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results",
+        "repeatEach": 10,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results",
+        "repeatEach": 10,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "snapshotDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 1000
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results",
+        "repeatEach": 10,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "snapshotDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+          "viewport": {
+            "width": 1280,
+            "height": 1000
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results",
+        "repeatEach": 10,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "snapshotDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 1000
+          },
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "yarn build:ci && yarn start:ci",
+      "cwd": "..",
+      "url": "http://localhost:3001/testData/users",
+      "reuseExistingServer": true,
+      "timeout": 180000
+    }
+  },
+  "suites": [
+    {
+      "title": "signup-link-mouse-click.spec.ts",
+      "file": "signup-link-mouse-click.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "app bug, expected to fail until fixed: a mouse click on Sign Up opens the sign-up page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5766,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:10.082Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5475,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:16.428Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5472,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:22.310Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat2/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5496,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:28.193Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat3/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5481,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:34.115Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat4/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5482,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:40.012Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat5/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5469,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:45.897Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat6/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5547,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:51.781Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat7/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5466,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:07:57.731Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat8/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5470,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:08:03.614Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-chromium-repeat9/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6251,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:08:09.488Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6213,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:08:16.945Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6192,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:08:24.256Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat2/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6154,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:08:31.534Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat3/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 14,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6196,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:08:38.840Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat4/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6200,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:08:46.119Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat5/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 16,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6172,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:08:53.457Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat6/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6163,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:00.752Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat7/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 18,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6190,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:07.989Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat8/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 19,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6339,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:15.285Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-firefox-repeat9/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 20,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6012,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:22.762Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 21,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5702,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:29.320Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 22,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5708,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:35.544Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat2/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 23,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5715,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:41.766Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat3/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 24,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5730,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:47.990Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat4/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 25,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5728,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:09:54.240Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat5/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5742,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:10:00.492Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat6/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 27,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5690,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:10:06.757Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat7/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 28,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5701,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:10:12.972Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat8/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "fail",
+                  "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                  "location": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "line": 22,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "failed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 29,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5692,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22",
+                    "location": {
+                      "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                      "column": 22,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m   test\u001b[33m.\u001b[39mfail(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"signup\"\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL((url) \u001b[33m=>\u001b[39m url\u001b[33m.\u001b[39mpathname \u001b[33m===\u001b[39m \u001b[32m\"/signup\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "column": 22,
+                        "line": 24
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: predicate to succeed\nReceived: \u001b[31m\"http://localhost:3000/signin\"\u001b[39m\nTimeout:  5000ms\n\n\n  22 |   test.fail(true, \"App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)\");\n  23 |   await page.getByTestId(\"signup\").click();\n> 24 |   await expect(page).toHaveURL((url) => url.pathname === \"/signup\");\n     |                      ^\n  25 | });\n  26 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts:24:22"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-04T21:10:19.200Z",
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "App bug: the click lands beside the Sign Up link (LEDGER.md, row 1.5)",
+                      "location": {
+                        "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                        "line": 22,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-app-bugs-results/signup-link-mouse-click-ap-5fe19-n-Up-opens-the-sign-up-page-webkit-repeat9/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/app-bugs/signup-link-mouse-click.spec.ts",
+                    "column": 22,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "466ca11f4917ecc53d21-b93cf93ff7982f6815d2",
+          "file": "signup-link-mouse-click.spec.ts",
+          "line": 14,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-04T21:07:09.703Z",
+    "duration": 195452.696,
+    "expected": 30,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

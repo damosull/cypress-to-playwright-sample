@@ -12,6 +12,7 @@ npx playwright install chromium firefox webkit
 sample/stack.sh start              # builds the app, serves it on :3000 (web) and :3001 (API)
 npx playwright test -c playwright  # all four projects
 npx playwright test -c playwright --project=chromium notifications   # one project, one file
+npx playwright test -c playwright/app-bugs.config.ts   # live checks on app bugs, not the five
 sample/stack.sh stop
 ```
 
@@ -32,6 +33,10 @@ playwright` must pass too.
 - `playwright/support/selectors.ts`: `bySelLike` (partial `data-test` match) and `inputIn`.
 - `playwright/tests/<name>.spec.ts`: one file per moved test, named as its Cypress copy in
   `cypress/tests/sample/`.
+- `playwright/app-bugs/`: live checks on app bugs found while moving, run from
+  `playwright/app-bugs.config.ts` (the three desktop projects) so they stay out of the moved
+  tests' runs and counts. Each expects the working behaviour and calls `test.fail()` once the page
+  is in the state the bug needs, so it turns red when the bug is fixed.
 
 ## Rules
 

@@ -29,10 +29,13 @@ if (!out) {
 }
 fs.mkdirSync(out, { recursive: true });
 
+// The override must sit under "e2e": cypress.config.ts sets the viewport in its e2e block, which
+// wins over a top-level override. Upstream's cypress:run:mobile passes it the same way.
 const viewports = {
   desktop: {}, // upstream's config: 1280 x 1000
-  mobile: { viewportWidth: 375, viewportHeight: 667 }, // upstream's cypress:run:mobile
+  mobile: { e2e: { viewportWidth: 375, viewportHeight: 667 } }, // upstream's cypress:run:mobile
 };
+const expectedSize = { desktop: "1280x1000", mobile: "375x667" };
 
 const startedAt = new Date().toISOString();
 const result = await cypress.run({
@@ -80,7 +83,8 @@ const summary = {
   browser,
   browserVersion: result.browserVersion,
   viewport,
-  viewportSize: viewport === "mobile" ? "375x667" : "1280x1000",
+  // The size Cypress ran at, from its resolved config, not the size this script asked for.
+  viewportSize: `${result.config.viewportWidth}x${result.config.viewportHeight}`,
   cypressVersion: result.cypressVersion,
   startedAt,
   endedAt: new Date().toISOString(),
@@ -91,13 +95,18 @@ const summary = {
   other: tests.filter((t) => !["passed", "failed"].includes(t.state)).length,
   tests,
 };
+summary.viewportAsExpected = summary.viewportSize === expectedSize[viewport];
 summary.ok =
-  expected === 0
+  summary.viewportAsExpected &&
+  (expected === 0
     ? tests.length > 0 && summary.passed === tests.length
-    : summary.passed === expected && tests.length === expected;
+    : summary.passed === expected && tests.length === expected);
 fs.writeFileSync(path.join(out, "results.json"), JSON.stringify(summary, null, 2) + "\n");
 console.log(
   `cypress ${browser} ${viewport}: ${summary.passed}/${expected || tests.length} passed` +
+    (summary.viewportAsExpected
+      ? ""
+      : `, ran at ${summary.viewportSize}, not ${expectedSize[viewport]}`) +
     (summary.ok
       ? ""
       : `, failed: ${tests

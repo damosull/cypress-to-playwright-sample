@@ -132,11 +132,23 @@ line beside it, with what a line-by-line conversion would carry across.
 Counted from LEDGER.md by [sample/count-ledger.mjs](sample/count-ledger.mjs) into
 [evidence/ledger-counts.json](evidence/ledger-counts.json).
 
-Nothing a Cypress test checked was dropped. The dropped lines are Percy snapshots (they need a
-Percy account and token; without one they check nothing, and Playwright's `toHaveScreenshot` is
-the equivalent for a team that uses visual checks), aliases the five tests never wait on, three
-steps in test 5 that nothing after them depends on, the mobile network throttle, and the
-code-coverage hook.
+Three of the lines "moved and made stricter", where the Cypress line could pass without the
+feature working:
+
+- **Test 4, Cypress line 51:** `cy.contains(likesCountSelector, 0)` passes on any text that
+  contains a 0, such as "10". Playwright line 40 checks the count is exactly "0".
+- **Test 5, Cypress lines 105-107:** `transactions.forEach(...)` checks every amount is in range,
+  and passes on an empty list, where it checks nothing. Playwright line 92 first checks the
+  filtered feed is not empty.
+- **Test 3, Cypress lines 70-74:** the five visibility checks after accepting a request pass on
+  the page as it was before "accept" was even clicked. Playwright lines 55, 61 & 62 check the title
+  says "requested" before the click, "charged" after it, and that the accept button is gone.
+
+Nothing a Cypress assertion checked was dropped. The 18 Percy snapshots need Cypress's own Percy
+token; a team on Percy keeps them with @percy/playwright, or moves to Playwright's
+toHaveScreenshot. The other dropped lines are the Percy plugin import, aliases the five tests never
+wait on, three steps in test 5 that nothing after them depends on, the mobile network throttle,
+and the code-coverage hook.
 
 ## How a real move ends
 

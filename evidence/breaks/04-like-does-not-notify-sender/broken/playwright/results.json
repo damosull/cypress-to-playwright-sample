@@ -1,0 +1,1065 @@
+{
+  "config": {
+    "argv": [
+      "/Users/damien/.nvm/versions/node/v22.23.2/bin/node",
+      "/Users/damien/Projects/cypress-to-playwright-sample/node_modules/.bin/playwright",
+      "test",
+      "-c",
+      "playwright",
+      "--reporter=list,json,junit"
+    ],
+    "configFile": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/playwright.config.ts",
+    "rootDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile-chromium",
+        "name": "mobile-chromium",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "snapshotDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 1000
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "snapshotDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+          "viewport": {
+            "width": 1280,
+            "height": 1000
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "snapshotDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "viewport": {
+            "width": 1280,
+            "height": 1000
+          },
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          },
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "mobile-chromium",
+        "testDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "snapshotDir": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "testIdAttribute": "data-test",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 375,
+            "height": 667
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "mobile-chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ],
+      [
+        "junit"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "yarn build:ci && yarn start:ci",
+      "cwd": "..",
+      "url": "http://localhost:3001/testData/users",
+      "reuseExistingServer": true,
+      "timeout": 180000
+    }
+  },
+  "suites": [
+    {
+      "title": "auth-signup-onboarding.spec.ts",
+      "file": "auth-signup-onboarding.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "User Sign-up and Login",
+          "file": "auth-signup-onboarding.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should allow a visitor to sign-up, login, and logout",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1796,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:32.931Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2619,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:47.109Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2381,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:59:04.821Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile-chromium",
+                  "projectName": "mobile-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1977,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:59:20.895Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25208062c69392a207dd-ba368bf26fdcd9aba5b3",
+              "file": "auth-signup-onboarding.spec.ts",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "bankaccounts-empty-state.spec.ts",
+      "file": "bankaccounts-empty-state.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Bank Accounts",
+          "file": "bankaccounts-empty-state.spec.ts",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "renders an empty bank account list state with onboarding modal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 827,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:34.967Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 967,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:50.476Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1084,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:59:07.471Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile-chromium",
+                  "projectName": "mobile-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 767,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:59:23.116Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "26d932eb3ba64d083346-1d7c24f79a6ef1c20d26",
+              "file": "bankaccounts-empty-state.spec.ts",
+              "line": 19,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "new-transaction-request-accept.spec.ts",
+      "file": "new-transaction-request-accept.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "New Transaction",
+          "file": "new-transaction-request-accept.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "submits a transaction request and accepts the request for the receiver",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1698,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:35.802Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "firefox",
+                  "projectName": "firefox",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1885,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:58:51.454Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2058,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:59:08.566Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                },
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "mobile-chromium",
+                  "projectName": "mobile-chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2299,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-04T16:59:23.891Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3a8186322ef7b38eb641-a8f0f8e931efcb051ca3",
+              "file": "new-transaction-request-accept.spec.ts",
+              "line": 21,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "notifications-like.spec.ts",
+      "file": "notifications-like.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Notifications",
+          "file": "notifications-like.spec.ts",
+          "line": 9,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "notifications from user interactions",
+              "file": "notifications-like.spec.ts",
+              "line": 17,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "User A likes a transaction of User B; User B gets notification that User A liked transaction",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 6651,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27",
+                            "location": {
+                              "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                              "column": 27,
+                              "line": 59
+                            },
+                            "snippet": " \u001b[90m 57 |\u001b[39m\n \u001b[90m 58 |\u001b[39m       \u001b[36mconst\u001b[39m items \u001b[33m=\u001b[39m bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"notification-list-item\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 59 |\u001b[39m       \u001b[36mawait\u001b[39m expect(items)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m9\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 60 |\u001b[39m       expect(preDismissedNotificationCount\u001b[33m,\u001b[39m \u001b[32m\"the list shows every notification\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m9\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 61 |\u001b[39m       expect(userA\u001b[33m.\u001b[39mfirstName\u001b[33m,\u001b[39m \u001b[32m\"user A has a first name to look for\"\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m\"\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m expect(items\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoContainText(userA\u001b[33m.\u001b[39mfirstName)\u001b[33m;\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                                "column": 27,
+                                "line": 59
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n\n\n  57 |\n  58 |       const items = bySelLike(page, \"notification-list-item\");\n> 59 |       await expect(items).toHaveCount(9);\n     |                           ^\n  60 |       expect(preDismissedNotificationCount, \"the list shows every notification\").toBe(9);\n  61 |       expect(userA.firstName, \"user A has a first name to look for\").not.toBe(\"\");\n  62 |       await expect(items.first()).toContainText(userA.firstName);\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-04T16:58:37.509Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                            "column": 27,
+                            "line": 59
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    },
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "firefox",
+                      "projectName": "firefox",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 6814,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27",
+                            "location": {
+                              "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                              "column": 27,
+                              "line": 59
+                            },
+                            "snippet": " \u001b[90m 57 |\u001b[39m\n \u001b[90m 58 |\u001b[39m       \u001b[36mconst\u001b[39m items \u001b[33m=\u001b[39m bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"notification-list-item\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 59 |\u001b[39m       \u001b[36mawait\u001b[39m expect(items)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m9\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 60 |\u001b[39m       expect(preDismissedNotificationCount\u001b[33m,\u001b[39m \u001b[32m\"the list shows every notification\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m9\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 61 |\u001b[39m       expect(userA\u001b[33m.\u001b[39mfirstName\u001b[33m,\u001b[39m \u001b[32m\"user A has a first name to look for\"\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m\"\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m expect(items\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoContainText(userA\u001b[33m.\u001b[39mfirstName)\u001b[33m;\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                                "column": 27,
+                                "line": 59
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n\n\n  57 |\n  58 |       const items = bySelLike(page, \"notification-list-item\");\n> 59 |       await expect(items).toHaveCount(9);\n     |                           ^\n  60 |       expect(preDismissedNotificationCount, \"the list shows every notification\").toBe(9);\n  61 |       expect(userA.firstName, \"user A has a first name to look for\").not.toBe(\"\");\n  62 |       await expect(items.first()).toContainText(userA.firstName);\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-04T16:58:53.348Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                            "column": 27,
+                            "line": 59
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    },
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "webkit",
+                      "projectName": "webkit",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 6682,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27",
+                            "location": {
+                              "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                              "column": 27,
+                              "line": 59
+                            },
+                            "snippet": " \u001b[90m 57 |\u001b[39m\n \u001b[90m 58 |\u001b[39m       \u001b[36mconst\u001b[39m items \u001b[33m=\u001b[39m bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"notification-list-item\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 59 |\u001b[39m       \u001b[36mawait\u001b[39m expect(items)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m9\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 60 |\u001b[39m       expect(preDismissedNotificationCount\u001b[33m,\u001b[39m \u001b[32m\"the list shows every notification\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m9\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 61 |\u001b[39m       expect(userA\u001b[33m.\u001b[39mfirstName\u001b[33m,\u001b[39m \u001b[32m\"user A has a first name to look for\"\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m\"\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m expect(items\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoContainText(userA\u001b[33m.\u001b[39mfirstName)\u001b[33m;\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                                "column": 27,
+                                "line": 59
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n\n\n  57 |\n  58 |       const items = bySelLike(page, \"notification-list-item\");\n> 59 |       await expect(items).toHaveCount(9);\n     |                           ^\n  60 |       expect(preDismissedNotificationCount, \"the list shows every notification\").toBe(9);\n  61 |       expect(userA.firstName, \"user A has a first name to look for\").not.toBe(\"\");\n  62 |       await expect(items.first()).toContainText(userA.firstName);\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-04T16:59:10.633Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                            "column": 27,
+                            "line": 59
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    },
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "mobile-chromium",
+                      "projectName": "mobile-chromium",
+                      "results": [
+                        {
+                          "workerIndex": 6,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 6597,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27",
+                            "location": {
+                              "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                              "column": 27,
+                              "line": 59
+                            },
+                            "snippet": " \u001b[90m 57 |\u001b[39m\n \u001b[90m 58 |\u001b[39m       \u001b[36mconst\u001b[39m items \u001b[33m=\u001b[39m bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"notification-list-item\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 59 |\u001b[39m       \u001b[36mawait\u001b[39m expect(items)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m9\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 60 |\u001b[39m       expect(preDismissedNotificationCount\u001b[33m,\u001b[39m \u001b[32m\"the list shows every notification\"\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[35m9\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 61 |\u001b[39m       expect(userA\u001b[33m.\u001b[39mfirstName\u001b[33m,\u001b[39m \u001b[32m\"user A has a first name to look for\"\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m\"\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 62 |\u001b[39m       \u001b[36mawait\u001b[39m expect(items\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoContainText(userA\u001b[33m.\u001b[39mfirstName)\u001b[33m;\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                                "column": 27,
+                                "line": 59
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test*=\"notification-list-item\"]')\nExpected: \u001b[32m9\u001b[39m\nReceived: \u001b[31m8\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('[data-test*=\"notification-list-item\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"notification-list-item\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to 8 elements\u001b[22m\n\u001b[2m       - unexpected value \"8\"\u001b[22m\n\n\n  57 |\n  58 |       const items = bySelLike(page, \"notification-list-item\");\n> 59 |       await expect(items).toHaveCount(9);\n     |                           ^\n  60 |       expect(preDismissedNotificationCount, \"the list shows every notification\").toBe(9);\n  61 |       expect(userA.firstName, \"user A has a first name to look for\").not.toBe(\"\");\n  62 |       await expect(items.first()).toContainText(userA.firstName);\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-04T16:59:26.198Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "/Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts",
+                            "column": 27,
+                            "line": 59
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "edcd92eea1703fc3bbab-ebb25b9bbf77945eeb6c",
+                  "file": "notifications-like.spec.ts",
+                  "line": 18,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "transaction-feeds-amount-range.spec.ts",
+      "file": "transaction-feeds-amount-range.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Transaction Feed",
+          "file": "transaction-feeds-amount-range.spec.ts",
+          "line": 49,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "filters transaction feeds by amount range",
+              "file": "transaction-feeds-amount-range.spec.ts",
+              "line": 56,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "filters public transaction feed by amount range",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2160,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-04T16:58:44.514Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    },
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "firefox",
+                      "projectName": "firefox",
+                      "results": [
+                        {
+                          "workerIndex": 3,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2991,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-04T16:59:00.753Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    },
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "webkit",
+                      "projectName": "webkit",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2613,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-04T16:59:17.690Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    },
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "mobile-chromium",
+                      "projectName": "mobile-chromium",
+                      "results": [
+                        {
+                          "workerIndex": 7,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2144,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-04T16:59:33.143Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "72dee7c7de9ea505611c-7bd58d36e110ca797413",
+                  "file": "transaction-feeds-amount-range.spec.ts",
+                  "line": 57,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-04T16:58:32.626Z",
+    "duration": 62829.834,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

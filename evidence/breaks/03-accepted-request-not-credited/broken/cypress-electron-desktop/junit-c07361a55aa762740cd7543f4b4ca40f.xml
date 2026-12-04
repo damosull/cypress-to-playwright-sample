@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="5.803" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-12-04T16:54:32" tests="0" file="cypress/tests/sample/new-transaction-request-accept.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="New Transaction" timestamp="2026-12-04T16:54:32" tests="1" time="5.800" failures="1">
+    <testcase name="New Transaction submits a transaction request and accepts the request for the receiver" time="0.000" classname="submits a transaction request and accepts the request for the receiver">
+      <failure message="Timed out retrying after 4000ms: expected &apos;&lt;h6.MuiTypography-root.MuiTypography-h6.NavDrawer-amount.css-1jk13pi&gt;&apos; to contain &apos;$1,609.53&apos;" type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: expected '<h6.MuiTypography-root.MuiTypography-h6.NavDrawer-amount.css-1jk13pi>' to contain '$1,609.53'
+    at Context.eval (webpack://cypress-realworld-app/./cypress/tests/sample/new-transaction-request-accept.spec.ts:88:36)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

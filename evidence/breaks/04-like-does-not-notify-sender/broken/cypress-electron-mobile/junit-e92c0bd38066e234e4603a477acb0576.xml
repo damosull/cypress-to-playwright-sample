@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="5.556" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-12-04T16:58:23" tests="0" file="cypress/tests/sample/notifications-like.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Notifications" timestamp="2026-12-04T16:58:23" tests="0" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="notifications from user interactions" timestamp="2026-12-04T16:58:23" tests="1" time="5.553" failures="1">
+    <testcase name="Notifications notifications from user interactions User A likes a transaction of User B; User B gets notification that User A liked transaction " time="0.000" classname="User A likes a transaction of User B; User B gets notification that User A liked transaction ">
+      <failure message="Timed out retrying after 4000ms: Not enough elements found. Found &apos;8&apos;, expected &apos;9&apos;." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Not enough elements found. Found '8', expected '9'.
+    at Context.eval (webpack://cypress-realworld-app/./cypress/tests/sample/notifications-like.spec.ts:71:9)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

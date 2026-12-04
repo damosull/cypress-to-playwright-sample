@@ -1,0 +1,187 @@
+
+Running 20 tests using 1 worker
+
+  ✓   1 [chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (1.8s)
+  ✘   2 [chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (5.9s)
+  ✓   3 [chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (1.7s)
+  ✓   4 [chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.7s)
+  ✓   5 [chromium] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.1s)
+  ✓   6 [firefox] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.5s)
+  ✘   7 [firefox] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (6.2s)
+  ✓   8 [firefox] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (2.6s)
+  ✓   9 [firefox] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.8s)
+  ✓  10 [firefox] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.3s)
+  ✓  11 [webkit] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.2s)
+  ✘  12 [webkit] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (6.0s)
+  ✓  13 [webkit] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (2.2s)
+  ✓  14 [webkit] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.8s)
+  ✓  15 [webkit] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.5s)
+  ✓  16 [mobile-chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.1s)
+  ✘  17 [mobile-chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (5.8s)
+  ✓  18 [mobile-chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (2.4s)
+  ✓  19 [mobile-chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.7s)
+  ✓  20 [mobile-chromium] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.1s)
+
+
+  1) [chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('bankaccount-list')
+    Expected: 0
+    Received: 1
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('bankaccount-list') with timeout 5000ms
+      - waiting for getByTestId('bankaccount-list')
+        14 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      43 |     // comes first: once it is open, the list below has rendered from the emptied answer.
+      44 |     await expect(page.getByTestId("user-onboarding-dialog")).toBeVisible();
+    > 45 |     await expect(page.getByTestId("bankaccount-list")).toHaveCount(0);
+         |                                                        ^
+      46 |     await expect(page.getByTestId("empty-list-header")).toContainText("No Bank Accounts");
+      47 |     await expect(page.getByTestId("nav-top-notifications-count")).toBeAttached();
+      48 |   });
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/bankaccounts-empty-state.spec.ts:45:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [firefox] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('bankaccount-list')
+    Expected: 0
+    Received: 1
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('bankaccount-list') with timeout 5000ms
+      - waiting for getByTestId('bankaccount-list')
+        14 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      43 |     // comes first: once it is open, the list below has rendered from the emptied answer.
+      44 |     await expect(page.getByTestId("user-onboarding-dialog")).toBeVisible();
+    > 45 |     await expect(page.getByTestId("bankaccount-list")).toHaveCount(0);
+         |                                                        ^
+      46 |     await expect(page.getByTestId("empty-list-header")).toContainText("No Bank Accounts");
+      47 |     await expect(page.getByTestId("nav-top-notifications-count")).toBeAttached();
+      48 |   });
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/bankaccounts-empty-state.spec.ts:45:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-firefox/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-firefox/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-firefox/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-firefox/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [webkit] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('bankaccount-list')
+    Expected: 0
+    Received: 1
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('bankaccount-list') with timeout 5000ms
+      - waiting for getByTestId('bankaccount-list')
+        14 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      43 |     // comes first: once it is open, the list below has rendered from the emptied answer.
+      44 |     await expect(page.getByTestId("user-onboarding-dialog")).toBeVisible();
+    > 45 |     await expect(page.getByTestId("bankaccount-list")).toHaveCount(0);
+         |                                                        ^
+      46 |     await expect(page.getByTestId("empty-list-header")).toContainText("No Bank Accounts");
+      47 |     await expect(page.getByTestId("nav-top-notifications-count")).toBeAttached();
+      48 |   });
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/bankaccounts-empty-state.spec.ts:45:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-webkit/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-webkit/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [mobile-chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByTestId('bankaccount-list')
+    Expected: 0
+    Received: 1
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByTestId('bankaccount-list') with timeout 5000ms
+      - waiting for getByTestId('bankaccount-list')
+        14 × locator resolved to 1 element
+           - unexpected value "1"
+
+
+      43 |     // comes first: once it is open, the list below has rendered from the emptied answer.
+      44 |     await expect(page.getByTestId("user-onboarding-dialog")).toBeVisible();
+    > 45 |     await expect(page.getByTestId("bankaccount-list")).toHaveCount(0);
+         |                                                        ^
+      46 |     await expect(page.getByTestId("empty-list-header")).toContainText("No Bank Accounts");
+      47 |     await expect(page.getByTestId("nav-top-notifications-count")).toBeAttached();
+      48 |   });
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/bankaccounts-empty-state.spec.ts:45:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-mobile-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/bankaccounts-empty-state-B-865c6-state-with-onboarding-modal-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal 
+    [firefox] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal 
+    [webkit] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal 
+    [mobile-chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal 
+  16 passed (1.1m)

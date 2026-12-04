@@ -1,0 +1,59 @@
+{
+  "suite": "cypress",
+  "browser": "electron",
+  "browserVersion": "146.0.7680.216",
+  "viewport": "desktop",
+  "viewportSize": "1280x1000",
+  "cypressVersion": "16.1.1",
+  "startedAt": "2026-12-04T16:54:21.666Z",
+  "endedAt": "2026-12-04T16:54:43.227Z",
+  "wallMs": 12498,
+  "expected": 5,
+  "passed": 4,
+  "failed": 1,
+  "other": 0,
+  "tests": [
+    {
+      "spec": "auth-signup-onboarding.spec.ts",
+      "title": "User Sign-up and Login > should allow a visitor to sign-up, login, and logout",
+      "state": "passed",
+      "durationMs": 2892,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "bankaccounts-empty-state.spec.ts",
+      "title": "Bank Accounts > renders an empty bank account list state with onboarding modal",
+      "state": "passed",
+      "durationMs": 816,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction-request-accept.spec.ts",
+      "title": "New Transaction > submits a transaction request and accepts the request for the receiver",
+      "state": "failed",
+      "durationMs": 5786,
+      "error": "AssertionError: Timed out retrying after 4000ms: expected '<h6.MuiTypography-root.MuiTypography-h6.NavDrawer-amount.css-1jk13pi>' to contain '$1,609.53'\n    at Context.eval (webpack://cypress-realworld-app/./cypress/tests/sample/new-transaction-request-accept.spec.ts:88:36)",
+      "failedAt": "new-transaction-request-accept.spec.ts:88"
+    },
+    {
+      "spec": "notifications-like.spec.ts",
+      "title": "Notifications > notifications from user interactions > User A likes a transaction of User B; User B gets notification that User A liked transaction ",
+      "state": "passed",
+      "durationMs": 1392,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds-amount-range.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > filters public transaction feed by amount range",
+      "state": "passed",
+      "durationMs": 1576,
+      "error": null,
+      "failedAt": null
+    }
+  ],
+  "viewportAsExpected": true,
+  "ok": false
+}

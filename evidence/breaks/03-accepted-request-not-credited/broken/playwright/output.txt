@@ -1,0 +1,187 @@
+
+Running 20 tests using 1 worker
+
+  ✓   1 [chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (1.8s)
+  ✓   2 [chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (810ms)
+  ✘   3 [chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (6.9s)
+  ✓   4 [chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.7s)
+  ✓   5 [chromium] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.1s)
+  ✓   6 [firefox] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.6s)
+  ✓   7 [firefox] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (940ms)
+  ✘   8 [firefox] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (7.0s)
+  ✓   9 [firefox] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (2.6s)
+  ✓  10 [firefox] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.3s)
+  ✓  11 [webkit] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.4s)
+  ✓  12 [webkit] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (1.0s)
+  ✘  13 [webkit] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (7.3s)
+  ✓  14 [webkit] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (2.0s)
+  ✓  15 [webkit] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.6s)
+  ✓  16 [mobile-chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.0s)
+  ✓  17 [mobile-chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (754ms)
+  ✘  18 [mobile-chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (7.5s)
+  ✓  19 [mobile-chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.7s)
+  ✓  20 [mobile-chromium] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.1s)
+
+
+  1) [chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('[data-test*="user-balance"]')
+    Expected substring: "$1,609.53"
+    Received string:    "$1,509.53"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('[data-test*="user-balance"]') with timeout 5000ms
+      - waiting for locator('[data-test*="user-balance"]')
+        14 × locator resolved to <h6 data-test="sidenav-user-balance" class="MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi">$1,509.53</h6>
+           - unexpected value "$1,509.53"
+
+
+      76 |     }
+      77 |
+    > 78 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
+         |                                                   ^
+      79 |   });
+      80 | });
+      81 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [firefox] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('[data-test*="user-balance"]')
+    Expected substring: "$1,609.53"
+    Received string:    "$1,509.53"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('[data-test*="user-balance"]') with timeout 5000ms
+      - waiting for locator('[data-test*="user-balance"]')
+        14 × locator resolved to <h6 data-test="sidenav-user-balance" class="MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi">$1,509.53</h6>
+           - unexpected value "$1,509.53"
+
+
+      76 |     }
+      77 |
+    > 78 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
+         |                                                   ^
+      79 |   });
+      80 | });
+      81 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [webkit] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('[data-test*="user-balance"]')
+    Expected substring: "$1,609.53"
+    Received string:    "$1,509.53"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('[data-test*="user-balance"]') with timeout 5000ms
+      - waiting for locator('[data-test*="user-balance"]')
+        14 × locator resolved to <h6 data-test="sidenav-user-balance" class="MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi">$1,509.53</h6>
+           - unexpected value "$1,509.53"
+
+
+      76 |     }
+      77 |
+    > 78 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
+         |                                                   ^
+      79 |   });
+      80 | });
+      81 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [mobile-chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('[data-test*="user-balance"]')
+    Expected substring: "$1,609.53"
+    Received string:    "$1,509.53"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('[data-test*="user-balance"]') with timeout 5000ms
+      - waiting for locator('[data-test*="user-balance"]')
+        14 × locator resolved to <h6 data-test="sidenav-user-balance" class="MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi">$1,509.53</h6>
+           - unexpected value "$1,509.53"
+
+
+      76 |     }
+      77 |
+    > 78 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
+         |                                                   ^
+      79 |   });
+      80 | });
+      81 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+    [firefox] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+    [webkit] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+    [mobile-chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+  16 passed (1.1m)

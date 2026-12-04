@@ -1,0 +1,59 @@
+{
+  "suite": "cypress",
+  "browser": "electron",
+  "browserVersion": "146.0.7680.216",
+  "viewport": "mobile",
+  "viewportSize": "375x667",
+  "cypressVersion": "16.1.1",
+  "startedAt": "2026-12-04T17:01:32.069Z",
+  "endedAt": "2026-12-04T17:01:49.607Z",
+  "wallMs": 8936,
+  "expected": 5,
+  "passed": 4,
+  "failed": 1,
+  "other": 0,
+  "tests": [
+    {
+      "spec": "auth-signup-onboarding.spec.ts",
+      "title": "User Sign-up and Login > should allow a visitor to sign-up, login, and logout",
+      "state": "passed",
+      "durationMs": 3055,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "bankaccounts-empty-state.spec.ts",
+      "title": "Bank Accounts > renders an empty bank account list state with onboarding modal",
+      "state": "passed",
+      "durationMs": 792,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction-request-accept.spec.ts",
+      "title": "New Transaction > submits a transaction request and accepts the request for the receiver",
+      "state": "passed",
+      "durationMs": 2291,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications-like.spec.ts",
+      "title": "Notifications > notifications from user interactions > User A likes a transaction of User B; User B gets notification that User A liked transaction ",
+      "state": "passed",
+      "durationMs": 1570,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds-amount-range.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > filters public transaction feed by amount range",
+      "state": "failed",
+      "durationMs": 1195,
+      "error": "AssertionError: expected 8607 to be within 20000..80000\n    at eval (webpack://cypress-realworld-app/./cypress/tests/sample/transaction-feeds-amount-range.spec.ts:106:33)\nat Array.forEach (<anonymous>)\n    at Context.eval (webpack://cypress-realworld-app/./cypress/tests/sample/transaction-feeds-amount-range.spec.ts:105:23)\n    at getRet (http://localhost:3000/__cypress/runner/cypress_runner.js:120751:20)\n    at tryCatcher (http://localhost:3000/__cypress/runner/cypress_runner.js:1780:23)",
+      "failedAt": "transaction-feeds-amount-range.spec.ts:106"
+    }
+  ],
+  "viewportAsExpected": true,
+  "ok": false
+}

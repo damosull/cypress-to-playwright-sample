@@ -1,0 +1,187 @@
+
+Running 20 tests using 1 worker
+
+  ✘   1 [chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (6.5s)
+  ✓   2 [chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (854ms)
+  ✓   3 [chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (1.7s)
+  ✓   4 [chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.6s)
+  ✓   5 [chromium] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.1s)
+  ✘   6 [firefox] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (7.4s)
+  ✓   7 [firefox] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (1.6s)
+  ✓   8 [firefox] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (1.9s)
+  ✓   9 [firefox] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.8s)
+  ✓  10 [firefox] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.3s)
+  ✘  11 [webkit] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (7.0s)
+  ✓  12 [webkit] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (1.3s)
+  ✓  13 [webkit] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (2.1s)
+  ✓  14 [webkit] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.9s)
+  ✓  15 [webkit] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.5s)
+  ✘  16 [mobile-chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (6.4s)
+  ✓  17 [mobile-chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (868ms)
+  ✓  18 [mobile-chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (2.3s)
+  ✓  19 [mobile-chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (1.6s)
+  ✓  20 [mobile-chromium] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.1s)
+
+
+  1) [chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('user-onboarding-dialog-title')
+    Expected substring: "Finished"
+    Received string:    "Create Bank Account"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('user-onboarding-dialog-title') with timeout 5000ms
+      - waiting for getByTestId('user-onboarding-dialog-title')
+        14 × locator resolved to <h2 id=":r2:" data-test="user-onboarding-dialog-title" class="MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm">Create Bank Account</h2>
+           - unexpected value "Create Bank Account"
+
+
+      64 |     );
+      65 |
+    > 66 |     await expect(page.getByTestId("user-onboarding-dialog-title")).toContainText("Finished");
+         |                                                                    ^
+      67 |     await expect(page.getByTestId("user-onboarding-dialog-content")).toContainText(
+      68 |       "You're all set!"
+      69 |     );
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [firefox] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('user-onboarding-dialog-title')
+    Expected substring: "Finished"
+    Received string:    "Create Bank Account"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('user-onboarding-dialog-title') with timeout 5000ms
+      - waiting for getByTestId('user-onboarding-dialog-title')
+        14 × locator resolved to <h2 id=":r2:" data-test="user-onboarding-dialog-title" class="MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm">Create Bank Account</h2>
+           - unexpected value "Create Bank Account"
+
+
+      64 |     );
+      65 |
+    > 66 |     await expect(page.getByTestId("user-onboarding-dialog-title")).toContainText("Finished");
+         |                                                                    ^
+      67 |     await expect(page.getByTestId("user-onboarding-dialog-content")).toContainText(
+      68 |       "You're all set!"
+      69 |     );
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [webkit] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('user-onboarding-dialog-title')
+    Expected substring: "Finished"
+    Received string:    "Create Bank Account"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('user-onboarding-dialog-title') with timeout 5000ms
+      - waiting for getByTestId('user-onboarding-dialog-title')
+        14 × locator resolved to <h2 id=":r2:" data-test="user-onboarding-dialog-title" class="MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm">Create Bank Account</h2>
+           - unexpected value "Create Bank Account"
+
+
+      64 |     );
+      65 |
+    > 66 |     await expect(page.getByTestId("user-onboarding-dialog-title")).toContainText("Finished");
+         |                                                                    ^
+      67 |     await expect(page.getByTestId("user-onboarding-dialog-content")).toContainText(
+      68 |       "You're all set!"
+      69 |     );
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [mobile-chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('user-onboarding-dialog-title')
+    Expected substring: "Finished"
+    Received string:    "Create Bank Account"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('user-onboarding-dialog-title') with timeout 5000ms
+      - waiting for getByTestId('user-onboarding-dialog-title')
+        14 × locator resolved to <h2 id=":r2:" data-test="user-onboarding-dialog-title" class="MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm">Create Bank Account</h2>
+           - unexpected value "Create Bank Account"
+
+
+      64 |     );
+      65 |
+    > 66 |     await expect(page.getByTestId("user-onboarding-dialog-title")).toContainText("Finished");
+         |                                                                    ^
+      67 |     await expect(page.getByTestId("user-onboarding-dialog-content")).toContainText(
+      68 |       "You're all set!"
+      69 |     );
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+    [firefox] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+    [webkit] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+    [mobile-chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+  16 passed (1.0m)

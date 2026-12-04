@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="6.711" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-12-04T16:47:37" tests="0" file="cypress/tests/sample/auth-signup-onboarding.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="User Sign-up and Login" timestamp="2026-12-04T16:47:37" tests="1" time="6.709" failures="1">
+    <testcase name="User Sign-up and Login should allow a visitor to sign-up, login, and logout" time="0.000" classname="should allow a visitor to sign-up, login, and logout">
+      <failure message="Timed out retrying after 4000ms: expected &apos;&lt;h2#:re:.MuiTypography-root.MuiTypography-h6.MuiDialogTitle-root.css-1ay9blm&gt;&apos; to contain &apos;Finished&apos;" type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: expected '<h2#:re:.MuiTypography-root.MuiTypography-h6.MuiDialogTitle-root.css-1ay9blm>' to contain 'Finished'
+    at Context.eval (webpack://cypress-realworld-app/./cypress/tests/sample/auth-signup-onboarding.spec.ts:67:48)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

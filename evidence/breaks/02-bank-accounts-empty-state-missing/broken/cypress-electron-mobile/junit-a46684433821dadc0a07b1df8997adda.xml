@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="4.904" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-12-04T16:51:25" tests="0" file="cypress/tests/sample/bankaccounts-empty-state.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Bank Accounts" timestamp="2026-12-04T16:51:25" tests="1" time="4.903" failures="1">
+    <testcase name="Bank Accounts renders an empty bank account list state with onboarding modal" time="0.000" classname="renders an empty bank account list state with onboarding modal">
+      <failure message="Timed out retrying after 4000ms: Expected &lt;ul.MuiList-root.MuiList-padding.css-1ontqvh&gt; not to exist in the DOM, but it was continuously found." type="AssertionError"><![CDATA[AssertionError: Timed out retrying after 4000ms: Expected <ul.MuiList-root.MuiList-padding.css-1ontqvh> not to exist in the DOM, but it was continuously found.
+    at Context.eval (webpack://cypress-realworld-app/./cypress/tests/sample/bankaccounts-empty-state.spec.ts:65:36)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

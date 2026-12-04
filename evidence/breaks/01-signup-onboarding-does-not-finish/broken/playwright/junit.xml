@@ -1,0 +1,282 @@
+<testsuites id="" name="" tests="20" failures="4" skipped="0" errors="0" time="61.594341">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="chromium" tests="1" failures="1" skipped="0" time="6.492" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="6.492">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/error-context.md]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [chromium] › auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('user-onboarding-dialog-title')
+    Expected substring: "Finished"
+    Received string:    "Create Bank Account"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('user-onboarding-dialog-title') with timeout 5000ms
+      - waiting for getByTestId('user-onboarding-dialog-title')
+        14 × locator resolved to <h2 id=":r2:" data-test="user-onboarding-dialog-title" class="MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm">Create Bank Account</h2>
+           - unexpected value "Create Bank Account"
+
+
+      64 |     );
+      65 |
+    > 66 |     await expect(page.getByTestId("user-onboarding-dialog-title")).toContainText("Finished");
+         |                                                                    ^
+      67 |     await expect(page.getByTestId("user-onboarding-dialog-content")).toContainText(
+      68 |       "You're all set!"
+      69 |     );
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.854" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.854">
+</testcase>
+</testsuite>
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.683" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.683">
+</testcase>
+</testsuite>
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.597" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.597">
+</testcase>
+</testsuite>
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.138" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.138">
+</testcase>
+</testsuite>
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="firefox" tests="1" failures="1" skipped="0" time="7.386" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="7.386">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/test-failed-1.png]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/error-context.md]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [firefox] › auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('user-onboarding-dialog-title')
+    Expected substring: "Finished"
+    Received string:    "Create Bank Account"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('user-onboarding-dialog-title') with timeout 5000ms
+      - waiting for getByTestId('user-onboarding-dialog-title')
+        14 × locator resolved to <h2 id=":r2:" data-test="user-onboarding-dialog-title" class="MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm">Create Bank Account</h2>
+           - unexpected value "Create Bank Account"
+
+
+      64 |     );
+      65 |
+    > 66 |     await expect(page.getByTestId("user-onboarding-dialog-title")).toContainText("Finished");
+         |                                                                    ^
+      67 |     await expect(page.getByTestId("user-onboarding-dialog-content")).toContainText(
+      68 |       "You're all set!"
+      69 |     );
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-firefox/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.615" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.615">
+</testcase>
+</testsuite>
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.904" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.904">
+</testcase>
+</testsuite>
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.829" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.829">
+</testcase>
+</testsuite>
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.283" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.283">
+</testcase>
+</testsuite>
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="webkit" tests="1" failures="1" skipped="0" time="7.049" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="7.049">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/test-failed-1.png]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/error-context.md]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [webkit] › auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('user-onboarding-dialog-title')
+    Expected substring: "Finished"
+    Received string:    "Create Bank Account"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('user-onboarding-dialog-title') with timeout 5000ms
+      - waiting for getByTestId('user-onboarding-dialog-title')
+        14 × locator resolved to <h2 id=":r2:" data-test="user-onboarding-dialog-title" class="MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm">Create Bank Account</h2>
+           - unexpected value "Create Bank Account"
+
+
+      64 |     );
+      65 |
+    > 66 |     await expect(page.getByTestId("user-onboarding-dialog-title")).toContainText("Finished");
+         |                                                                    ^
+      67 |     await expect(page.getByTestId("user-onboarding-dialog-content")).toContainText(
+      68 |       "You're all set!"
+      69 |     );
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.255" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.255">
+</testcase>
+</testsuite>
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.094" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.094">
+</testcase>
+</testsuite>
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.853" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.853">
+</testcase>
+</testsuite>
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.523" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.523">
+</testcase>
+</testsuite>
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="mobile-chromium" tests="1" failures="1" skipped="0" time="6.436" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="6.436">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/error-context.md]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [mobile-chromium] › auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('user-onboarding-dialog-title')
+    Expected substring: "Finished"
+    Received string:    "Create Bank Account"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('user-onboarding-dialog-title') with timeout 5000ms
+      - waiting for getByTestId('user-onboarding-dialog-title')
+        14 × locator resolved to <h2 id=":r2:" data-test="user-onboarding-dialog-title" class="MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm">Create Bank Account</h2>
+           - unexpected value "Create Bank Account"
+
+
+      64 |     );
+      65 |
+    > 66 |     await expect(page.getByTestId("user-onboarding-dialog-title")).toContainText("Finished");
+         |                                                                    ^
+      67 |     await expect(page.getByTestId("user-onboarding-dialog-content")).toContainText(
+      68 |       "You're all set!"
+      69 |     );
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../.sample/playwright-results/auth-signup-onboarding-Use-d7ec4-to-sign-up-login-and-logout-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.868" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.868">
+</testcase>
+</testsuite>
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.324" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.324">
+</testcase>
+</testsuite>
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.626" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.626">
+</testcase>
+</testsuite>
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T16:48:16.080Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.082" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.082">
+</testcase>
+</testsuite>
+</testsuites>

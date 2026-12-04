@@ -1,0 +1,282 @@
+<testsuites id="" name="" tests="20" failures="4" skipped="0" errors="0" time="62.829834000000005">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.796" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.796">
+</testcase>
+</testsuite>
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.827" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.827">
+</testcase>
+</testsuite>
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.698" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.698">
+</testcase>
+</testsuite>
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="chromium" tests="1" failures="1" skipped="0" time="6.651" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.651">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/error-context.md]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
+<![CDATA[  [chromium] › notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-test*="notification-list-item"]')
+    Expected: 9
+    Received: 8
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-test*="notification-list-item"]') with timeout 5000ms
+      - waiting for locator('[data-test*="notification-list-item"]')
+        14 × locator resolved to 8 elements
+           - unexpected value "8"
+
+
+      57 |
+      58 |       const items = bySelLike(page, "notification-list-item");
+    > 59 |       await expect(items).toHaveCount(9);
+         |                           ^
+      60 |       expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      61 |       expect(userA.firstName, "user A has a first name to look for").not.toBe("");
+      62 |       await expect(items.first()).toContainText(userA.firstName);
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.16" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.16">
+</testcase>
+</testsuite>
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.619" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.619">
+</testcase>
+</testsuite>
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.967" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.967">
+</testcase>
+</testsuite>
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.885" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.885">
+</testcase>
+</testsuite>
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="firefox" tests="1" failures="1" skipped="0" time="6.814" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.814">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/test-failed-1.png]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/error-context.md]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
+<![CDATA[  [firefox] › notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-test*="notification-list-item"]')
+    Expected: 9
+    Received: 8
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-test*="notification-list-item"]') with timeout 5000ms
+      - waiting for locator('[data-test*="notification-list-item"]')
+        14 × locator resolved to 8 elements
+           - unexpected value "8"
+
+
+      57 |
+      58 |       const items = bySelLike(page, "notification-list-item");
+    > 59 |       await expect(items).toHaveCount(9);
+         |                           ^
+      60 |       expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      61 |       expect(userA.firstName, "user A has a first name to look for").not.toBe("");
+      62 |       await expect(items.first()).toContainText(userA.firstName);
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.991" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.991">
+</testcase>
+</testsuite>
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.381" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.381">
+</testcase>
+</testsuite>
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.084" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.084">
+</testcase>
+</testsuite>
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.058" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.058">
+</testcase>
+</testsuite>
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="webkit" tests="1" failures="1" skipped="0" time="6.682" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.682">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/test-failed-1.png]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/error-context.md]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
+<![CDATA[  [webkit] › notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-test*="notification-list-item"]')
+    Expected: 9
+    Received: 8
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-test*="notification-list-item"]') with timeout 5000ms
+      - waiting for locator('[data-test*="notification-list-item"]')
+        14 × locator resolved to 8 elements
+           - unexpected value "8"
+
+
+      57 |
+      58 |       const items = bySelLike(page, "notification-list-item");
+    > 59 |       await expect(items).toHaveCount(9);
+         |                           ^
+      60 |       expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      61 |       expect(userA.firstName, "user A has a first name to look for").not.toBe("");
+      62 |       await expect(items.first()).toContainText(userA.firstName);
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.613" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.613">
+</testcase>
+</testsuite>
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.977" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.977">
+</testcase>
+</testsuite>
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.767" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.767">
+</testcase>
+</testsuite>
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.299" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.299">
+</testcase>
+</testsuite>
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="mobile-chromium" tests="1" failures="1" skipped="0" time="6.597" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.597">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/error-context.md]]
+
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
+<![CDATA[  [mobile-chromium] › notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-test*="notification-list-item"]')
+    Expected: 9
+    Received: 8
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-test*="notification-list-item"]') with timeout 5000ms
+      - waiting for locator('[data-test*="notification-list-item"]')
+        14 × locator resolved to 8 elements
+           - unexpected value "8"
+
+
+      57 |
+      58 |       const items = bySelLike(page, "notification-list-item");
+    > 59 |       await expect(items).toHaveCount(9);
+         |                           ^
+      60 |       expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      61 |       expect(userA.firstName, "user A has a first name to look for").not.toBe("");
+      62 |       await expect(items.first()).toContainText(userA.firstName);
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T16:58:32.672Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.144" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.144">
+</testcase>
+</testsuite>
+</testsuites>

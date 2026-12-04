@@ -1,0 +1,187 @@
+
+Running 20 tests using 1 worker
+
+  ✓   1 [chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (1.8s)
+  ✓   2 [chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (827ms)
+  ✓   3 [chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (1.7s)
+  ✘   4 [chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (6.7s)
+  ✓   5 [chromium] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.2s)
+  ✓   6 [firefox] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.6s)
+  ✓   7 [firefox] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (967ms)
+  ✓   8 [firefox] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (1.9s)
+  ✘   9 [firefox] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (6.8s)
+  ✓  10 [firefox] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (3.0s)
+  ✓  11 [webkit] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.4s)
+  ✓  12 [webkit] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (1.1s)
+  ✓  13 [webkit] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (2.1s)
+  ✘  14 [webkit] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (6.7s)
+  ✓  15 [webkit] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.6s)
+  ✓  16 [mobile-chromium] › playwright/tests/auth-signup-onboarding.spec.ts:9:3 › User Sign-up and Login › should allow a visitor to sign-up, login, and logout (2.0s)
+  ✓  17 [mobile-chromium] › playwright/tests/bankaccounts-empty-state.spec.ts:19:3 › Bank Accounts › renders an empty bank account list state with onboarding modal (767ms)
+  ✓  18 [mobile-chromium] › playwright/tests/new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver (2.3s)
+  ✘  19 [mobile-chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction (6.6s)
+  ✓  20 [mobile-chromium] › playwright/tests/transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range (2.1s)
+
+
+  1) [chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-test*="notification-list-item"]')
+    Expected: 9
+    Received: 8
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-test*="notification-list-item"]') with timeout 5000ms
+      - waiting for locator('[data-test*="notification-list-item"]')
+        14 × locator resolved to 8 elements
+           - unexpected value "8"
+
+
+      57 |
+      58 |       const items = bySelLike(page, "notification-list-item");
+    > 59 |       await expect(items).toHaveCount(9);
+         |                           ^
+      60 |       expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      61 |       expect(userA.firstName, "user A has a first name to look for").not.toBe("");
+      62 |       await expect(items.first()).toContainText(userA.firstName);
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [firefox] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-test*="notification-list-item"]')
+    Expected: 9
+    Received: 8
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-test*="notification-list-item"]') with timeout 5000ms
+      - waiting for locator('[data-test*="notification-list-item"]')
+        14 × locator resolved to 8 elements
+           - unexpected value "8"
+
+
+      57 |
+      58 |       const items = bySelLike(page, "notification-list-item");
+    > 59 |       await expect(items).toHaveCount(9);
+         |                           ^
+      60 |       expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      61 |       expect(userA.firstName, "user A has a first name to look for").not.toBe("");
+      62 |       await expect(items.first()).toContainText(userA.firstName);
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [webkit] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-test*="notification-list-item"]')
+    Expected: 9
+    Received: 8
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-test*="notification-list-item"]') with timeout 5000ms
+      - waiting for locator('[data-test*="notification-list-item"]')
+        14 × locator resolved to 8 elements
+           - unexpected value "8"
+
+
+      57 |
+      58 |       const items = bySelLike(page, "notification-list-item");
+    > 59 |       await expect(items).toHaveCount(9);
+         |                           ^
+      60 |       expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      61 |       expect(userA.firstName, "user A has a first name to look for").not.toBe("");
+      62 |       await expect(items.first()).toContainText(userA.firstName);
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [mobile-chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('[data-test*="notification-list-item"]')
+    Expected: 9
+    Received: 8
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" locator('[data-test*="notification-list-item"]') with timeout 5000ms
+      - waiting for locator('[data-test*="notification-list-item"]')
+        14 × locator resolved to 8 elements
+           - unexpected value "8"
+
+
+      57 |
+      58 |       const items = bySelLike(page, "notification-list-item");
+    > 59 |       await expect(items).toHaveCount(9);
+         |                           ^
+      60 |       expect(preDismissedNotificationCount, "the list shows every notification").toBe(9);
+      61 |       expect(userA.firstName, "user A has a first name to look for").not.toBe("");
+      62 |       await expect(items.first()).toContainText(userA.firstName);
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/notifications-like.spec.ts:59:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace .sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4 failed
+    [chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+    [firefox] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+    [webkit] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+    [mobile-chromium] › playwright/tests/notifications-like.spec.ts:18:5 › Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction 
+  16 passed (1.0m)

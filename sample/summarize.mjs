@@ -28,6 +28,11 @@ const median = (xs) => {
 
 /** One Cypress results.json (sample/run-cypress.mjs) as rows: { config, spec, status, ms, failedAt, error }. */
 function cypressRows(file) {
+  if (!exists(file)) {
+    // No results at all (a run cut short, or still running): every test counts as missing.
+    const config = path.basename(path.dirname(file)).replace(/^cypress-/, "");
+    return specOrder.map((spec) => ({ config, spec, status: "missing" }));
+  }
   const r = readJson(file);
   if (r.infrastructureFailure)
     return [

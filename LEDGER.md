@@ -15,8 +15,7 @@ Each Cypress line is marked one of (METHOD.md, "The ledger"):
 
 The last column is what a line-by-line conversion (each Cypress command rewritten as its nearest
 Playwright call, in place) would carry across into the new suite. Percy `cy.visualSnapshot` lines
-are all marked the same way: needs a Percy account and token; without one it checks nothing.
-Playwright's toHaveScreenshot is the equivalent for a team that uses visual checks.
+are all marked the same way, "Percy.": The 18 Percy snapshots need Cypress's own Percy token; a team on Percy keeps them with @percy/playwright, or moves to Playwright's toHaveScreenshot.
 
 ## Summary
 
@@ -30,8 +29,8 @@ Playwright's toHaveScreenshot is the equivalent for a team that uses visual chec
 | 5. Amount-range filter     | 23                         | 10     | 6                       | 0                          | 7                   | 2                     |
 | **All**                    | **137**                    | **82** | **26**                  | **0**                      | **29**              | **19**                |
 
-Nothing a Cypress test checked is dropped. The dropped lines are Percy snapshots (18 in the
-tests, plus the plugin import), aliases the five tests never wait on (they serve the spec files'
+Nothing a Cypress assertion checked was dropped. The 18 Percy snapshots need Cypress's own Percy token; a team on Percy keeps them with @percy/playwright, or moves to Playwright's toHaveScreenshot. The other dropped lines are the
+Percy plugin import, aliases the five tests never wait on (they serve the spec files'
 other tests), three steps in test 5 that nothing after them depends on, the mobile network throttle, and the code-coverage hook
 (off upstream by default).
 
@@ -68,7 +67,7 @@ Two things moving the tests found:
 | S9  | `e2e.ts`: delete `If-None-Match` from every API request   | `freshApiResponses` fixture                                  | moved               | Without it, a repeated GET is answered 304 with no body to read. Routing also turns off the browser cache in Playwright.                                                                                                                                                                                                                                           | Middleware intercepts have no line-for-line equivalent.                                                                                                                               |
 | S10 | `e2e.ts`: throttle every API response to 1 Mbps on mobile | none                                                         | dropped and flagged | Changes timing only; checks nothing. The Playwright mobile project runs unthrottled. A team that wants slow-network runs would add a Chromium project throttled through CDP (`Network.emulateNetworkConditions`), which throttles everything, not only the API.                                                                                                    | `res.setThrottle` has no equivalent.                                                                                                                                                  |
 | S11 | `@cypress/code-coverage` support and task                 | none                                                         | dropped and flagged | Coverage is off upstream by default (`expose.coverage: false`). A team that collects it would read `window.__coverage__` from the instrumented build in a fixture.                                                                                                                                                                                                 |                                                                                                                                                                                       |
-| S12 | `import "@percy/cypress"`                                 | none                                                         | dropped and flagged | Percy: needs a Percy account and token; without one it checks nothing. Playwright's toHaveScreenshot is the equivalent for a team that uses visual checks.                                                                                                                                                                                                         |                                                                                                                                                                                       |
+| S12 | `import "@percy/cypress"`                                 | none                                                         | dropped and flagged | Percy, the plugin the snapshots need. The 18 Percy snapshots need Cypress's own Percy token; a team on Percy keeps them with @percy/playwright, or moves to Playwright's toHaveScreenshot.                                                                                                                                                                         |                                                                                                                                                                                       |
 
 Retries: upstream's `retries.runMode: 2` is 0 in this copy, and Playwright's config has
 `retries: 0` (METHOD.md). Each Playwright test gets a new browser context, so cookies and

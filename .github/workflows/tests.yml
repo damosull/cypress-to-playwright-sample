@@ -1,0 +1,149 @@
+# Both suites, the five tests each, from a fresh checkout and a fresh seed per job.
+#
+# Cypress: Chrome and Firefox, desktop and mobile viewport, as upstream's workflow runs them, in
+# upstream's own browser image, pinned by digest (Chrome 141.0.7390.107, Firefox 144.0).
+# Playwright: Chromium, Firefox, WebKit and a mobile-size Chromium project; the browser builds are
+# the ones the lockfile's @playwright/test version pins.
+#
+# Run by hand only (Actions > Tests > Run workflow), so every run is a deliberate one:
+#   repeats  how many times to run everything; each repeat is its own set of jobs
+#   break    a patch from breaks/ to apply to the app before building, or "none"
+name: Tests
+
+on:
+  workflow_dispatch:
+    inputs:
+      repeats:
+        description: "Number of repeats (each its own jobs, fresh checkout and seed)"
+        type: number
+        default: 1
+      break:
+        description: "Break patch to apply to the app first"
+        type: choice
+        default: none
+        options:
+          - none
+          - 01-signup-onboarding-does-not-finish
+          - 02-bank-accounts-empty-state-missing
+          - 03-accepted-request-not-credited
+          - 04-like-does-not-notify-sender
+          - 05-amount-filter-ignores-minimum
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      repeats: ${{ steps.plan.outputs.repeats }}
+    steps:
+      - id: plan
+        env:
+          REPEATS: ${{ inputs.repeats }}
+        run: |
+          if ! [[ "$REPEATS" =~ ^[0-9]+$ ]] || [ "$REPEATS" -lt 1 ] || [ "$REPEATS" -gt 20 ]; then
+            echo "repeats must be a whole number from 1 to 20" >&2; exit 1
+          fi
+          echo "repeats=$(node -e "console.log(JSON.stringify(Array.from({ length: $REPEATS }, (_, i) => i + 1)))")" >> "$GITHUB_OUTPUT"
+
+  cypress:
+    needs: plan
+    name: cypress ${{ matrix.browser }} ${{ matrix.viewport }} (repeat ${{ matrix.repeat }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    container:
+      image: cypress/browsers:node-22.20.0-chrome-141.0.7390.107-1-ff-144.0-edge-141.0.3537.85-1@sha256:b7d45cdceac96f50c3353daacf0bdf4005f967ce4f465c2dcd996b171a78d438
+      options: --user 1001
+    strategy:
+      fail-fast: false
+      matrix:
+        repeat: ${{ fromJSON(needs.plan.outputs.repeats) }}
+        browser: [chrome, firefox]
+        viewport: [desktop, mobile]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Apply break ${{ inputs.break }}
+        if: inputs.break != 'none'
+        env:
+          BREAK: ${{ inputs.break }}
+        run: git apply "breaks/$BREAK.patch"
+      - name: Five Cypress tests
+        uses: cypress-io/github-action@f790eee7a50d9505912f50c2095510be7de06aa7 # v6
+        with:
+          build: yarn build:ci
+          start: yarn start:ci
+          wait-on: "http://localhost:3000, http://localhost:3001/testData/users"
+          wait-on-timeout: 120
+          command: node sample/run-cypress.mjs --browser ${{ matrix.browser }} --viewport ${{ matrix.viewport }} --out results/cypress-${{ matrix.browser }}-${{ matrix.viewport }}
+      - name: Versions
+        if: always()
+        env:
+          BREAK: ${{ inputs.break }}
+        run: |
+          mkdir -p results
+          { echo "image=cypress/browsers:node-22.20.0-chrome-141.0.7390.107-1-ff-144.0-edge-141.0.3537.85-1"; \
+            echo "node=$(node --version)"; echo "cypress=$(npx cypress --version --component package)"; \
+            echo "commit=$GITHUB_SHA"; echo "break=$BREAK"; } > results/versions-cypress-${{ matrix.browser }}-${{ matrix.viewport }}.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: cypress-${{ matrix.browser }}-${{ matrix.viewport }}-repeat-${{ matrix.repeat }}
+          path: |
+            results/
+            cypress/screenshots/
+          if-no-files-found: warn
+
+  playwright:
+    needs: plan
+    name: playwright (repeat ${{ matrix.repeat }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        repeat: ${{ fromJSON(needs.plan.outputs.repeats) }}
+    env:
+      CYPRESS_INSTALL_BINARY: "0" # this job runs Playwright only
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: .nvmrc
+          cache: yarn
+      - run: yarn install --frozen-lockfile
+      - name: Playwright browsers, as the lockfile pins them
+        run: npx playwright install --with-deps chromium firefox webkit
+      - name: Apply break ${{ inputs.break }}
+        if: inputs.break != 'none'
+        env:
+          BREAK: ${{ inputs.break }}
+        run: git apply "breaks/$BREAK.patch"
+      - name: Build and start the app
+        run: |
+          yarn build:ci
+          nohup yarn start:ci > server.log 2>&1 &
+          npx wait-on --timeout 120000 http://localhost:3000 http://localhost:3001/testData/users
+      - name: Five Playwright tests, four projects
+        env:
+          PLAYWRIGHT_JSON_OUTPUT_FILE: results/playwright/results.json
+          PLAYWRIGHT_JUNIT_OUTPUT_FILE: results/playwright/junit.xml
+        run: npx playwright test -c playwright --reporter=list,json,junit
+      - name: Versions
+        if: always()
+        env:
+          BREAK: ${{ inputs.break }}
+        run: |
+          mkdir -p results
+          { echo "runner=$ImageOS $ImageVersion"; echo "node=$(node --version)"; \
+            echo "playwright=$(npx playwright --version)"; echo "commit=$GITHUB_SHA"; \
+            echo "break=$BREAK"; } > results/versions-playwright.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: playwright-repeat-${{ matrix.repeat }}
+          path: |
+            results/
+            .sample/playwright-results/
+            server.log
+          if-no-files-found: warn

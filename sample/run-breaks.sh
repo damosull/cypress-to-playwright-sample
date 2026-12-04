@@ -22,7 +22,7 @@ both_suites() { # $1 = dir
     node sample/run-cypress.mjs --browser "${c%%:*}" --viewport "${c##*:}" --out "$dir/cypress-${c%%:*}-${c##*:}"
   done
   mkdir -p "$dir/playwright"
-  PLAYWRIGHT_JSON_OUTPUT_NAME="$dir/playwright/results.json" PLAYWRIGHT_JUNIT_OUTPUT_NAME="$dir/playwright/junit.xml" \
+  PLAYWRIGHT_JSON_OUTPUT_FILE="$dir/playwright/results.json" PLAYWRIGHT_JUNIT_OUTPUT_FILE="$dir/playwright/junit.xml" \
     npx playwright test -c playwright --reporter=list,json,junit > "$dir/playwright/output.txt" 2>&1
   echo "playwright: $(grep -E '^\s+[0-9]+ (passed|failed)' "$dir/playwright/output.txt" | tr -s ' ' | tr '\n' ' ')"
 }

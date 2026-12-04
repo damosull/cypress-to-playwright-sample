@@ -1,0 +1,58 @@
+{
+  "Test 1": {
+    "rows": 32,
+    "percy": 7,
+    "moved": 19,
+    "moved and made stricter": 6,
+    "covered at a cheaper layer": 0,
+    "dropped and flagged": 7
+  },
+  "Test 2": {
+    "rows": 15,
+    "percy": 1,
+    "moved": 11,
+    "moved and made stricter": 2,
+    "covered at a cheaper layer": 0,
+    "dropped and flagged": 2
+  },
+  "Test 3": {
+    "rows": 28,
+    "percy": 4,
+    "moved": 19,
+    "moved and made stricter": 4,
+    "covered at a cheaper layer": 0,
+    "dropped and flagged": 5
+  },
+  "Test 4": {
+    "rows": 27,
+    "percy": 4,
+    "moved": 14,
+    "moved and made stricter": 8,
+    "covered at a cheaper layer": 0,
+    "dropped and flagged": 5
+  },
+  "Test 5": {
+    "rows": 23,
+    "percy": 2,
+    "moved": 10,
+    "moved and made stricter": 6,
+    "covered at a cheaper layer": 0,
+    "dropped and flagged": 7
+  },
+  "Shared set-up": {
+    "rows": 12,
+    "percy": 1,
+    "moved": 9,
+    "moved and made stricter": 0,
+    "covered at a cheaper layer": 0,
+    "dropped and flagged": 3
+  },
+  "All": {
+    "rows": 137,
+    "percy": 19,
+    "moved": 82,
+    "moved and made stricter": 26,
+    "covered at a cheaper layer": 0,
+    "dropped and flagged": 29
+  }
+}

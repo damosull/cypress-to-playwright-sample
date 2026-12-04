@@ -19,7 +19,7 @@ try {
 } catch (e) {}
 
 export default defineConfig({
-  projectId: "7s5okt",
+  // projectId removed: it only serves Cypress Cloud recording, which needs Cypress's own record key.
   retries: {
     runMode: 2,
   },

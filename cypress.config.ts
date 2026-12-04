@@ -20,8 +20,10 @@ try {
 
 export default defineConfig({
   // projectId removed: it only serves Cypress Cloud recording, which needs Cypress's own record key.
+  // This sample turns retries off (upstream has runMode: 2), so every failure shows. See METHOD.md.
   retries: {
-    runMode: 2,
+    runMode: 0,
+    openMode: 0,
   },
   env: {
     defaultPassword: process.env.SEED_DEFAULT_USER_PASSWORD,

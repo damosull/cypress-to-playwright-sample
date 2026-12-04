@@ -73,7 +73,9 @@ jobs:
         with:
           build: yarn build:ci
           start: yarn start:ci
-          wait-on: "http://localhost:3000, http://localhost:3001/testData/users"
+          # 127.0.0.1, not localhost: in the container, localhost can resolve to IPv6 first, and the
+          # action gives up on that error at once instead of retrying.
+          wait-on: "http://127.0.0.1:3000, http://127.0.0.1:3001/testData/users"
           wait-on-timeout: 120
           command: node sample/run-cypress.mjs --browser ${{ matrix.browser }} --viewport ${{ matrix.viewport }} --out results/cypress-${{ matrix.browser }}-${{ matrix.viewport }}
       - name: Versions

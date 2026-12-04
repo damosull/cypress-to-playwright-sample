@@ -173,11 +173,15 @@ Everything is as upstream has it at commit `0729f68`, except:
 
 - **Removed:** Cypress Cloud recording (the `projectId` and the recording CI jobs need Cypress's
   own record key), the Renovate config (this copy stays pinned on purpose), upstream's CircleCI
-  config and issue-triage workflows (they act on Cypress's own project), and Cypress's logos &
-  badges (they are Cypress's marks). Upstream's README is kept as
-  [README.upstream.md](README.upstream.md), without its logo & badges.
+  config and issue-triage workflows (they act on Cypress's own project), and Cypress's logo &
+  badges from the README (they are Cypress's marks); the app's own logos are left as upstream has
+  them. Upstream's README is kept as [README.upstream.md](README.upstream.md), without its logo &
+  badges.
 - **Changed:** `retries.runMode` is 0, not 2.
-- **Added:** `cypress/tests/sample/` (the five tests, copied verbatim), `playwright/`, `sample/`,
+- **Added:** `cypress/tests/sample/` (the five tests, copied from `cypress/tests/ui/` unchanged
+  except for one line in test 5: its loop over the three feeds runs for the public feed only,
+  `_.each(feedViews, ...)` becoming `_.each(_.pick(feedViews, "public"), ...)`, so the file holds
+  one test), `playwright/`, `sample/`,
   `breaks/`, `evidence/`, `.github/workflows/tests.yml`, METHOD.md, LEDGER.md, ESTIMATE.md,
   TIMES.md, AGENTS.md & CLAUDE.md, and `@playwright/test` as a dev dependency.
 

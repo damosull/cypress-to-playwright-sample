@@ -48,7 +48,11 @@ if (result.status === "failed") {
   // Cypress itself could not run (no test started). Recorded as such, never as a test failure.
   fs.writeFileSync(
     path.join(out, "results.json"),
-    JSON.stringify({ suite: "cypress", browser, viewport, startedAt, infrastructureFailure: result.message }, null, 2)
+    JSON.stringify(
+      { suite: "cypress", browser, viewport, startedAt, infrastructureFailure: result.message },
+      null,
+      2
+    )
   );
   console.error(`run-cypress.mjs: Cypress could not run: ${result.message}`);
   process.exit(3);
@@ -91,6 +95,11 @@ summary.ok = summary.passed === expected && tests.length === expected;
 fs.writeFileSync(path.join(out, "results.json"), JSON.stringify(summary, null, 2) + "\n");
 console.log(
   `cypress ${browser} ${viewport}: ${summary.passed}/${expected} passed` +
-    (summary.ok ? "" : `, failed: ${tests.filter((t) => t.state !== "passed").map((t) => `${t.spec} (${t.failedAt ?? t.state})`).join(", ")}`)
+    (summary.ok
+      ? ""
+      : `, failed: ${tests
+          .filter((t) => t.state !== "passed")
+          .map((t) => `${t.spec} (${t.failedAt ?? t.state})`)
+          .join(", ")}`)
 );
 process.exit(summary.ok ? 0 : 1);

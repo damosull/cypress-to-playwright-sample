@@ -31,7 +31,7 @@ run_once() { # $1 = run dir
   else
     mkdir -p "$dir"
     PLAYWRIGHT_JSON_OUTPUT_NAME="$dir/results.json" PLAYWRIGHT_JUNIT_OUTPUT_NAME="$dir/junit.xml" \
-      npx playwright test --reporter=list,json,junit > "$dir/output.txt" 2>&1
+      npx playwright test -c playwright --reporter=list,json,junit > "$dir/output.txt" 2>&1
     status=$?
     tail -3 "$dir/output.txt"
     grep -q '"expected"' "$dir/results.json" 2>/dev/null || return 3

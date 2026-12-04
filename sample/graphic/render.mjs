@@ -57,7 +57,10 @@ const data = {
 };
 
 const browser = await chromium.launch();
-const page = await browser.newPage({ viewport: { width: 1280, height: 640 }, deviceScaleFactor: 2 });
+const page = await browser.newPage({
+  viewport: { width: 1280, height: 640 },
+  deviceScaleFactor: 2,
+});
 await page.goto(pathToFileURL(path.join(dir, "graphic.html")).href);
 await page.evaluate((d) => window.render(d), data);
 await page.waitForSelector("body[data-ready]", { state: "attached" });

@@ -1,56 +1,190 @@
 <!doctype html>
-<html><head><meta charset="utf-8">
-<!-- The README's results picture. Every number is filled in by render.mjs from evidence/summary.json. -->
-<style>
-@font-face{font-family:Fraunces;font-weight:700;src:url(fonts/fraunces-700.woff2)}
-@font-face{font-family:Atkinson;font-weight:400;src:url(fonts/atkinson-400.woff2)}
-@font-face{font-family:Atkinson;font-weight:700;src:url(fonts/atkinson-700.woff2)}
-:root{--ink:#0f1f26;--ink-soft:#34474f;--muted:#4a5d64;--rule:#dbe3e1;--teal:#0a7770;--teal-dark:#075a55;--mint:#d9f1ee;--red:#b91c1c;--surface:#f5f7f6}
-*{margin:0;box-sizing:border-box}
-html,body{width:1280px;height:640px}
-body{background:var(--surface);font-family:Atkinson,sans-serif;color:var(--ink);padding:38px 56px 26px}
-h1{font-family:Fraunces,serif;font-size:34px;line-height:1.14;letter-spacing:-.01em;white-space:nowrap}
-h1 .t{color:var(--teal-dark)}
-.sub{margin-top:12px;font-size:18px;color:var(--muted);line-height:1.35}
-table{margin-top:22px;width:100%;border-collapse:collapse}
-th{font-size:16px;font-weight:700;color:var(--ink-soft);text-align:left;padding:0 16px 8px 0;border-bottom:1px solid var(--rule);vertical-align:bottom}
-th.grp{border-bottom:none;padding-bottom:2px;color:var(--teal-dark)}
-td{height:52px;border-bottom:1px solid var(--rule);padding-right:16px;font-size:18px;color:var(--ink-soft);white-space:nowrap}
-td.n{font-family:Fraunces,serif;font-size:21px;color:var(--ink)}
-td.n.ok{color:var(--teal-dark)}
-td.n.bad{color:var(--red)}
-td small{font-family:Atkinson,sans-serif;font-size:15px;color:var(--muted)}
-td .tick{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--teal);color:#fff;font-size:14px;line-height:20px;text-align:center;margin-right:8px;font-family:Atkinson,sans-serif;font-weight:700}
-td .tick.no{background:var(--red)}
-.foot{margin-top:14px;display:flex;justify-content:space-between;gap:24px;font-size:15px;color:var(--muted);line-height:1.35}
-.foot strong{color:var(--ink-soft)}
-</style></head>
-<body>
-<h1 id="h1"></h1>
-<p class="sub">Five tests from Cypress's Real World App, retries off in both suites. Each break is a patch to the app, not the test;<br>it counts only when a test fails on the assertion that guards the broken feature.</p>
-<table>
-  <thead>
-    <tr><th></th><th class="grp" colspan="2">Runs passed, on a Mac</th><th class="grp" colspan="2">Break caught on its guarding line</th></tr>
-    <tr><th>Test</th><th>Cypress</th><th>Playwright</th><th>Cypress</th><th>Playwright</th></tr>
-  </thead>
-  <tbody id="rows"></tbody>
-</table>
-<div class="foot">
-  <div id="source"></div>
-  <div style="text-align:right;white-space:nowrap">Every test, run & break, in full:<br><strong>github.com/damosull/cypress-to-playwright-sample</strong></div>
-</div>
-<script>
-window.render = (d) => {
-  const ratio = (p, r) => `<td class="n ${p === r ? "ok" : "bad"}">${p}/${r}</td>`;
-  const caught = (yes, line) =>
-    `<td><span class="tick${yes ? "" : " no"}">${yes ? "&#10003;" : "&#10007;"}</span>line ${line}</td>`;
-  document.getElementById("h1").innerHTML =
-    `Five Cypress tests moved to Playwright.<br><span class="t">${d.breaksCaughtByBoth} of 5 breaks caught by both suites; ${d.testRunsPassed} of ${d.testRuns} test runs passed.</span>`;
-  document.getElementById("rows").innerHTML = d.rows
-    .map((r) => `<tr><td>${r.label}</td>${ratio(r.cyPassed, r.cyRuns)}${ratio(r.pwPassed, r.pwRuns)}${caught(r.cyCaught, r.cyLine)}${caught(r.pwCaught, r.pwLine)}</tr>`)
-    .join("");
-  document.getElementById("source").innerHTML = d.source;
-  return document.fonts.ready.then(() => { document.body.dataset.ready = 1; });
-};
-</script>
-</body></html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <!-- The README's results picture. Every number is filled in by render.mjs from evidence/summary.json. -->
+    <style>
+      @font-face {
+        font-family: Fraunces;
+        font-weight: 700;
+        src: url(fonts/fraunces-700.woff2);
+      }
+      @font-face {
+        font-family: Atkinson;
+        font-weight: 400;
+        src: url(fonts/atkinson-400.woff2);
+      }
+      @font-face {
+        font-family: Atkinson;
+        font-weight: 700;
+        src: url(fonts/atkinson-700.woff2);
+      }
+      :root {
+        --ink: #0f1f26;
+        --ink-soft: #34474f;
+        --muted: #4a5d64;
+        --rule: #dbe3e1;
+        --teal: #0a7770;
+        --teal-dark: #075a55;
+        --mint: #d9f1ee;
+        --red: #b91c1c;
+        --surface: #f5f7f6;
+      }
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1280px;
+        height: 640px;
+      }
+      body {
+        background: var(--surface);
+        font-family: Atkinson, sans-serif;
+        color: var(--ink);
+        padding: 38px 56px 26px;
+      }
+      h1 {
+        font-family: Fraunces, serif;
+        font-size: 34px;
+        line-height: 1.14;
+        letter-spacing: -0.01em;
+        white-space: nowrap;
+      }
+      h1 .t {
+        color: var(--teal-dark);
+      }
+      .sub {
+        margin-top: 12px;
+        font-size: 18px;
+        color: var(--muted);
+        line-height: 1.35;
+      }
+      table {
+        margin-top: 22px;
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th {
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--ink-soft);
+        text-align: left;
+        padding: 0 16px 8px 0;
+        border-bottom: 1px solid var(--rule);
+        vertical-align: bottom;
+      }
+      th.grp {
+        border-bottom: none;
+        padding-bottom: 2px;
+        color: var(--teal-dark);
+      }
+      td {
+        height: 52px;
+        border-bottom: 1px solid var(--rule);
+        padding-right: 16px;
+        font-size: 18px;
+        color: var(--ink-soft);
+        white-space: nowrap;
+      }
+      td.n {
+        font-family: Fraunces, serif;
+        font-size: 21px;
+        color: var(--ink);
+      }
+      td.n.ok {
+        color: var(--teal-dark);
+      }
+      td.n.bad {
+        color: var(--red);
+      }
+      td small {
+        font-family: Atkinson, sans-serif;
+        font-size: 15px;
+        color: var(--muted);
+      }
+      td .tick {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: var(--teal);
+        color: #fff;
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+        margin-right: 8px;
+        font-family: Atkinson, sans-serif;
+        font-weight: 700;
+      }
+      td .tick.no {
+        background: var(--red);
+      }
+      .foot {
+        margin-top: 14px;
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+        font-size: 15px;
+        color: var(--muted);
+        line-height: 1.35;
+      }
+      .foot strong {
+        color: var(--ink-soft);
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="h1"></h1>
+    <p class="sub">
+      Five tests from Cypress's Real World App, retries off in both suites. Each break is a patch to
+      the app, not the test;<br />it counts only when a test fails on the assertion that guards the
+      broken feature.
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th class="grp" colspan="2">Runs passed, on a Mac</th>
+          <th class="grp" colspan="2">Break caught on its guarding line</th>
+        </tr>
+        <tr>
+          <th>Test</th>
+          <th>Cypress</th>
+          <th>Playwright</th>
+          <th>Cypress</th>
+          <th>Playwright</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="foot">
+      <div id="source"></div>
+      <div style="text-align: right; white-space: nowrap">
+        Every test, run & break, in full:<br /><strong
+          >github.com/damosull/cypress-to-playwright-sample</strong
+        >
+      </div>
+    </div>
+    <script>
+      window.render = (d) => {
+        const ratio = (p, r) => `<td class="n ${p === r ? "ok" : "bad"}">${p}/${r}</td>`;
+        const caught = (yes, line) =>
+          `<td><span class="tick${yes ? "" : " no"}">${yes ? "&#10003;" : "&#10007;"}</span>line ${line}</td>`;
+        document.getElementById("h1").innerHTML =
+          `Five Cypress tests moved to Playwright.<br><span class="t">${d.breaksCaughtByBoth} of 5 breaks caught by both suites; ${d.testRunsPassed} of ${d.testRuns} test runs passed.</span>`;
+        document.getElementById("rows").innerHTML = d.rows
+          .map(
+            (r) =>
+              `<tr><td>${r.label}</td>${ratio(r.cyPassed, r.cyRuns)}${ratio(r.pwPassed, r.pwRuns)}${caught(r.cyCaught, r.cyLine)}${caught(r.pwCaught, r.pwLine)}</tr>`
+          )
+          .join("");
+        document.getElementById("source").innerHTML = d.source;
+        return document.fonts.ready.then(() => {
+          document.body.dataset.ready = 1;
+        });
+      };
+    </script>
+  </body>
+</html>

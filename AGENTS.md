@@ -17,8 +17,9 @@ sample/stack.sh stop
 ```
 
 Without `sample/stack.sh`, the config's `webServer` builds and starts the app itself.
-`npx tsc -p playwright` type-checks the suite; `npx eslint playwright` and `npx prettier --check
-playwright` must pass too.
+`npx tsc --noEmit -p playwright` type-checks the suite; `npx eslint playwright` (with
+`@typescript-eslint/no-floating-promises`, so an unawaited Playwright call is an error) and
+`npx prettier --check playwright` must pass too. CI runs the first two before the tests.
 
 ## Layout
 

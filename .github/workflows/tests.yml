@@ -116,6 +116,10 @@ jobs:
           node-version-file: .nvmrc
           cache: yarn
       - run: yarn install --frozen-lockfile
+      - name: Type-check the Playwright suite
+        run: npx tsc --noEmit -p playwright
+      - name: Lint the Playwright suite (unawaited promises are errors)
+        run: npx eslint playwright
       - name: Playwright browsers, as the lockfile pins them
         run: npx playwright install --with-deps chromium firefox webkit
       - name: Apply break ${{ inputs.break }}

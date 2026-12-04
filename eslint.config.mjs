@@ -35,4 +35,17 @@ export default defineConfig([
       globals: globals.node,
     },
   },
+  {
+    // The Playwright suite, with type information, so an unawaited Playwright call is an error.
+    files: ['playwright/**/*.ts'],
+    languageOptions: {
+      parserOptions: {
+        project: ['./playwright/tsconfig.json'],
+        tsconfigRootDir: import.meta.dirname,
+      },
+    },
+    rules: {
+      '@typescript-eslint/no-floating-promises': 'error',
+    },
+  },
 ])

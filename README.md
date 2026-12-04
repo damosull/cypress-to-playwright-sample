@@ -174,6 +174,7 @@ sample/stack.sh start                                    # build & serve the app
 npx cypress run --spec "cypress/tests/sample/*.spec.ts"  # the five Cypress tests
 npx playwright test -c playwright                        # the five Playwright tests, four projects
 npx playwright test -c playwright/app-bugs.config.ts     # the sign-up link bug's live check
+npx tsc --noEmit -p playwright && npx eslint playwright  # type-check & lint the Playwright suite
 sample/repeat.sh playwright 20 evidence/local/playwright # the 20-run evidence (also: cypress)
 sample/run-breaks.sh evidence/breaks                     # each break, both suites, then reverted
 node sample/summarize.mjs                                # evidence/SUMMARY.md & summary.json

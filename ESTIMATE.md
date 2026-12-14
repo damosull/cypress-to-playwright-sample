@@ -3,6 +3,11 @@
 What the whole upstream Cypress suite holds, and how many working days moving the rest would take
 at the pace measured on the five tests here. Days only.
 
+These are the days of moving work alone. A paid move also runs both suites in your CI until the old
+one can go (optional, then required, then removed), leaves the conventions where your AI tool reads
+them, and is not passed, not paid. Its price is set by the size of the suite, after a QA health
+check.
+
 ## What the suite holds
 
 Counted by [sample/count-upstream.mjs](sample/count-upstream.mjs) into

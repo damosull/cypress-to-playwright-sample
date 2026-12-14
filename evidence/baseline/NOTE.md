@@ -13,5 +13,4 @@ wrong size.
 The baseline in this folder is the second run, made with the fix. Between the two runs neither the
 five Cypress tests nor the app changed (`git diff 5d743d4 HEAD -- cypress/tests/sample src backend`
 shows only a corrected header comment in `notifications-like.spec.ts`), so it is still the
-Cypress tests as they were before the move. The first run's files stay in git history at
-`5d743d4`.
+five Cypress tests as upstream has them. The first run's files stay in git history at `5d743d4`.

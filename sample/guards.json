@@ -2,7 +2,7 @@
   "01-signup-onboarding-does-not-finish": {
     "spec": "auth-signup-onboarding.spec.ts",
     "cypressLine": 67,
-    "playwrightLine": 66
+    "playwrightLine": 67
   },
   "02-bank-accounts-empty-state-missing": {
     "spec": "bankaccounts-empty-state.spec.ts",
@@ -12,7 +12,7 @@
   "03-accepted-request-not-credited": {
     "spec": "new-transaction-request-accept.spec.ts",
     "cypressLine": 88,
-    "playwrightLine": 78
+    "playwrightLine": 77
   },
   "04-like-does-not-notify-sender": {
     "spec": "notifications-like.spec.ts",
@@ -22,6 +22,6 @@
   "05-amount-filter-ignores-minimum": {
     "spec": "transaction-feeds-amount-range.spec.ts",
     "cypressLine": 106,
-    "playwrightLine": 94
+    "playwrightLine": 95
   }
 }

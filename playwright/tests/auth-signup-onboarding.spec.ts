@@ -3,6 +3,7 @@
 import { test, expect } from "../support/fixtures";
 import { waitForApi, waitForGraphQL } from "../support/api";
 import { pathIs, signInThroughForm } from "../support/app";
+import { openSidenavOnMobile } from "../support/layout";
 import { bySelLike, inputIn } from "../support/selectors";
 
 test.describe("User Sign-up and Login", () => {
@@ -73,9 +74,7 @@ test.describe("User Sign-up and Login", () => {
     await expect(page.getByTestId("transaction-list")).toBeVisible();
 
     // Logout User
-    if (mobileLayout) {
-      await page.getByTestId("sidenav-toggle").click();
-    }
+    await openSidenavOnMobile(page, mobileLayout);
     await page.getByTestId("sidenav-signout").click();
     await expect(page).toHaveURL(pathIs("/signin"));
   });

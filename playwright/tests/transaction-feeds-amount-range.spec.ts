@@ -4,6 +4,7 @@
 import type { Locator, Page, Response } from "@playwright/test";
 import { test, expect } from "../support/fixtures";
 import { resultsOf, waitForApi } from "../support/api";
+import { closeAmountRangeFilter } from "../support/layout";
 import { bySelLike } from "../support/selectors";
 import type { TransactionResponseItem, User } from "../../src/models";
 
@@ -98,17 +99,7 @@ test.describe("Transaction Feed", () => {
       const unfiltered = waitForFeed(page, isUnfiltered);
       await bySelLike(page, "amount-clear-button").click();
 
-      if (mobileLayout) {
-        await bySelLike(page, "amount-range-filter-drawer-close").click();
-        await expect(filter).toHaveCount(0);
-      } else {
-        // Close the popover by clicking outside it, on its backdrop's bottom-right corner.
-        const backdrop = page.locator(".MuiPopover-root .MuiBackdrop-root");
-        const box = await backdrop.boundingBox();
-        if (!box) throw new Error("the amount-range popover's backdrop is not on screen");
-        await backdrop.click({ position: { x: box.width - 10, y: box.height - 10 } });
-        await expect(filter).toHaveCount(0);
-      }
+      await closeAmountRangeFilter(page, mobileLayout, filter);
 
       expect(await resultsOf<TransactionResponseItem>(unfiltered)).toEqual(unfilteredResults);
     });

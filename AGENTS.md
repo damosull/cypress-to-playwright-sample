@@ -18,8 +18,8 @@ sample/stack.sh stop
 
 Without `sample/stack.sh`, the config's `webServer` builds and starts the app itself.
 `npx tsc --noEmit -p playwright` type-checks the suite; `npx eslint playwright` (with
-`@typescript-eslint/no-floating-promises`, so an unawaited Playwright call is an error) and
-`npx prettier --check playwright` must pass too. CI runs the first two before the tests.
+eslint-plugin-playwright's recommended config, and `@typescript-eslint/no-floating-promises`, so an
+unawaited Playwright call is an error) and `npx prettier --check playwright` must pass too. CI runs the first two before the tests.
 
 ## Layout
 
@@ -32,6 +32,8 @@ Without `sample/stack.sh`, the config's `webServer` builds and starts the app it
 - `playwright/support/app.ts`: the XState shortcuts (`loginByXstate`, `switchUserByXstate`,
   `createTransaction`) and `signInThroughForm`.
 - `playwright/support/selectors.ts`: `bySelLike` (partial `data-test` match) and `inputIn`.
+- `playwright/support/layout.ts`: the steps that differ between the desktop and mobile layouts
+  (`openSidenavOnMobile`, `closeAmountRangeFilter`).
 - `playwright/tests/<name>.spec.ts`: one file per moved test, named as its Cypress copy in
   `cypress/tests/sample/`.
 - `playwright/app-bugs/`: live checks on app bugs found while moving, run from
@@ -61,7 +63,9 @@ Without `sample/stack.sh`, the config's `webServer` builds and starts the app it
   `app` fixture sets `window.Cypress` before the app loads because that is the app's test hook
   for exposing `authService`; a real move would rename that hook in the app.
 - **Mobile.** Branch on the `mobileLayout` fixture (viewport narrower than 414, as Cypress's
-  `isMobile()`), not on Playwright's `isMobile` option.
+  `isMobile()`), not on Playwright's `isMobile` option. The branch goes in a helper in
+  `support/layout.ts`, not in the test, so tests hold no conditionals (the plugin's
+  `no-conditional-in-test`).
 - **Types.** No `any`. Narrow `unknown`, or use the app's own types from `src/models`.
 
 ## Moving another test

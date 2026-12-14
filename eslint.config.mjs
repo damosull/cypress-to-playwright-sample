@@ -3,6 +3,7 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 import js from '@eslint/js'
 import tseslint from 'typescript-eslint'
 import pluginCypress from 'eslint-plugin-cypress'
+import playwright from 'eslint-plugin-playwright'
 
 export default defineConfig([
   globalIgnores(['build/']),
@@ -38,6 +39,7 @@ export default defineConfig([
   {
     // The Playwright suite, with type information, so an unawaited Playwright call is an error.
     files: ['playwright/**/*.ts'],
+    extends: [playwright.configs['flat/recommended']],
     languageOptions: {
       parserOptions: {
         project: ['./playwright/tsconfig.json'],

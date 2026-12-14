@@ -4,6 +4,7 @@
 import { test, expect } from "../support/fixtures";
 import { waitForApi } from "../support/api";
 import type { TransactionPayload } from "../support/app";
+import { openSidenavOnMobile } from "../support/layout";
 import { usd } from "../support/money";
 import { bySelLike } from "../support/selectors";
 import type { User } from "../../src/models";
@@ -71,9 +72,7 @@ test.describe("New Transaction", () => {
 
     const updatedAccountBalance = usd(user.balance + transactionPayload.amount * 100);
 
-    if (mobileLayout) {
-      await page.getByTestId("sidenav-toggle").click();
-    }
+    await openSidenavOnMobile(page, mobileLayout);
 
     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
   });

@@ -263,7 +263,10 @@ const table = (title, st) => {
   if (failures.length) lines.push("", "Failures:", "", ...failures);
   lines.push("");
 };
-table("Baseline: the five Cypress tests before the move", summary.baseline.cypress);
+table(
+  "Baseline: the five Cypress tests as upstream has them (re-run after the move with the mobile size fixed, tests and app unchanged: baseline/NOTE.md)",
+  summary.baseline.cypress
+);
 table("Stability: Cypress", summary.local.cypress);
 table("Stability: Playwright", summary.local.playwright);
 if (summary.breaks) {

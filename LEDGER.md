@@ -1,9 +1,10 @@
 # Ledger
 
 Every step and assertion of the five Cypress tests, in order, beside the Playwright line that
-replaces it. Cypress lines are in `cypress/tests/sample/<file>`, the verbatim copies of the upstream
-tests (METHOD.md); Playwright lines are in `playwright/tests/<file>`, the same file name. Shared
-set-up (the support file and the custom commands) has its own table first.
+replaces it. Cypress lines are in `cypress/tests/sample/<file>`, the copies of the upstream tests
+(test 5 with the one-line edit its header names) (METHOD.md); Playwright lines are in
+`playwright/tests/<file>`, the same file name. Shared set-up (the support file and the custom
+commands) has its own table first.
 
 Each Cypress line is marked one of (METHOD.md, "The ledger"):
 

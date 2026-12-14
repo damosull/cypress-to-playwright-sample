@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="2.835" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-14T22:08:49" tests="0" file="cypress/tests/sample/new-transaction-request-accept.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="New Transaction" timestamp="2026-12-14T22:08:49" tests="1" time="2.832" failures="0">
+    <testcase name="New Transaction submits a transaction request and accepts the request for the receiver" time="2.791" classname="submits a transaction request and accepts the request for the receiver">
+    </testcase>
+  </testsuite>
+</testsuites>

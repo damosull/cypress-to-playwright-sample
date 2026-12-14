@@ -40,9 +40,10 @@ Source: [evidence/SUMMARY.md](evidence/SUMMARY.md), generated from the results u
   [TIMES.md](TIMES.md) has the numbers and how long the work took.
 - **CI:** the workflow ([.github/workflows/tests.yml](.github/workflows/tests.yml)) runs Cypress on
   Chrome 141 & Firefox 144, desktop & mobile, in upstream's own browser image, and Playwright's four
-  projects. One CI run so far, all green: Cypress 5 of 5 in each of its four jobs, Playwright 20 of 20
-  ([run 47376331478](https://github.com/damosull/cypress-to-playwright-sample/actions/runs/47376331478),
-  [evidence/ci/](evidence/ci/)). One run is not stability evidence: the 20-run CI evidence follows.
+  projects. 20 repeats in one run, retries off, all 101 jobs green: Cypress 400 of 400 test runs
+  (100 of 100 in each of Chrome & Firefox, desktop & mobile), Playwright 400 of 400
+  ([run 49404020361](https://github.com/damosull/cypress-to-playwright-sample/actions/runs/49404020361),
+  [evidence/ci/](evidence/ci/RUNS.md)).
 - **An app bug, found on the way:** on a freshly loaded sign-in page, a real mouse click on "Don't
   have an account? Sign Up" does not open the sign-up page: 0 of 5 tries in each of Chromium,
   Firefox & WebKit ([evidence/app-findings/](evidence/app-findings/)). The username field has

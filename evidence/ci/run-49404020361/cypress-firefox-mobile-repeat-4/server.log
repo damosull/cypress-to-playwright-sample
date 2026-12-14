@@ -1,0 +1,89 @@
+yarn run v1.22.22
+$ yarn predev:cognito:ci
+$ yarn copy:mock:awsexports && yarn copy:mock:awsexportses5
+$ ncp scripts/mock-aws-exports.js src/aws-exports.js
+$ ncp scripts/mock-aws-exports-es5.js aws-exports-es5.js
+$ cross-env NODE_ENV=test concurrently yarn:start:react:proxy-server yarn:start:api
+[start:react:proxy-server] $ yarn tsnode scripts/testServer.ts
+[start:api] $ yarn tsnode --files backend/app.ts
+[start:react:proxy-server] $ nyc --silent ts-node -P tsconfig.tsnode.json scripts/testServer.ts
+[start:api] $ nyc --silent ts-node -P tsconfig.tsnode.json --files backend/app.ts
+[start:react:proxy-server] [HPM] Proxy created: [ '/login', '/callback', '/logout', '/checkAuth', 'graphql' ]  ->  http://localhost:undefined
+[start:react:proxy-server] [HPM] Subscribed to http-proxy events:  [ 'error', 'close' ]
+[start:api] express-validator: sanitize(), sanitizeBody() and other sanitization-only middlewares have been deprecated.
+[start:api] Please use check(), body() and others instead, which must offer the same API, and more.
+[start:api] Backend server running at http://localhost:3001
+[start:api] [0mHEAD /testData/users [32m200[0m 4.402 ms - 2314[0m
+[start:api] [0mPOST /testData/seed [32m200[0m 6.896 ms - 2[0m
+[start:api] [0mPOST /users [32m201[0m 77.434 ms - 300[0m
+[start:api] [0mPOST /login [32m200[0m 66.388 ms - 300[0m
+[start:api] [0mGET /notifications [32m200[0m 2.994 ms - 14[0m
+[start:api] [0mGET /transactions/public [32m200[0m 20.264 ms - 6998[0m
+[start:api] [0mPOST /graphql [32m200[0m 12.029 ms - -[0m
+[start:api] [0mPOST /graphql [32m200[0m 4.947 ms - -[0m
+[start:api] [0mPOST /graphql [32m200[0m 2.761 ms - -[0m
+[start:api] [0mPOST /logout [36m302[0m 1.692 ms - 23[0m
+[start:api] [0mGET / [32m200[0m 0.587 ms - 31[0m
+[start:api] [0mPOST /testData/seed [32m200[0m 3.429 ms - 2[0m
+[start:api] [0mGET /testData/users [32m200[0m 0.800 ms - 2314[0m
+[start:api] [0mPOST /login [32m200[0m 67.568 ms - 462[0m
+[start:api] [0mGET /notifications [32m200[0m 3.218 ms - 2159[0m
+[start:api] [0mGET /transactions/public [32m200[0m 74.325 ms - 6997[0m
+[start:api] [0mPOST /graphql [32m200[0m 2.818 ms - -[0m
+[start:api] [0mGET /notifications [32m200[0m 1.399 ms - 2159[0m
+[start:api] [0mPOST /graphql [32m200[0m 2.199 ms - -[0m
+[start:api] [0mPOST /testData/seed [32m200[0m 2.623 ms - 2[0m
+[start:api] [0mGET /testData/users [32m200[0m 0.936 ms - 2314[0m
+[start:api] [0mPOST /login [32m200[0m 65.941 ms - 462[0m
+[start:api] [0mGET /notifications [32m200[0m 1.323 ms - 2159[0m
+[start:api] [0mGET /transactions/public [32m200[0m 42.423 ms - 6997[0m
+[start:api] [0mPOST /graphql [32m200[0m 2.120 ms - -[0m
+[start:api] [0mGET /users [32m200[0m 1.596 ms - 1860[0m
+[start:api] [0mPOST /transactions [32m200[0m 5.790 ms - 320[0m
+[start:api] [0mGET /checkAuth [32m200[0m 0.686 ms - 462[0m
+[start:api] [0mPOST /logout [36m302[0m 0.630 ms - 23[0m
+[start:api] [0mGET / [32m200[0m 0.482 ms - 31[0m
+[start:api] [0mPOST /login [32m200[0m 65.482 ms - 477[0m
+[start:api] [0mGET /notifications [32m200[0m 1.098 ms - 2417[0m
+[start:api] [0mGET /transactions/public [32m200[0m 40.381 ms - 3560[0m
+[start:api] [0mPOST /graphql [32m200[0m 2.130 ms - -[0m
+[start:api] [0mGET /transactions [32m200[0m 3.790 ms - 6466[0m
+[start:api] [0mGET /transactions/gBQi2yE3v [32m200[0m 1.662 ms - 552[0m
+[start:api] [0mPATCH /transactions/gBQi2yE3v [32m204[0m 8.454 ms - -[0m
+[start:api] [0mGET /transactions/gBQi2yE3v [32m200[0m 0.909 ms - 554[0m
+[start:api] [0mPOST /logout [36m302[0m 0.712 ms - 23[0m
+[start:api] [0mGET / [32m200[0m 0.394 ms - 31[0m
+[start:api] [0mPOST /login [32m200[0m 66.298 ms - 462[0m
+[start:api] [0mGET /notifications [32m200[0m 1.664 ms - 2417[0m
+[start:api] [0mGET /transactions/public [32m200[0m 29.636 ms - 6997[0m
+[start:api] [0mPOST /graphql [32m200[0m 6.014 ms - -[0m
+[start:api] [0mPOST /testData/seed [32m200[0m 3.757 ms - 2[0m
+[start:api] [0mGET /testData/users [32m200[0m 0.736 ms - 2314[0m
+[start:api] [0mPOST /login [32m200[0m 67.367 ms - 462[0m
+[start:api] [0mGET /notifications [32m200[0m 0.986 ms - 2159[0m
+[start:api] [0mGET /transactions/public [32m200[0m 26.337 ms - 6997[0m
+[start:api] [0mPOST /graphql [32m200[0m 2.552 ms - -[0m
+[start:api] [0mGET /testData/transactions [32m200[0m 1.444 ms - 251516[0m
+[start:api] [0mGET /notifications [32m200[0m 1.075 ms - 2159[0m
+[start:api] [0mGET /transactions/79DllqJAqfP [32m200[0m 1.080 ms - 669[0m
+[start:api] [0mPOST /graphql [32m200[0m 1.590 ms - -[0m
+[start:api] [0mPOST /likes/79DllqJAqfP [32m200[0m 5.755 ms - 2[0m
+[start:api] [0mGET /transactions/79DllqJAqfP [32m200[0m 1.024 ms - 863[0m
+[start:api] [0mPOST /logout [36m302[0m 0.676 ms - 23[0m
+[start:api] [0mGET / [32m200[0m 0.391 ms - 31[0m
+[start:api] [0mPOST /login [32m200[0m 65.848 ms - 477[0m
+[start:api] [0mGET /notifications [32m200[0m 1.207 ms - 2419[0m
+[start:api] [0mGET /transactions/public [32m200[0m 32.081 ms - 3560[0m
+[start:api] [0mPOST /graphql [32m200[0m 2.149 ms - -[0m
+[start:api] [0mGET /notifications [32m200[0m 1.085 ms - 2419[0m
+[start:api] [0mPOST /graphql [32m200[0m 1.299 ms - -[0m
+[start:api] [0mPATCH /notifications/lnBL2OaTez [32m204[0m 2.928 ms - -[0m
+[start:api] [0mGET /notifications [32m200[0m 1.130 ms - 2156[0m
+[start:api] [0mPOST /testData/seed [32m200[0m 2.494 ms - 2[0m
+[start:api] [0mGET /testData/users [32m200[0m 0.709 ms - 2314[0m
+[start:api] [0mPOST /login [32m200[0m 69.351 ms - 462[0m
+[start:api] [0mGET /notifications [32m200[0m 1.152 ms - 2159[0m
+[start:api] [0mGET /transactions/public [32m200[0m 27.412 ms - 6997[0m
+[start:api] [0mPOST /graphql [32m200[0m 1.390 ms - -[0m
+[start:api] [0mGET /transactions/public?amountMin=20000&amountMax=80000 [32m200[0m 23.988 ms - 6977[0m
+[start:api] [0mGET /transactions/public [32m200[0m 25.089 ms - 6997[0m

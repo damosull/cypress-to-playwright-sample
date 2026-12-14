@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="1.728" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-14T22:13:54" tests="0" file="cypress/tests/sample/transaction-feeds-amount-range.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Transaction Feed" timestamp="2026-12-14T22:13:54" tests="0" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="filters transaction feeds by amount range" timestamp="2026-12-14T22:13:54" tests="1" time="1.725" failures="0">
+    <testcase name="Transaction Feed filters transaction feeds by amount range filters public transaction feed by amount range" time="1.688" classname="filters public transaction feed by amount range">
+    </testcase>
+  </testsuite>
+</testsuites>

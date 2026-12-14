@@ -1,0 +1,59 @@
+{
+  "suite": "cypress",
+  "browser": "chrome",
+  "browserVersion": "141.0.7390.107",
+  "viewport": "mobile",
+  "viewportSize": "375x667",
+  "cypressVersion": "16.1.1",
+  "startedAt": "2026-12-14T22:16:17.052Z",
+  "endedAt": "2026-12-14T22:16:38.691Z",
+  "wallMs": 10211,
+  "expected": 5,
+  "passed": 5,
+  "failed": 0,
+  "other": 0,
+  "tests": [
+    {
+      "spec": "auth-signup-onboarding.spec.ts",
+      "title": "User Sign-up and Login > should allow a visitor to sign-up, login, and logout",
+      "state": "passed",
+      "durationMs": 3201,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "bankaccounts-empty-state.spec.ts",
+      "title": "Bank Accounts > renders an empty bank account list state with onboarding modal",
+      "state": "passed",
+      "durationMs": 978,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "new-transaction-request-accept.spec.ts",
+      "title": "New Transaction > submits a transaction request and accepts the request for the receiver",
+      "state": "passed",
+      "durationMs": 2640,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "notifications-like.spec.ts",
+      "title": "Notifications > notifications from user interactions > User A likes a transaction of User B; User B gets notification that User A liked transaction ",
+      "state": "passed",
+      "durationMs": 1821,
+      "error": null,
+      "failedAt": null
+    },
+    {
+      "spec": "transaction-feeds-amount-range.spec.ts",
+      "title": "Transaction Feed > filters transaction feeds by amount range > filters public transaction feed by amount range",
+      "state": "passed",
+      "durationMs": 1541,
+      "error": null,
+      "failedAt": null
+    }
+  ],
+  "viewportAsExpected": true,
+  "ok": true
+}

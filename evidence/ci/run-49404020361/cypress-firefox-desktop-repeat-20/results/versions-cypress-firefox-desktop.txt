@@ -1,0 +1,5 @@
+image=cypress/browsers:node-22.20.0-chrome-141.0.7390.107-1-ff-144.0-edge-141.0.3537.85-1
+node=v22.20.0
+cypress=16.1.1
+commit=fdf26d49407af28da05d9e2dd38bcc4c17df8a8c
+break=none

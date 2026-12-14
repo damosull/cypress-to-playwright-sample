@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="1.212" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-14T22:09:13" tests="0" file="cypress/tests/sample/bankaccounts-empty-state.spec.ts" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Bank Accounts" timestamp="2026-12-14T22:09:13" tests="1" time="1.212" failures="0">
+    <testcase name="Bank Accounts renders an empty bank account list state with onboarding modal" time="1.181" classname="renders an empty bank account list state with onboarding modal">
+    </testcase>
+  </testsuite>
+</testsuites>

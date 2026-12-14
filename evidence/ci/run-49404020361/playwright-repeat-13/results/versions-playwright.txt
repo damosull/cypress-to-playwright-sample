@@ -1,0 +1,5 @@
+runner=ubuntu24 20261129.29.1
+node=v22.20.0
+playwright=Version 1.65.2
+commit=fdf26d49407af28da05d9e2dd38bcc4c17df8a8c
+break=none

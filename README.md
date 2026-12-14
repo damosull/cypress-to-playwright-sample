@@ -8,7 +8,7 @@ must fail on the assertion that checks that feature. Not affiliated with or endo
 
 By Damien O'Sullivan (Damo Does Things, Cork), who moves teams' Cypress suites to Playwright. [What a move of your suite involves](https://www.damodoesthings.com/playwright-test-automation#move) · [Moving your own suite starts with a QA health check](https://www.damodoesthings.com/qa-health-check)
 
-<img src="sample/graphic/results.png" width="100%" alt="Results table. For each of the five tests: Cypress passed 40 of 40 runs and Playwright 80 of 80 on a Mac, and both suites caught its break on the guarding line (Cypress lines 67, 65, 88, 71 and 106; Playwright lines 66, 45, 78, 59 and 94).">
+<img src="sample/graphic/results.png" width="100%" alt="Results table. For each of the five tests: Cypress passed 40 of 40 runs and Playwright 80 of 80 on a Mac, and both suites caught its break on the guarding line (Cypress lines 67, 65, 88, 71 and 106; Playwright lines 67, 45, 77, 59 and 95).">
 
 ## Results
 
@@ -19,23 +19,23 @@ and Playwright 400 of 400 (Chromium, Firefox, WebKit & mobile-size Chromium)
 
 | Test                           | Cypress runs passed | Playwright runs passed | Cypress: break caught (failing line) | Playwright: break caught (failing line) |
 | ------------------------------ | ------------------- | ---------------------- | ------------------------------------ | --------------------------------------- |
-| 1. Sign up, onboard & sign out | 40 of 40            | 80 of 80               | yes, line 67                         | yes, line 66                            |
+| 1. Sign up, onboard & sign out | 40 of 40            | 80 of 80               | yes, line 67                         | yes, line 67                            |
 | 2. Empty bank-account list     | 40 of 40            | 80 of 80               | yes, line 65                         | yes, line 45                            |
-| 3. Request money & accept it   | 40 of 40            | 80 of 80               | yes, line 88                         | yes, line 78                            |
+| 3. Request money & accept it   | 40 of 40            | 80 of 80               | yes, line 88                         | yes, line 77                            |
 | 4. A like notifies the sender  | 40 of 40            | 80 of 80               | yes, line 71                         | yes, line 59                            |
-| 5. Filter the feed by amount   | 40 of 40            | 80 of 80               | yes, line 106                        | yes, line 94                            |
+| 5. Filter the feed by amount   | 40 of 40            | 80 of 80               | yes, line 106                        | yes, line 95                            |
 
 Cypress: 20 runs on Electron at desktop and at mobile size. Playwright: 20 runs on each of its
 four projects. Retries off in both.
 
 Source: [evidence/SUMMARY.md](evidence/SUMMARY.md), generated from the results under
-[evidence/](evidence/). All on the Mac: Apple M2 Pro, 32 GB, macOS 15.7.9, Node 22.23.2; Cypress 16.1.1 on Electron 41.7.0; Playwright 1.65.2 with Chromium 159.0.8154.6, Firefox 159.0 & WebKit 27.2.
+[evidence/](evidence/). All on the Mac: Apple M2 Pro, 32 GB, macOS 15.7.9, Node 22.23.2 for Cypress & 22.20.0 for Playwright; Cypress 16.1.1 on Electron 41.7.0; Playwright 1.65.2 with Chromium 159.0.8154.6, Firefox 159.0 & WebKit 27.2.
 
 - **The Cypress baseline:** the five Cypress tests, retries off, 20 runs at desktop (1280 x 1000)
   and mobile (375 x 667) size: 20 of 20 runs with every test passing, 200 of 200 test runs
   ([evidence/baseline/](evidence/baseline/)). First run before the move; re-run after it with the
   mobile size fixed, tests and app unchanged ([NOTE.md](evidence/baseline/NOTE.md)).
-- **Breaks:** each of the five patches failed exactly one test in each suite, the one it targets, on its guarding line, in both Cypress configurations and all four Playwright projects. With the patch reverted, both suites passed in full ([evidence/breaks/](evidence/breaks/); the Playwright half was re-run after two Playwright tests changed, [NOTE.md](evidence/breaks/NOTE.md)).
+- **Breaks:** each of the five patches failed exactly one test in each suite, the one it targets, on its guarding line, in both Cypress configurations and all four Playwright projects. With the patch reverted, both suites passed in full ([evidence/breaks/](evidence/breaks/); the Playwright half was re-run after three Playwright tests changed, [NOTE.md](evidence/breaks/NOTE.md)).
 - **Run time,** median per test: Cypress on Electron at desktop size 0.8 s to 2.8 s, Playwright on Chromium at desktop size 0.8 s to 2.1 s. Five tests are too few to claim a speed difference.
   [TIMES.md](TIMES.md) has the numbers and how long the work took.
 - **CI:** the workflow ([.github/workflows/tests.yml](.github/workflows/tests.yml)) runs Cypress on
@@ -143,10 +143,10 @@ feature working:
 - **Test 4, Cypress line 51:** `cy.contains(likesCountSelector, 0)` passes on any text that
   contains a 0, such as "10". Playwright line 40 checks the count is exactly "0".
 - **Test 5, Cypress lines 105-107:** `transactions.forEach(...)` checks every amount is in range,
-  and passes on an empty list, where it checks nothing. Playwright line 92 first checks the
+  and passes on an empty list, where it checks nothing. Playwright line 93 first checks the
   filtered feed is not empty.
 - **Test 3, Cypress lines 70-74:** the five visibility checks after accepting a request pass on
-  the page as it was before "accept" was even clicked. Playwright lines 55, 61 & 62 check the title
+  the page as it was before "accept" was even clicked. Playwright lines 56, 62 & 63 check the title
   says "requested" before the click, "charged" after it, and that the accept button is gone.
 
 Nothing a Cypress assertion checked was dropped. The 18 Percy snapshots need Cypress's own Percy

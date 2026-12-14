@@ -1,7 +1,7 @@
 {
   "config": {
     "argv": [
-      "/Users/damien/.nvm/versions/node/v22.23.2/bin/node",
+      "/Users/damien/.nvm/versions/node/v22.20.0/bin/node",
       "/Users/damien/Projects/cypress-to-playwright-sample/node_modules/.bin/playwright",
       "test",
       "-c",
@@ -284,7 +284,7 @@
         {
           "title": "User Sign-up and Login",
           "file": "auth-signup-onboarding.spec.ts",
-          "line": 8,
+          "line": 9,
           "column": 6,
           "specs": [
             {
@@ -303,12 +303,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1985,
+                      "duration": 1763,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:01.458Z",
+                      "startTime": "2026-12-14T21:51:44.536Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -326,12 +326,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2473,
+                      "duration": 2572,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:16.107Z",
+                      "startTime": "2026-12-14T21:51:58.859Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -349,12 +349,12 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2347,
+                      "duration": 2376,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:33.722Z",
+                      "startTime": "2026-12-14T21:52:16.672Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -372,12 +372,12 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2031,
+                      "duration": 2007,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:50.080Z",
+                      "startTime": "2026-12-14T21:52:32.932Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -387,7 +387,7 @@
               ],
               "id": "25208062c69392a207dd-ba368bf26fdcd9aba5b3",
               "file": "auth-signup-onboarding.spec.ts",
-              "line": 9,
+              "line": 10,
               "column": 3
             }
           ]
@@ -423,12 +423,12 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 846,
+                      "duration": 843,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:03.716Z",
+                      "startTime": "2026-12-14T21:51:46.551Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -446,12 +446,12 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 929,
+                      "duration": 990,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:19.297Z",
+                      "startTime": "2026-12-14T21:52:02.225Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -469,12 +469,12 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1093,
+                      "duration": 1069,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:36.309Z",
+                      "startTime": "2026-12-14T21:52:19.311Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -492,12 +492,12 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 809,
+                      "duration": 776,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:52.339Z",
+                      "startTime": "2026-12-14T21:52:35.185Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -524,7 +524,7 @@
         {
           "title": "New Transaction",
           "file": "new-transaction-request-accept.spec.ts",
-          "line": 11,
+          "line": 12,
           "column": 6,
           "specs": [
             {
@@ -543,31 +543,31 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 6850,
+                      "duration": 6812,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51",
                         "location": {
                           "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                           "column": 51,
-                          "line": 78
+                          "line": 77
                         },
-                        "snippet": " \u001b[90m 76 |\u001b[39m     }\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"user-balance\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(updatedAccountBalance)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 81 |\u001b[39m"
+                        "snippet": " \u001b[90m 75 |\u001b[39m     \u001b[36mawait\u001b[39m openSidenavOnMobile(page\u001b[33m,\u001b[39m mobileLayout)\u001b[33m;\u001b[39m\n \u001b[90m 76 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"user-balance\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(updatedAccountBalance)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                             "column": 51,
-                            "line": 78
+                            "line": 77
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n\n  76 |     }\n  77 |\n> 78 |     await expect(bySelLike(page, \"user-balance\")).toContainText(updatedAccountBalance);\n     |                                                   ^\n  79 |   });\n  80 | });\n  81 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n\n  75 |     await openSidenavOnMobile(page, mobileLayout);\n  76 |\n> 77 |     await expect(bySelLike(page, \"user-balance\")).toContainText(updatedAccountBalance);\n     |                                                   ^\n  78 |   });\n  79 | });\n  80 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:04.570Z",
+                      "startTime": "2026-12-14T21:51:47.409Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -589,7 +589,7 @@
                       "errorLocation": {
                         "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                         "column": 51,
-                        "line": 78
+                        "line": 77
                       }
                     }
                   ],
@@ -606,31 +606,31 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7066,
+                      "duration": 7048,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51",
                         "location": {
                           "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                           "column": 51,
-                          "line": 78
+                          "line": 77
                         },
-                        "snippet": " \u001b[90m 76 |\u001b[39m     }\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"user-balance\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(updatedAccountBalance)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 81 |\u001b[39m"
+                        "snippet": " \u001b[90m 75 |\u001b[39m     \u001b[36mawait\u001b[39m openSidenavOnMobile(page\u001b[33m,\u001b[39m mobileLayout)\u001b[33m;\u001b[39m\n \u001b[90m 76 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"user-balance\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(updatedAccountBalance)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                             "column": 51,
-                            "line": 78
+                            "line": 77
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n\n  76 |     }\n  77 |\n> 78 |     await expect(bySelLike(page, \"user-balance\")).toContainText(updatedAccountBalance);\n     |                                                   ^\n  79 |   });\n  80 | });\n  81 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n\n  75 |     await openSidenavOnMobile(page, mobileLayout);\n  76 |\n> 77 |     await expect(bySelLike(page, \"user-balance\")).toContainText(updatedAccountBalance);\n     |                                                   ^\n  78 |   });\n  79 | });\n  80 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:20.236Z",
+                      "startTime": "2026-12-14T21:52:03.225Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -652,7 +652,7 @@
                       "errorLocation": {
                         "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                         "column": 51,
-                        "line": 78
+                        "line": 77
                       }
                     }
                   ],
@@ -669,31 +669,31 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7184,
+                      "duration": 7175,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51",
                         "location": {
                           "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                           "column": 51,
-                          "line": 78
+                          "line": 77
                         },
-                        "snippet": " \u001b[90m 76 |\u001b[39m     }\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"user-balance\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(updatedAccountBalance)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 81 |\u001b[39m"
+                        "snippet": " \u001b[90m 75 |\u001b[39m     \u001b[36mawait\u001b[39m openSidenavOnMobile(page\u001b[33m,\u001b[39m mobileLayout)\u001b[33m;\u001b[39m\n \u001b[90m 76 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"user-balance\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(updatedAccountBalance)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                             "column": 51,
-                            "line": 78
+                            "line": 77
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n\n  76 |     }\n  77 |\n> 78 |     await expect(bySelLike(page, \"user-balance\")).toContainText(updatedAccountBalance);\n     |                                                   ^\n  79 |   });\n  80 | });\n  81 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n\n  75 |     await openSidenavOnMobile(page, mobileLayout);\n  76 |\n> 77 |     await expect(bySelLike(page, \"user-balance\")).toContainText(updatedAccountBalance);\n     |                                                   ^\n  78 |   });\n  79 | });\n  80 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:37.413Z",
+                      "startTime": "2026-12-14T21:52:20.391Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -715,7 +715,7 @@
                       "errorLocation": {
                         "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                         "column": 51,
-                        "line": 78
+                        "line": 77
                       }
                     }
                   ],
@@ -732,31 +732,31 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7440,
+                      "duration": 7410,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51",
                         "location": {
                           "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                           "column": 51,
-                          "line": 78
+                          "line": 77
                         },
-                        "snippet": " \u001b[90m 76 |\u001b[39m     }\n \u001b[90m 77 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"user-balance\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(updatedAccountBalance)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 81 |\u001b[39m"
+                        "snippet": " \u001b[90m 75 |\u001b[39m     \u001b[36mawait\u001b[39m openSidenavOnMobile(page\u001b[33m,\u001b[39m mobileLayout)\u001b[33m;\u001b[39m\n \u001b[90m 76 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bySelLike(page\u001b[33m,\u001b[39m \u001b[32m\"user-balance\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(updatedAccountBalance)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                             "column": 51,
-                            "line": 78
+                            "line": 77
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n\n  76 |     }\n  77 |\n> 78 |     await expect(bySelLike(page, \"user-balance\")).toContainText(updatedAccountBalance);\n     |                                                   ^\n  79 |   });\n  80 | });\n  81 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-test*=\"user-balance\"]')\nExpected substring: \u001b[32m\"$1,\u001b[7m6\u001b[27m09.53\"\u001b[39m\nReceived string:    \u001b[31m\"$1,\u001b[7m5\u001b[27m09.53\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('[data-test*=\"user-balance\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test*=\"user-balance\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <h6 data-test=\"sidenav-user-balance\" class=\"MuiTypography-root MuiTypography-h6 NavDrawer-amount css-1jk13pi\">$1,509.53</h6>\u001b[22m\n\u001b[2m       - unexpected value \"$1,509.53\"\u001b[22m\n\n\n  75 |     await openSidenavOnMobile(page, mobileLayout);\n  76 |\n> 77 |     await expect(bySelLike(page, \"user-balance\")).toContainText(updatedAccountBalance);\n     |                                                   ^\n  78 |   });\n  79 | });\n  80 |\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:30:53.158Z",
+                      "startTime": "2026-12-14T21:52:35.970Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -778,7 +778,7 @@
                       "errorLocation": {
                         "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts",
                         "column": 51,
-                        "line": 78
+                        "line": 77
                       }
                     }
                   ],
@@ -787,7 +787,7 @@
               ],
               "id": "3a8186322ef7b38eb641-a8f0f8e931efcb051ca3",
               "file": "new-transaction-request-accept.spec.ts",
-              "line": 21,
+              "line": 22,
               "column": 3
             }
           ]
@@ -830,12 +830,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1709,
+                          "duration": 1676,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:30:11.794Z",
+                          "startTime": "2026-12-14T21:51:54.585Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -853,12 +853,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2482,
+                          "duration": 2451,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:30:27.862Z",
+                          "startTime": "2026-12-14T21:52:10.857Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -876,12 +876,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1963,
+                          "duration": 1887,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:30:45.000Z",
+                          "startTime": "2026-12-14T21:52:27.938Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -899,12 +899,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1717,
+                          "duration": 1714,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:31:00.981Z",
+                          "startTime": "2026-12-14T21:52:43.753Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -933,14 +933,14 @@
         {
           "title": "Transaction Feed",
           "file": "transaction-feeds-amount-range.spec.ts",
-          "line": 49,
+          "line": 50,
           "column": 6,
           "specs": [],
           "suites": [
             {
               "title": "filters transaction feeds by amount range",
               "file": "transaction-feeds-amount-range.spec.ts",
-              "line": 56,
+              "line": 57,
               "column": 8,
               "specs": [
                 {
@@ -959,12 +959,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2176,
+                          "duration": 2174,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:30:13.631Z",
+                          "startTime": "2026-12-14T21:51:56.399Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -982,12 +982,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2314,
+                          "duration": 2300,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:30:30.935Z",
+                          "startTime": "2026-12-14T21:52:13.911Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1005,12 +1005,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2598,
+                          "duration": 2597,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:30:47.168Z",
+                          "startTime": "2026-12-14T21:52:30.050Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1028,12 +1028,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2064,
+                          "duration": 2077,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:31:02.824Z",
+                          "startTime": "2026-12-14T21:52:45.604Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1043,7 +1043,7 @@
                   ],
                   "id": "72dee7c7de9ea505611c-7bd58d36e110ca797413",
                   "file": "transaction-feeds-amount-range.spec.ts",
-                  "line": 57,
+                  "line": 58,
                   "column": 5
                 }
               ]
@@ -1055,8 +1055,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-04T21:30:01.158Z",
-    "duration": 63773.685,
+    "startTime": "2026-12-14T21:51:44.255Z",
+    "duration": 63467.008,
     "expected": 16,
     "skipped": 0,
     "unexpected": 4,

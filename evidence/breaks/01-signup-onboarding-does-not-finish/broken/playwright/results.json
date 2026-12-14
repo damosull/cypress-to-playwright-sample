@@ -1,7 +1,7 @@
 {
   "config": {
     "argv": [
-      "/Users/damien/.nvm/versions/node/v22.23.2/bin/node",
+      "/Users/damien/.nvm/versions/node/v22.20.0/bin/node",
       "/Users/damien/Projects/cypress-to-playwright-sample/node_modules/.bin/playwright",
       "test",
       "-c",
@@ -284,7 +284,7 @@
         {
           "title": "User Sign-up and Login",
           "file": "auth-signup-onboarding.spec.ts",
-          "line": 8,
+          "line": 9,
           "column": 6,
           "specs": [
             {
@@ -303,31 +303,31 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 6638,
+                      "duration": 6435,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:67:68",
                         "location": {
                           "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                           "column": 68,
-                          "line": 66
+                          "line": 67
                         },
-                        "snippet": " \u001b[90m 64 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 66 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-title\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Finished\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-content\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 68 |\u001b[39m       \u001b[32m\"You're all set!\"\u001b[39m\n \u001b[90m 69 |\u001b[39m     )\u001b[33m;\u001b[39m"
+                        "snippet": " \u001b[90m 65 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-title\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Finished\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 68 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-content\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 69 |\u001b[39m       \u001b[32m\"You're all set!\"\u001b[39m\n \u001b[90m 70 |\u001b[39m     )\u001b[33m;\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                             "column": 68,
-                            "line": 66
+                            "line": 67
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n\n  64 |     );\n  65 |\n> 66 |     await expect(page.getByTestId(\"user-onboarding-dialog-title\")).toContainText(\"Finished\");\n     |                                                                    ^\n  67 |     await expect(page.getByTestId(\"user-onboarding-dialog-content\")).toContainText(\n  68 |       \"You're all set!\"\n  69 |     );\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n\n  65 |     );\n  66 |\n> 67 |     await expect(page.getByTestId(\"user-onboarding-dialog-title\")).toContainText(\"Finished\");\n     |                                                                    ^\n  68 |     await expect(page.getByTestId(\"user-onboarding-dialog-content\")).toContainText(\n  69 |       \"You're all set!\"\n  70 |     );\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:67:68"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:25:47.117Z",
+                      "startTime": "2026-12-14T21:47:34.698Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -349,7 +349,7 @@
                       "errorLocation": {
                         "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                         "column": 68,
-                        "line": 66
+                        "line": 67
                       }
                     }
                   ],
@@ -366,31 +366,31 @@
                       "workerIndex": 2,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7305,
+                      "duration": 7277,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:67:68",
                         "location": {
                           "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                           "column": 68,
-                          "line": 66
+                          "line": 67
                         },
-                        "snippet": " \u001b[90m 64 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 66 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-title\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Finished\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-content\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 68 |\u001b[39m       \u001b[32m\"You're all set!\"\u001b[39m\n \u001b[90m 69 |\u001b[39m     )\u001b[33m;\u001b[39m"
+                        "snippet": " \u001b[90m 65 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-title\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Finished\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 68 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-content\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 69 |\u001b[39m       \u001b[32m\"You're all set!\"\u001b[39m\n \u001b[90m 70 |\u001b[39m     )\u001b[33m;\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                             "column": 68,
-                            "line": 66
+                            "line": 67
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n\n  64 |     );\n  65 |\n> 66 |     await expect(page.getByTestId(\"user-onboarding-dialog-title\")).toContainText(\"Finished\");\n     |                                                                    ^\n  67 |     await expect(page.getByTestId(\"user-onboarding-dialog-content\")).toContainText(\n  68 |       \"You're all set!\"\n  69 |     );\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n\n  65 |     );\n  66 |\n> 67 |     await expect(page.getByTestId(\"user-onboarding-dialog-title\")).toContainText(\"Finished\");\n     |                                                                    ^\n  68 |     await expect(page.getByTestId(\"user-onboarding-dialog-content\")).toContainText(\n  69 |       \"You're all set!\"\n  70 |     );\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:67:68"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:01.320Z",
+                      "startTime": "2026-12-14T21:47:48.503Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -412,7 +412,7 @@
                       "errorLocation": {
                         "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                         "column": 68,
-                        "line": 66
+                        "line": 67
                       }
                     }
                   ],
@@ -429,31 +429,31 @@
                       "workerIndex": 4,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 7220,
+                      "duration": 6953,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:67:68",
                         "location": {
                           "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                           "column": 68,
-                          "line": 66
+                          "line": 67
                         },
-                        "snippet": " \u001b[90m 64 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 66 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-title\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Finished\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-content\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 68 |\u001b[39m       \u001b[32m\"You're all set!\"\u001b[39m\n \u001b[90m 69 |\u001b[39m     )\u001b[33m;\u001b[39m"
+                        "snippet": " \u001b[90m 65 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-title\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Finished\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 68 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-content\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 69 |\u001b[39m       \u001b[32m\"You're all set!\"\u001b[39m\n \u001b[90m 70 |\u001b[39m     )\u001b[33m;\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                             "column": 68,
-                            "line": 66
+                            "line": 67
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n\n  64 |     );\n  65 |\n> 66 |     await expect(page.getByTestId(\"user-onboarding-dialog-title\")).toContainText(\"Finished\");\n     |                                                                    ^\n  67 |     await expect(page.getByTestId(\"user-onboarding-dialog-content\")).toContainText(\n  68 |       \"You're all set!\"\n  69 |     );\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n\n  65 |     );\n  66 |\n> 67 |     await expect(page.getByTestId(\"user-onboarding-dialog-title\")).toContainText(\"Finished\");\n     |                                                                    ^\n  68 |     await expect(page.getByTestId(\"user-onboarding-dialog-content\")).toContainText(\n  69 |       \"You're all set!\"\n  70 |     );\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:67:68"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:18.931Z",
+                      "startTime": "2026-12-14T21:48:05.879Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -475,7 +475,7 @@
                       "errorLocation": {
                         "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                         "column": 68,
-                        "line": 66
+                        "line": 67
                       }
                     }
                   ],
@@ -492,31 +492,31 @@
                       "workerIndex": 6,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 6419,
+                      "duration": 6418,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:67:68",
                         "location": {
                           "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                           "column": 68,
-                          "line": 66
+                          "line": 67
                         },
-                        "snippet": " \u001b[90m 64 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 65 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 66 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-title\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Finished\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-content\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 68 |\u001b[39m       \u001b[32m\"You're all set!\"\u001b[39m\n \u001b[90m 69 |\u001b[39m     )\u001b[33m;\u001b[39m"
+                        "snippet": " \u001b[90m 65 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 66 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-title\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m\"Finished\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 68 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"user-onboarding-dialog-content\"\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\n \u001b[90m 69 |\u001b[39m       \u001b[32m\"You're all set!\"\u001b[39m\n \u001b[90m 70 |\u001b[39m     )\u001b[33m;\u001b[39m"
                       },
                       "errors": [
                         {
                           "location": {
                             "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                             "column": 68,
-                            "line": 66
+                            "line": 67
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n\n  64 |     );\n  65 |\n> 66 |     await expect(page.getByTestId(\"user-onboarding-dialog-title\")).toContainText(\"Finished\");\n     |                                                                    ^\n  67 |     await expect(page.getByTestId(\"user-onboarding-dialog-content\")).toContainText(\n  68 |       \"You're all set!\"\n  69 |     );\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:66:68"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('user-onboarding-dialog-title')\nExpected substring: \u001b[32m\"Finished\"\u001b[39m\nReceived string:    \u001b[31m\"Create Bank Account\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('user-onboarding-dialog-title') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('user-onboarding-dialog-title')\u001b[22m\n\u001b[2m    14 × locator resolved to <h2 id=\":r2:\" data-test=\"user-onboarding-dialog-title\" class=\"MuiTypography-root MuiTypography-h6 MuiDialogTitle-root css-1ay9blm\">Create Bank Account</h2>\u001b[22m\n\u001b[2m       - unexpected value \"Create Bank Account\"\u001b[22m\n\n\n  65 |     );\n  66 |\n> 67 |     await expect(page.getByTestId(\"user-onboarding-dialog-title\")).toContainText(\"Finished\");\n     |                                                                    ^\n  68 |     await expect(page.getByTestId(\"user-onboarding-dialog-content\")).toContainText(\n  69 |       \"You're all set!\"\n  70 |     );\n    at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts:67:68"
                         }
                       ],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:35.166Z",
+                      "startTime": "2026-12-14T21:48:21.529Z",
                       "annotations": [],
                       "attachments": [
                         {
@@ -538,7 +538,7 @@
                       "errorLocation": {
                         "file": "/Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/auth-signup-onboarding.spec.ts",
                         "column": 68,
-                        "line": 66
+                        "line": 67
                       }
                     }
                   ],
@@ -547,7 +547,7 @@
               ],
               "id": "25208062c69392a207dd-ba368bf26fdcd9aba5b3",
               "file": "auth-signup-onboarding.spec.ts",
-              "line": 9,
+              "line": 10,
               "column": 3
             }
           ]
@@ -583,12 +583,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 969,
+                      "duration": 883,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:25:54.364Z",
+                      "startTime": "2026-12-14T21:47:41.613Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -606,12 +606,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1683,
+                      "duration": 1574,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:09.977Z",
+                      "startTime": "2026-12-14T21:47:57.119Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -629,12 +629,12 @@
                       "workerIndex": 5,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1202,
+                      "duration": 1137,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:26.770Z",
+                      "startTime": "2026-12-14T21:48:13.421Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -657,7 +657,7 @@
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:42.152Z",
+                      "startTime": "2026-12-14T21:48:28.503Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -684,7 +684,7 @@
         {
           "title": "New Transaction",
           "file": "new-transaction-request-accept.spec.ts",
-          "line": 11,
+          "line": 12,
           "column": 6,
           "specs": [
             {
@@ -703,12 +703,12 @@
                       "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1737,
+                      "duration": 1736,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:25:55.466Z",
+                      "startTime": "2026-12-14T21:47:42.630Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -726,12 +726,12 @@
                       "workerIndex": 3,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1918,
+                      "duration": 1937,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:12.284Z",
+                      "startTime": "2026-12-14T21:47:59.295Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -749,12 +749,12 @@
                       "workerIndex": 5,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2098,
+                      "duration": 2034,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:28.180Z",
+                      "startTime": "2026-12-14T21:48:14.782Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -772,12 +772,12 @@
                       "workerIndex": 7,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2443,
+                      "duration": 2334,
                       "errors": [],
                       "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-04T21:26:43.115Z",
+                      "startTime": "2026-12-14T21:48:29.475Z",
                       "annotations": [],
                       "attachments": []
                     }
@@ -787,7 +787,7 @@
               ],
               "id": "3a8186322ef7b38eb641-a8f0f8e931efcb051ca3",
               "file": "new-transaction-request-accept.spec.ts",
-              "line": 21,
+              "line": 22,
               "column": 3
             }
           ]
@@ -830,12 +830,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1641,
+                          "duration": 1623,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:25:57.212Z",
+                          "startTime": "2026-12-14T21:47:44.374Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -853,12 +853,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1803,
+                          "duration": 1807,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:26:14.212Z",
+                          "startTime": "2026-12-14T21:48:01.240Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -876,12 +876,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1849,
+                          "duration": 1814,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:26:30.287Z",
+                          "startTime": "2026-12-14T21:48:16.825Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -899,12 +899,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 1753,
+                          "duration": 1650,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:26:45.569Z",
+                          "startTime": "2026-12-14T21:48:31.817Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -933,14 +933,14 @@
         {
           "title": "Transaction Feed",
           "file": "transaction-feeds-amount-range.spec.ts",
-          "line": 49,
+          "line": 50,
           "column": 6,
           "specs": [],
           "suites": [
             {
               "title": "filters transaction feeds by amount range",
               "file": "transaction-feeds-amount-range.spec.ts",
-              "line": 56,
+              "line": 57,
               "column": 8,
               "specs": [
                 {
@@ -959,12 +959,12 @@
                           "workerIndex": 1,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2158,
+                          "duration": 2174,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:25:58.862Z",
+                          "startTime": "2026-12-14T21:47:46.007Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -982,12 +982,12 @@
                           "workerIndex": 3,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2430,
+                          "duration": 2350,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:26:16.024Z",
+                          "startTime": "2026-12-14T21:48:03.057Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1005,12 +1005,12 @@
                           "workerIndex": 5,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2673,
+                          "duration": 2581,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:26:32.146Z",
+                          "startTime": "2026-12-14T21:48:18.647Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1028,12 +1028,12 @@
                           "workerIndex": 7,
                           "parallelIndex": 0,
                           "status": "passed",
-                          "duration": 2074,
+                          "duration": 2076,
                           "errors": [],
                           "stdout": [],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-12-04T21:26:47.331Z",
+                          "startTime": "2026-12-14T21:48:33.475Z",
                           "annotations": [],
                           "attachments": []
                         }
@@ -1043,7 +1043,7 @@
                   ],
                   "id": "72dee7c7de9ea505611c-7bd58d36e110ca797413",
                   "file": "transaction-feeds-amount-range.spec.ts",
-                  "line": 57,
+                  "line": 58,
                   "column": 5
                 }
               ]
@@ -1055,8 +1055,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-04T21:25:46.806Z",
-    "duration": 62654.992,
+    "startTime": "2026-12-14T21:47:34.397Z",
+    "duration": 61199.636,
     "expected": 16,
     "skipped": 0,
     "unexpected": 4,

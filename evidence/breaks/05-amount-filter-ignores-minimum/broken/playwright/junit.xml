@@ -1,47 +1,47 @@
-<testsuites id="" name="" tests="20" failures="4" skipped="0" errors="0" time="40.500479">
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.083" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.083">
+<testsuites id="" name="" tests="20" failures="4" skipped="0" errors="0" time="38.252756">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.791" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.791">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.833" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.833">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.815" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.815">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.787" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.787">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.718" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.718">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.696" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.696">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.608" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.608">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="chromium" tests="1" failures="1" skipped="0" time="1.986" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="1.986">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="chromium" tests="1" failures="1" skipped="0" time="1.867" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="1.867">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-chromium/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-chromium/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-chromium/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-chromium/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-chromium/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-chromium/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(received).toBeGreaterThanOrEqual(expected)" type="expect.toBeGreaterThanOrEqual">
-<![CDATA[  [chromium] › transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range 
+<![CDATA[  [chromium] › transaction-feeds-amount-range.spec.ts:58:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range 
 
     Error: expect(received).toBeGreaterThanOrEqual(expected)
 
     Expected: >= 20000
     Received:    8607
 
-      92 |       expect(transactions.length, "the filtered feed has transactions to check").toBeGreaterThan(0);
-      93 |       for (const { amount } of transactions) {
-    > 94 |         expect(amount).toBeGreaterThanOrEqual(rawAmountMin);
+      93 |       expect(transactions.length, "the filtered feed has transactions to check").toBeGreaterThan(0);
+      94 |       for (const { amount } of transactions) {
+    > 95 |         expect(amount).toBeGreaterThanOrEqual(rawAmountMin);
          |                        ^
-      95 |         expect(amount).toBeLessThanOrEqual(rawAmountMax);
-      96 |       }
-      97 |
-        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/transaction-feeds-amount-range.spec.ts:94:24
+      96 |         expect(amount).toBeLessThanOrEqual(rawAmountMax);
+      97 |       }
+      98 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/transaction-feeds-amount-range.spec.ts:95:24
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-chromium/test-failed-1.png
@@ -60,49 +60,49 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="firefox" tests="1" failures="0" skipped="0" time="3.287" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="3.287">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.439" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.439">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.935" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.935">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.913" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.913">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.907" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.907">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.93" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.93">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.825" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.825">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.924" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.924">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="firefox" tests="1" failures="1" skipped="0" time="2.209" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.209">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="firefox" tests="1" failures="1" skipped="0" time="2.067" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.067">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-firefox/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-firefox/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-firefox/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-firefox/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-firefox/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-firefox/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(received).toBeGreaterThanOrEqual(expected)" type="expect.toBeGreaterThanOrEqual">
-<![CDATA[  [firefox] › transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range 
+<![CDATA[  [firefox] › transaction-feeds-amount-range.spec.ts:58:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range 
 
     Error: expect(received).toBeGreaterThanOrEqual(expected)
 
     Expected: >= 20000
     Received:    8607
 
-      92 |       expect(transactions.length, "the filtered feed has transactions to check").toBeGreaterThan(0);
-      93 |       for (const { amount } of transactions) {
-    > 94 |         expect(amount).toBeGreaterThanOrEqual(rawAmountMin);
+      93 |       expect(transactions.length, "the filtered feed has transactions to check").toBeGreaterThan(0);
+      94 |       for (const { amount } of transactions) {
+    > 95 |         expect(amount).toBeGreaterThanOrEqual(rawAmountMin);
          |                        ^
-      95 |         expect(amount).toBeLessThanOrEqual(rawAmountMax);
-      96 |       }
-      97 |
-        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/transaction-feeds-amount-range.spec.ts:94:24
+      96 |         expect(amount).toBeLessThanOrEqual(rawAmountMax);
+      97 |       }
+      98 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/transaction-feeds-amount-range.spec.ts:95:24
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-firefox/test-failed-1.png
@@ -121,49 +121,49 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.339" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.339">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.268" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.268">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.053" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.053">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.054" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.054">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.001" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.001">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.005" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.005">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.831" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.831">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.868" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.868">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="webkit" tests="1" failures="1" skipped="0" time="2.181" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.181">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="webkit" tests="1" failures="1" skipped="0" time="2.118" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.118">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-webkit/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-webkit/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-webkit/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-webkit/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-webkit/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-webkit/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(received).toBeGreaterThanOrEqual(expected)" type="expect.toBeGreaterThanOrEqual">
-<![CDATA[  [webkit] › transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range 
+<![CDATA[  [webkit] › transaction-feeds-amount-range.spec.ts:58:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range 
 
     Error: expect(received).toBeGreaterThanOrEqual(expected)
 
     Expected: >= 20000
     Received:    8607
 
-      92 |       expect(transactions.length, "the filtered feed has transactions to check").toBeGreaterThan(0);
-      93 |       for (const { amount } of transactions) {
-    > 94 |         expect(amount).toBeGreaterThanOrEqual(rawAmountMin);
+      93 |       expect(transactions.length, "the filtered feed has transactions to check").toBeGreaterThan(0);
+      94 |       for (const { amount } of transactions) {
+    > 95 |         expect(amount).toBeGreaterThanOrEqual(rawAmountMin);
          |                        ^
-      95 |         expect(amount).toBeLessThanOrEqual(rawAmountMax);
-      96 |       }
-      97 |
-        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/transaction-feeds-amount-range.spec.ts:94:24
+      96 |         expect(amount).toBeLessThanOrEqual(rawAmountMax);
+      97 |       }
+      98 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/transaction-feeds-amount-range.spec.ts:95:24
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-webkit/test-failed-1.png
@@ -182,49 +182,49 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.009" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.009">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.004" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.004">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.76" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.76">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.787" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.787">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.385" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.385">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.313" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.313">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.685" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.685">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.689" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.689">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:34:15.911Z" hostname="mobile-chromium" tests="1" failures="1" skipped="0" time="1.857" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="1.857">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:55:56.362Z" hostname="mobile-chromium" tests="1" failures="1" skipped="0" time="1.828" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="1.828">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-mobile-chromium/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-mobile-chromium/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-mobile-chromium/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-mobile-chromium/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-mobile-chromium/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-mobile-chromium/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(received).toBeGreaterThanOrEqual(expected)" type="expect.toBeGreaterThanOrEqual">
-<![CDATA[  [mobile-chromium] › transaction-feeds-amount-range.spec.ts:57:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range 
+<![CDATA[  [mobile-chromium] › transaction-feeds-amount-range.spec.ts:58:5 › Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range 
 
     Error: expect(received).toBeGreaterThanOrEqual(expected)
 
     Expected: >= 20000
     Received:    8607
 
-      92 |       expect(transactions.length, "the filtered feed has transactions to check").toBeGreaterThan(0);
-      93 |       for (const { amount } of transactions) {
-    > 94 |         expect(amount).toBeGreaterThanOrEqual(rawAmountMin);
+      93 |       expect(transactions.length, "the filtered feed has transactions to check").toBeGreaterThan(0);
+      94 |       for (const { amount } of transactions) {
+    > 95 |         expect(amount).toBeGreaterThanOrEqual(rawAmountMin);
          |                        ^
-      95 |         expect(amount).toBeLessThanOrEqual(rawAmountMax);
-      96 |       }
-      97 |
-        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/transaction-feeds-amount-range.spec.ts:94:24
+      96 |         expect(amount).toBeLessThanOrEqual(rawAmountMax);
+      97 |       }
+      98 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/transaction-feeds-amount-range.spec.ts:95:24
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../../.sample/playwright-results/transaction-feeds-amount-r-aa2f3-action-feed-by-amount-range-mobile-chromium/test-failed-1.png

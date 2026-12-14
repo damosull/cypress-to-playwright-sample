@@ -1,25 +1,25 @@
-<testsuites id="" name="" tests="20" failures="4" skipped="0" errors="0" time="63.219033">
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.906" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.906">
+<testsuites id="" name="" tests="20" failures="4" skipped="0" errors="0" time="63.123314">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.021" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.021">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.856" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.856">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.864" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.864">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.715" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.715">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.738" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.738">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="chromium" tests="1" failures="1" skipped="0" time="6.597" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.597">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="chromium" tests="1" failures="1" skipped="0" time="6.599" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.599">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-chromium/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
@@ -65,31 +65,31 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.219" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.219">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.182" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.182">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.565" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.565">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.463" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.463">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.922" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.922">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.906" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.906">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.899" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.899">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.962" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.962">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="firefox" tests="1" failures="1" skipped="0" time="6.812" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.812">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="firefox" tests="1" failures="1" skipped="0" time="6.83" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.83">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-firefox/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
@@ -135,31 +135,31 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="firefox" tests="1" failures="0" skipped="0" time="3.028" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="3.028">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="firefox" tests="1" failures="0" skipped="0" time="3.001" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="3.001">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.335" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.335">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.274" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.274">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.06" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.06">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.05" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.05">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.126" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.126">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.108" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.108">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="webkit" tests="1" failures="1" skipped="0" time="6.704" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.704">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="webkit" tests="1" failures="1" skipped="0" time="6.722" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.722">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-webkit/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
@@ -205,31 +205,31 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.679" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.679">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.759" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.759">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.997" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.997">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.008" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.008">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.773" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.773">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.771" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.771">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.389" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.389">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.285" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.285">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="mobile-chromium" tests="1" failures="1" skipped="0" time="6.686" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.686">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="mobile-chromium" tests="1" failures="1" skipped="0" time="6.645" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="6.645">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/notifications-like-Notific-96cde-at-User-A-liked-transaction-mobile-chromium/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(locator).toHaveCount(expected) failed" type="expect.toHaveCount">
@@ -275,8 +275,8 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:32:08.102Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.162" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.162">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:53:50.484Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.118" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.118">
 </testcase>
 </testsuite>
 </testsuites>

@@ -1,82 +1,82 @@
-<testsuites id="" name="" tests="20" failures="0" skipped="0" errors="0" time="39.652325">
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.657" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.657">
+<testsuites id="" name="" tests="20" failures="0" skipped="0" errors="0" time="39.118216000000004">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.654" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.654">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.824" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.824">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.793" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.793">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.685" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.685">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.656" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.656">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.664" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.664">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.623" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.623">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.145" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.145">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.165" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.165">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.434" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.434">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.552" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.552">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.914" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.914">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.922" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.922">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.997" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.997">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.91" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="1.91">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.816" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.816">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="firefox" tests="1" failures="0" skipped="0" time="1.874" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.874">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.661" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.661">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.326" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.326">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.201" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.201">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.306" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.306">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.075" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.075">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.064" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.064">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.17" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.17">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.041" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.041">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.913" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.913">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.829" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.829">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.545" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.545">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.522" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.522">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.013" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.013">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.01" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.01">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.811" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.811">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.805" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.805">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.383" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.383">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.314" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="2.314">
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.711" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.711">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.709" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.709">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:19:24.132Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.052" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.052">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:41:25.496Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.058" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.058">
 </testcase>
 </testsuite>
 </testsuites>

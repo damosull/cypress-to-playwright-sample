@@ -1,25 +1,25 @@
-<testsuites id="" name="" tests="20" failures="4" skipped="0" errors="0" time="63.773685">
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.985" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.985">
+<testsuites id="" name="" tests="20" failures="4" skipped="0" errors="0" time="63.467008">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.763" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="1.763">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.846" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.846">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.843" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.843">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="chromium" tests="1" failures="1" skipped="0" time="6.85" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="6.85">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="chromium" tests="1" failures="1" skipped="0" time="6.812" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="6.812">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
-<![CDATA[  [chromium] › new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+<![CDATA[  [chromium] › new-transaction-request-accept.spec.ts:22:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
 
     Error: expect(locator).toContainText(expected) failed
 
@@ -35,14 +35,14 @@
            - unexpected value "$1,509.53"
 
 
-      76 |     }
-      77 |
-    > 78 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
+      75 |     await openSidenavOnMobile(page, mobileLayout);
+      76 |
+    > 77 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
          |                                                   ^
-      79 |   });
-      80 | });
-      81 |
-        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51
+      78 |   });
+      79 | });
+      80 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-chromium/test-failed-1.png
@@ -61,35 +61,35 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.709" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.709">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.676" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.676">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.176" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.176">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.174" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.174">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.473" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.473">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.572" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.572">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.929" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.929">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="firefox" tests="1" failures="0" skipped="0" time="0.99" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.99">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="firefox" tests="1" failures="1" skipped="0" time="7.066" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="7.066">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="firefox" tests="1" failures="1" skipped="0" time="7.048" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="7.048">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
-<![CDATA[  [firefox] › new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+<![CDATA[  [firefox] › new-transaction-request-accept.spec.ts:22:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
 
     Error: expect(locator).toContainText(expected) failed
 
@@ -105,14 +105,14 @@
            - unexpected value "$1,509.53"
 
 
-      76 |     }
-      77 |
-    > 78 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
+      75 |     await openSidenavOnMobile(page, mobileLayout);
+      76 |
+    > 77 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
          |                                                   ^
-      79 |   });
-      80 | });
-      81 |
-        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51
+      78 |   });
+      79 | });
+      80 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-firefox/test-failed-1.png
@@ -131,35 +131,35 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.482" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="2.482">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.451" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="2.451">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.314" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.314">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="firefox" tests="1" failures="0" skipped="0" time="2.3" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.3">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.347" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.347">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.376" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.376">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.093" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.093">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.069" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="1.069">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="webkit" tests="1" failures="1" skipped="0" time="7.184" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="7.184">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="webkit" tests="1" failures="1" skipped="0" time="7.175" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="7.175">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
-<![CDATA[  [webkit] › new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+<![CDATA[  [webkit] › new-transaction-request-accept.spec.ts:22:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
 
     Error: expect(locator).toContainText(expected) failed
 
@@ -175,14 +175,14 @@
            - unexpected value "$1,509.53"
 
 
-      76 |     }
-      77 |
-    > 78 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
+      75 |     await openSidenavOnMobile(page, mobileLayout);
+      76 |
+    > 77 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
          |                                                   ^
-      79 |   });
-      80 | });
-      81 |
-        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51
+      78 |   });
+      79 | });
+      80 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-webkit/test-failed-1.png
@@ -201,35 +201,35 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.963" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.963">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="webkit" tests="1" failures="0" skipped="0" time="1.887" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.887">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.598" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.598">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="webkit" tests="1" failures="0" skipped="0" time="2.597" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.597">
 </testcase>
 </testsuite>
-<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.031" errors="0">
-<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.031">
+<testsuite name="auth-signup-onboarding.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.007" errors="0">
+<testcase name="User Sign-up and Login › should allow a visitor to sign-up, login, and logout" classname="auth-signup-onboarding.spec.ts" time="2.007">
 </testcase>
 </testsuite>
-<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.809" errors="0">
-<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.809">
+<testsuite name="bankaccounts-empty-state.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="0.776" errors="0">
+<testcase name="Bank Accounts › renders an empty bank account list state with onboarding modal" classname="bankaccounts-empty-state.spec.ts" time="0.776">
 </testcase>
 </testsuite>
-<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="mobile-chromium" tests="1" failures="1" skipped="0" time="7.44" errors="0">
-<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="7.44">
+<testsuite name="new-transaction-request-accept.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="mobile-chromium" tests="1" failures="1" skipped="0" time="7.41" errors="0">
+<testcase name="New Transaction › submits a transaction request and accepts the request for the receiver" classname="new-transaction-request-accept.spec.ts" time="7.41">
 <system-out>
 <![CDATA[
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/test-failed-1.png]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/test-failed-1.png]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/error-context.md]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/error-context.md]]
 
-[[ATTACHMENT|../../../../../../../../../../Users/damien/Projects/cypress-to-playwright-sample/.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/trace.zip]]
+[[ATTACHMENT|../../../../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/trace.zip]]
 ]]>
 </system-out>
 <failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
-<![CDATA[  [mobile-chromium] › new-transaction-request-accept.spec.ts:21:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
+<![CDATA[  [mobile-chromium] › new-transaction-request-accept.spec.ts:22:3 › New Transaction › submits a transaction request and accepts the request for the receiver 
 
     Error: expect(locator).toContainText(expected) failed
 
@@ -245,14 +245,14 @@
            - unexpected value "$1,509.53"
 
 
-      76 |     }
-      77 |
-    > 78 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
+      75 |     await openSidenavOnMobile(page, mobileLayout);
+      76 |
+    > 77 |     await expect(bySelLike(page, "user-balance")).toContainText(updatedAccountBalance);
          |                                                   ^
-      79 |   });
-      80 | });
-      81 |
-        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:78:51
+      78 |   });
+      79 | });
+      80 |
+        at /Users/damien/Projects/cypress-to-playwright-sample/playwright/tests/new-transaction-request-accept.spec.ts:77:51
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     ../../.sample/playwright-results/new-transaction-request-ac-4443d-he-request-for-the-receiver-mobile-chromium/test-failed-1.png
@@ -271,12 +271,12 @@
 </failure>
 </testcase>
 </testsuite>
-<testsuite name="notifications-like.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.717" errors="0">
-<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.717">
+<testsuite name="notifications-like.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="1.714" errors="0">
+<testcase name="Notifications › notifications from user interactions › User A likes a transaction of User B; User B gets notification that User A liked transaction" classname="notifications-like.spec.ts" time="1.714">
 </testcase>
 </testsuite>
-<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-04T21:30:01.205Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.064" errors="0">
-<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.064">
+<testsuite name="transaction-feeds-amount-range.spec.ts" timestamp="2026-12-14T21:51:44.297Z" hostname="mobile-chromium" tests="1" failures="0" skipped="0" time="2.077" errors="0">
+<testcase name="Transaction Feed › filters transaction feeds by amount range › filters public transaction feed by amount range" classname="transaction-feeds-amount-range.spec.ts" time="2.077">
 </testcase>
 </testsuite>
 </testsuites>
